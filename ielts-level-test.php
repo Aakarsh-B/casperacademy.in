@@ -147,5 +147,5 @@ include __DIR__ . '/partials/header.php';
     <div class="wrap lt-wrap"><?php include __DIR__ . '/partials/guide-cta.php'; ?></div>
   </section>
 </main>
-<script src="/assets/js/level-test.js?v=3" defer></script>
+<script src="/assets/js/level-test.js?v=4" defer></script>
 <?php include __DIR__ . '/partials/footer.php'; ?>

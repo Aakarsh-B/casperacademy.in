@@ -118,6 +118,9 @@
     });
 
     var msg = 'Hi, I took the free IELTS level test on your website.\nMy score: ' + score + '/' + qs.length + ' (estimated band ' + lv[1] + ')\nAcademic or General:\nTarget band:\nTest date (if booked):\nI\'d like a free trial class.';
+    // ?ref=Name on the link (a past student's referral link) is passed on so the referrer gets credit
+    var ref = (new URLSearchParams(location.search).get('ref') || '').replace(/[^\p{L}\p{N} .'-]/gu, '').slice(0, 40).trim();
+    if (ref) msg += '\nReferred by: ' + ref;
     var base = form.dataset.wa.replace(/text=.*$/, 'text=');
     document.getElementById('lt-wa').href = base + encodeURIComponent(msg);
     var share = 'I scored ' + score + '/' + qs.length + ' on this free IELTS level test (estimated band ' + lv[1] + '). Takes 10 minutes. Can you beat me?\n' + 'https://www.casperacademy.in/ielts-level-test?utm_source=whatsapp&utm_medium=share&utm_campaign=level_test';
