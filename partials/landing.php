@@ -42,7 +42,7 @@ $check = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L1
         <h1 class="phero__title"><?= e($lp['h1']) ?></h1>
         <p class="phero__lead"><?= e($lp['lead']) ?></p>
         <div class="phero__actions">
-          <a class="btn btn--red" href="<?= $wa ?>" target="_blank" rel="noopener">Ask about a trial class</a>
+          <a class="btn btn--red" href="<?= $wa ?>" target="_blank" rel="noopener">Book a free trial class</a>
 <?php if ($lp['course'] === 'IELTS'): ?>
           <a class="btn btn--outline" href="/ielts-level-test">Take the free level test</a>
 <?php else: ?>
@@ -106,7 +106,7 @@ $check = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L1
       <h2 class="h2">How to start</h2>
       <ol class="steps">
         <li><b>Message us on WhatsApp</b><span>Tell us your target score, your test date and when you're free.</span></li>
-        <li><b>Take a trial class</b><span>Meet your trainer online. We check your level and show you how classes work.</span></li>
+        <li><b>Take a free trial class</b><span>Meet your trainer online. We check your level and show you how classes work.</span></li>
         <li><b>Get your plan and start</b><span>A schedule built around your test date, with feedback in every class.</span></li>
       </ol>
       <a class="btn btn--wa" href="<?= $wa ?>" target="_blank" rel="noopener">

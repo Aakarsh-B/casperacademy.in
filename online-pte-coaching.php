@@ -34,7 +34,7 @@ $lp = [
     ['Is PTE accepted for Australian visas?', 'Yes, PTE Academic is accepted by the Australian Department of Home Affairs for visa purposes. The score you need depends on the visa, so check the current requirement for yours before you book.'],
     ['How is PTE Academic scored?', 'You get an overall score from 10 to 90 and a score for each of Speaking, Writing, Reading and Listening. Many tasks test two skills at once, so one answer can affect two scores.'],
     ['Do I need a laptop for online PTE classes?', 'A laptop with a headset is best, because the real test is taken on a computer and typing speed matters for the writing tasks.'],
-    ['How do I start?', 'Message us on WhatsApp at +91 81 36 835 444 with your target score and test date. We will set up a trial class.'],
+    ['How do I start?', 'Message us on WhatsApp at +91 81 36 835 444 with your target score and test date. We will set up a free trial class.'],
   ],
   'related' => [['/pte', 'PTE course details'], ['/online-ielts-coaching', 'Online IELTS coaching'], ['/ielts-level-test', 'Free English level test']],
 ];

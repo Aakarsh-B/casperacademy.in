@@ -61,20 +61,35 @@ include __DIR__ . '/partials/header.php';
 
   <section class="section lt-section">
     <div class="wrap lt-wrap">
-      <form class="lt" id="level-test" data-wa="<?= e(html_entity_decode(wa_link(''))) ?>" novalidate>
+      <div class="lt-start" id="lt-start">
+        <ul class="lt-start__facts">
+          <li><b><?= count($questions) ?></b><span>questions</span></li>
+          <li><b>10</b><span>minutes</span></li>
+          <li><b>Free</b><span>instant result</span></li>
+        </ul>
+        <p>Tap the answer you think is right and the next question appears. You can go back at any time.</p>
+        <button class="btn btn--red lt-start__go" type="button" id="lt-go">Start the test</button>
+      </div>
+
+      <form class="lt" id="level-test" data-wa="<?= e(html_entity_decode(wa_link(''))) ?>" novalidate hidden>
+        <div class="lt__top">
+          <button class="lt__back" type="button" id="lt-back" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Back</button>
+          <p class="lt__count" id="lt-count" aria-live="polite"><b>1</b> / <?= count($questions) ?></p>
+        </div>
         <div class="lt__bar" aria-hidden="true"><span id="lt-progress"></span></div>
-        <p class="lt__count" id="lt-count" aria-live="polite">Question 1 of <?= count($questions) ?></p>
 <?php foreach ($questions as $i => [$q, $opts, $ans]): ?>
         <fieldset class="lt__q" data-answer="<?= $ans ?>"<?= $i ? ' hidden' : '' ?>>
           <legend><?= e($q) ?></legend>
+          <div class="lt__opts">
 <?php foreach ($opts as $j => $o): ?>
-          <label class="lt__opt"><input type="radio" name="q<?= $i ?>" value="<?= $j ?>"><span><?= e($o) ?></span></label>
+            <label class="lt__opt"><input class="lt__radio" type="radio" name="q<?= $i ?>" value="<?= $j ?>"><span class="lt__key" aria-hidden="true"><?= chr(65 + $j) ?></span><span class="lt__txt"><?= e($o) ?></span><svg class="lt__tick" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></label>
 <?php endforeach; ?>
+          </div>
         </fieldset>
 <?php endforeach; ?>
-        <div class="lt__nav">
-          <button class="btn btn--outline" type="button" id="lt-back" hidden>Back</button>
-          <button class="btn btn--red" type="button" id="lt-next" disabled>Next</button>
+        <div class="lt__foot">
+          <p class="lt__hint" id="lt-hint">Tap an answer to continue<span class="lt__keys"> · or press A, B, C or D</span></p>
+          <button class="btn btn--red lt__finish" type="button" id="lt-next" hidden>See my result</button>
         </div>
       </form>
 
@@ -84,7 +99,7 @@ include __DIR__ . '/partials/header.php';
         <p class="lt-result__band">Estimated IELTS band: <b id="lt-band"></b> <span id="lt-cefr"></span></p>
         <p id="lt-advice"></p>
         <div class="lt-result__cta">
-          <p><b>Want a plan to reach your target band?</b> Send your result to a trainer on WhatsApp. We'll tell you what to work on and set up a trial class.</p>
+          <p><b>Want a plan to reach your target band?</b> Send your result to a trainer on WhatsApp. We'll tell you what to work on and set up a free trial class.</p>
           <a class="btn btn--wa" id="lt-wa" href="#" target="_blank" rel="noopener">
             <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm5.8 15.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 1.9.8 2.7.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5Z"/></svg>
             Send my result on WhatsApp
@@ -102,5 +117,5 @@ include __DIR__ . '/partials/header.php';
     <div class="wrap lt-wrap"><?php include __DIR__ . '/partials/guide-cta.php'; ?></div>
   </section>
 </main>
-<script src="/assets/js/level-test.js?v=1" defer></script>
+<script src="/assets/js/level-test.js?v=2" defer></script>
 <?php include __DIR__ . '/partials/footer.php'; ?>

@@ -30,7 +30,7 @@ $wa = wa_enquiry($course['short']);
         <p class="phero__lead"><?= e($course['lead']) ?></p>
         <div class="phero__actions">
           <a class="btn btn--red" href="tel:+918136835444">Call +91 81 36 835 444</a>
-          <a class="btn btn--outline" href="<?= $wa ?>" target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="btn btn--outline" href="<?= $wa ?>" target="_blank" rel="noopener">Book a free trial class</a>
         </div>
 <?php if ($course['short'] === 'IELTS'): ?>
         <p class="phero__aside">Not sure of your level? <a href="/ielts-level-test">Take the free 10-minute level test</a> · <a href="/online-ielts-coaching">How online classes work</a></p>

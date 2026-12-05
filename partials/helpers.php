@@ -38,6 +38,7 @@ if (!function_exists('wa_enquiry')) {
     if ($course === 'IELTS') $lines[] = 'Academic or General:';
     if ($course === 'IELTS' || $course === 'PTE') { $lines[] = 'Target score:'; $lines[] = 'Test date (if booked):'; }
     else $lines[] = 'What I want to improve:';
+    $lines[] = "I'd like to book a free trial class.";
     return wa_link(implode("\n", $lines));
   }
 }

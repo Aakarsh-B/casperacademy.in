@@ -34,7 +34,7 @@ $lp = [
     ['What do I need for online IELTS classes?', 'A laptop or phone, a stable internet connection and earphones with a microphone. A laptop is better for Writing practice, and a quiet room helps for Speaking.'],
     ['Can I join from outside Kerala?', 'Yes. Classes are fully online, so you can join from any state in India or from abroad.'],
     ['What timings are available?', 'There is no fixed batch. Tell us when you are free, including early mornings or evenings, and we schedule your classes around that.'],
-    ['How do I start?', 'Take the free IELTS level test on our website or message us on WhatsApp at +91 81 36 835 444 with your target band and test date. We will set up a trial class.'],
+    ['How do I start?', 'Take the free IELTS level test on our website or message us on WhatsApp at +91 81 36 835 444 with your target band and test date. We will set up a free trial class.'],
   ],
   'related' => [['/ielts', 'IELTS course details'], ['/ielts-level-test', 'Free IELTS level test'], ['/free-ielts-guide', 'Free IELTS guide (PDF)'], ['/ielts-for-nurses', 'IELTS for nurses'], ['/online-pte-coaching', 'Online PTE coaching']],
 ];

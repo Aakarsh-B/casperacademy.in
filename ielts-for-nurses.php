@@ -43,7 +43,7 @@ $lp = [
     ['Should nurses take IELTS Academic or General Training?', 'Nursing registration usually requires IELTS Academic. Check your regulator’s requirements, because General Training is not accepted for registration in most countries.'],
     ['Can I take classes around night shifts?', 'Yes. There is no fixed batch, so we schedule each class around your rota.'],
     ['IELTS or OET: which should I take?', 'Many nursing regulators, including the NMC, accept both. OET is healthcare-specific; IELTS is accepted more widely, including for visas and study. Choose based on what your regulator and visa accept.'],
-    ['How do I start?', 'Message us on WhatsApp at +91 81 36 835 444 with your target country, your previous scores if you have taken IELTS before, and your shift pattern. We will set up a trial class.'],
+    ['How do I start?', 'Message us on WhatsApp at +91 81 36 835 444 with your target country, your previous scores if you have taken IELTS before, and your shift pattern. We will set up a free trial class.'],
   ],
   'related' => [['/online-ielts-coaching', 'Online IELTS coaching'], ['/ielts-level-test', 'Free IELTS level test'], ['/free-ielts-guide', 'Free IELTS guide (PDF)'], ['/ielts', 'IELTS course details']],
 ];
