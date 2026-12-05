@@ -1,12 +1,18 @@
 # ComfyUI prompts: Casper Academy, 2 posts
 
-Size: 1080x1350 (or 864x1080, then upscale). Keep the subject in the top half; the text goes over the lower part.
-Save the outputs as `raw/01-raw.png` and `raw/02-raw.png`, then run `node tools/instagram/overlay-comfy.js`.
+Run these from a Claude Code session on the Mac (comfyui-local skill), in the project folder.
+`generate.py` makes 1024x1024; the overlay script crops it to 1080x1350, trimming the left and right edges, so keep the subject centred.
 
-## 01 · Study from home (text sits in the bottom 45%)
-Positive: cozy home study desk at night, open laptop glowing softly, notebook with handwritten English notes, cup of chai, warm desk lamp, indigo and deep navy tones with soft pink highlights, shallow depth of field, cinematic editorial photography, Kerala home interior, no people, no text
-Negative: text, letters, watermark, logo, people, faces, hands, clutter, oversaturated, cartoon
+```bash
+python3 ~/ComfyUI/generate.py "Cozy home study desk at night in a Kerala home. An open laptop glows softly in the upper middle of the frame, beside a notebook with handwritten English notes, a steel cup of chai and a warm brass desk lamp. Deep indigo and navy tones with soft pink highlights. Shallow depth of field, cinematic editorial photography, 35mm lens, calm and quiet mood. The lower half of the frame is a dark, uncluttered wooden desk surface. No people, no hands, no readable text, no logos."
+cp "$(ls -t ~/ComfyUI/output/*.png | head -1)" social/2026-12-comfyui/raw/01-raw.png
 
-## 02 · Band to boarding (text at the top and bottom, subject in the middle)
-Positive: top-down flat lay of an open passport, a boarding pass and a pen on a deep navy linen tablecloth, soft window light, small pink flowers at one edge, minimal composition, generous empty space at top and bottom, editorial travel photography, no readable text
-Negative: readable text, letters, numbers, country names, watermark, logo, faces, hands, clutter, cartoon
+python3 ~/ComfyUI/generate.py "Top-down flat lay photograph of an open passport, a boarding pass and a fountain pen arranged in the centre of a deep navy linen tablecloth. Soft morning window light from the left, a few small pink flowers at one edge. Minimal composition with generous empty navy space above and below the objects. Editorial travel photography, sharp focus, muted rich colours. No readable text, no numbers, no country names, no faces, no hands, no logos."
+cp "$(ls -t ~/ComfyUI/output/*.png | head -1)" social/2026-12-comfyui/raw/02-raw.png
+
+node tools/instagram/overlay-comfy.js
+```
+
+Finished posts land in `social/2026-12-comfyui/01-study-from-home.png` and `02-band-to-boarding.png`.
+If generated text or garbled letters appear on the passport or boarding pass, fix them with
+`python3 ~/ComfyUI/edit.py social/2026-12-comfyui/raw/02-raw.png "remove all writing from the passport and boarding pass, keep them blank"`.
