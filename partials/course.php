@@ -10,9 +10,11 @@
  *   closing                                           paragraph after the cards (optional)
  *   calculator (bool)                                 IELTS band calculator
  *   achievers (test name: 'IELTS' / 'PTE' / null)     result posters
+ *   faqs[] [q, a]                                     visible Q&A section, also sent as FAQPage schema (optional)
+ *   guide (bool)                                      free IELTS guide banner (optional)
  */
 $ACHIEVERS = require __DIR__ . '/../data/achievers.php';
-$wa_text = rawurlencode("Hi, I'd like to know about " . $course['short'] . ' coaching');
+$wa = wa_enquiry($course['short']);
 ?>
 <main id="main">
 
@@ -28,7 +30,7 @@ $wa_text = rawurlencode("Hi, I'd like to know about " . $course['short'] . ' coa
         <p class="phero__lead"><?= e($course['lead']) ?></p>
         <div class="phero__actions">
           <a class="btn btn--red" href="tel:+918136835444">Call +91 81 36 835 444</a>
-          <a class="btn btn--outline" href="https://api.whatsapp.com/send?phone=918136835444&amp;text=<?= $wa_text ?>" target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="btn btn--outline" href="<?= $wa ?>" target="_blank" rel="noopener">WhatsApp us</a>
         </div>
       </div>
       <div class="phero__media">
@@ -115,12 +117,33 @@ $list = array_values(array_filter($ACHIEVERS, fn($a) => empty($course['achievers
 if ($list) include __DIR__ . '/achievers.php';
 ?>
 
+<?php if (!empty($course['guide'])): ?>
+  <section class="section section-guide">
+    <div class="wrap"><?php include __DIR__ . '/guide-cta.php'; ?></div>
+  </section>
+<?php endif; ?>
+
+<?php if (!empty($course['faqs'])): ?>
+  <section class="section qa qa--course" id="faq">
+    <div class="wrap qa__wrap">
+      <h2 class="h2"><?= e($course['short']) ?> questions, answered</h2>
+<?php foreach ($course['faqs'] as $i => [$q, $a]): ?>
+      <details class="qa__item"<?= $i === 0 ? ' open' : '' ?>>
+        <summary><h3 class="qa__q"><?= e($q) ?></h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+        <div class="qa__a prose"><p><?= e($a) ?></p></div>
+      </details>
+<?php endforeach; ?>
+    </div>
+  </section>
+<?php endif; ?>
+
   <section class="section cta">
     <div class="wrap">
       <div class="cta__card">
         <h2 class="h2 h2--light"><?= e($course['cta'] ?? 'Join the Best Institute for IELTS Preparation') ?></h2>
         <div class="cta__actions">
-          <a class="btn btn--white" href="tel:+918136835444">Call +91 81 36 835 444</a>
+          <a class="btn btn--white" href="<?= $wa ?>" target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="cta__link" href="tel:+918136835444">Call +91 81 36 835 444</a>
           <a class="cta__link" href="mailto:casperacademy006@gmail.com">casperacademy006@gmail.com</a>
         </div>
       </div>

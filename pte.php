@@ -29,6 +29,14 @@ $course = [
     ['title' => 'Continuous Support and Feedback', 'text' => 'Throughout your coaching journey, you will receive regular feedback and guidance. Our trainers are committed to helping you refine your skills and boost your confidence.'],
   ],
   'closing' => 'Whether you’re aiming for academic admission or a visa, our PTE coaching at Casper Academy of Excellence is designed to help you achieve your goals. Enroll now and take the first step towards PTE success!',
+  'faqs' => [
+    ['Can I take PTE coaching online?', 'Yes. Our PTE coaching is one-on-one and fully online. Your trainer builds a study plan around your current level and target score and gives feedback on your practice answers in every class.'],
+    ['How is PTE Academic scored?', 'PTE Academic is scored by computer on a scale of 10 to 90. You get an overall score and a score for each of Speaking, Writing, Reading and Listening. Many questions test more than one skill, so a single answer can affect two scores.'],
+    ['How long is the PTE Academic test?', 'PTE Academic takes about two hours and is taken in one sitting on a computer at a test centre. Results are usually available within a few days.'],
+    ['Is PTE easier than IELTS?', 'Neither test is easier for everyone. PTE is fully computer-based and computer-scored, which suits people who are comfortable typing and speaking into a microphone. IELTS includes a face-to-face Speaking test with an examiner. Choose the test your university or visa accepts, then the format you are more comfortable with.'],
+    ['Which countries accept PTE?', 'PTE Academic is accepted by universities in many countries and for visa purposes in countries including Australia, New Zealand and the UK. For Canadian immigration, the accepted Pearson test is PTE Core. Always check the current requirements for your specific visa or university.'],
+    ['How do I join the PTE course?', 'Message us on WhatsApp at +91 81 36 835 444 with your target score and your test date if you have booked one. We will reply with a plan and class timings.'],
+  ],
   'achievers' => 'PTE',
   'cta' => 'Join Us Today',
 ];

@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . '/helpers.php';
 // Course + breadcrumb structured data for a course page. Expects $course and $page.
 $page['schema'] = [
   [
@@ -20,3 +21,10 @@ $page['schema'] = [
     ],
   ],
 ];
+if (!empty($course['faqs'])) {
+  $page['schema'][] = [
+    '@context' => 'https://schema.org',
+    '@type' => 'FAQPage',
+    'mainEntity' => array_map(fn($f) => ['@type' => 'Question', 'name' => $f[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f[1]]], $course['faqs']),
+  ];
+}

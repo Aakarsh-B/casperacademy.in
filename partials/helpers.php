@@ -25,3 +25,19 @@ if (!function_exists('srcset')) {
     return implode(', ', $set);
   }
 }
+if (!function_exists('wa_link')) {
+  // WhatsApp chat link with a prefilled message (already HTML-escaped for an href)
+  function wa_link($text = 'Hi') {
+    return 'https://api.whatsapp.com/send?phone=918136835444&amp;text=' . rawurlencode($text);
+  }
+}
+if (!function_exists('wa_enquiry')) {
+  // Prefilled enquiry that asks for the details the trainer needs, so the first reply can be useful
+  function wa_enquiry($course) {
+    $lines = ["Hi, I'd like to know about $course coaching."];
+    if ($course === 'IELTS') $lines[] = 'Academic or General:';
+    if ($course === 'IELTS' || $course === 'PTE') { $lines[] = 'Target score:'; $lines[] = 'Test date (if booked):'; }
+    else $lines[] = 'What I want to improve:';
+    return wa_link(implode("\n", $lines));
+  }
+}

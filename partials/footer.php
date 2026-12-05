@@ -9,7 +9,12 @@ $org = [
   'url' => $site . '/',
   'logo' => $site . '/assets/img/logo.png',
   'image' => $site . '/assets/img/photos/academy-2.jpg',
+  'description' => 'One-on-one online coaching for IELTS, PTE Academic and Communicative English, based in Kochi, Kerala.',
   'telephone' => '+91 8136835444',
+  'address' => ['@type' => 'PostalAddress', 'addressLocality' => 'Kochi', 'addressRegion' => 'Kerala', 'addressCountry' => 'IN'],
+  'areaServed' => ['@type' => 'Country', 'name' => 'India'],
+  'knowsAbout' => ['IELTS preparation', 'PTE Academic preparation', 'Communicative English', 'IELTS Writing', 'IELTS Speaking'],
+  'contactPoint' => [['@type' => 'ContactPoint', 'contactType' => 'admissions', 'telephone' => '+91 8136835444', 'email' => 'casperacademy006@gmail.com', 'availableLanguage' => ['English', 'Malayalam']]],
   'email' => 'casperacademy006@gmail.com',
   'sameAs' => [
     'https://www.facebook.com/casperacademyofexcellencekochi/',

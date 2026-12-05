@@ -46,7 +46,7 @@ mkdir($out);
 // 1. Static files
 copy_dir("$root/assets", "$out/assets");
 copy_dir("$root/blog", "$out/blog");          // blog images (old WordPress uploads + new ones)
-foreach (array_merge(['favicon.ico', 'robots.txt'], array_map('basename', glob("$root/google*.html"))) as $f) {
+foreach (array_merge(['favicon.ico', 'robots.txt', 'llms.txt'], array_map('basename', glob("$root/google*.html"))) as $f) {
   copy("$root/$f", "$out/$f");
 }
 

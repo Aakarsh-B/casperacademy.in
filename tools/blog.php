@@ -201,7 +201,7 @@ function blog_page($root, $m, $body_class, $main) {
 <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="alternate" type="application/rss+xml" title="Casper Academy blog" href="/blog/feed.xml" />
 <?php readfile("$root/partials/blog-wp-styles.html"); ?>
-<link rel='stylesheet' id='casper-site-css' href='/assets/css/style.css?ver=1.1.0' media='all' />
+<link rel='stylesheet' id='casper-site-css' href='/assets/css/style.css?ver=1.2.0' media='all' />
 <link rel='stylesheet' id='casper-blog-css' href='/assets/css/blog.css?ver=1.0.0' media='all' />
 <link rel="icon" href="/blog/wp-content/uploads/2021/09/logo-shortcut.png" sizes="32x32" />
 <link rel="icon" href="/blog/wp-content/uploads/2021/09/logo-shortcut.png" sizes="192x192" />
@@ -316,6 +316,7 @@ function blog_single($p, $all, $cat_names) {
         <div class="prose">
           <?= $p['content'] ?>
         </div>
+        <?php include dirname(__DIR__) . '/partials/guide-cta.php'; ?>
         <nav class="article__pager" aria-label="More articles">
           <?php if ($prev) : ?>
             <a class="article__pager-prev" href="<?= h($prev['url']) ?>"><small>Previous</small><?= h($prev['title']) ?></a>
@@ -329,8 +330,9 @@ function blog_single($p, $all, $cat_names) {
       <div class="article__aside">
         <div class="aside-cta">
           <p class="aside-cta__title">Join the Best Institute for IELTS Preparation</p>
-          <a class="btn btn--white" href="tel:+918136835444">Call +91 81 36 835 444</a>
-          <a class="aside-cta__link" href="https://api.whatsapp.com/send?phone=918136835444&amp;text=Hi" target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="btn btn--white" href="https://api.whatsapp.com/send?phone=918136835444&amp;text=Hi%2C%20I%20read%20your%20blog%20and%20I%27d%20like%20to%20know%20about%20IELTS%20%2F%20PTE%20classes." target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="aside-cta__link" href="/free-ielts-guide">Free IELTS guide (PDF)</a>
+          <a class="aside-cta__link" href="tel:+918136835444">Call +91 81 36 835 444</a>
         </div>
         <?php if ($recent) : ?>
           <div class="aside-list">
