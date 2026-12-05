@@ -1,0 +1,103 @@
+{
+ "used": {
+  "linkers": "2026-12-05",
+  "part2-minute": "2026-12-05",
+  "paraphrase": "2026-12-05",
+  "listening-spelling": "2026-12-05",
+  "reading-skim": "2026-12-05",
+  "online-anywhere": "2026-12-05",
+  "pte-describe-image": "2026-12-05",
+  "task1-overview": "2026-12-05",
+  "fillers": "2026-12-05",
+  "word-count": "2026-12-05"
+ },
+ "photos": [
+  "0b83eff7-53a6-4470-a872-8c4d39f227d5",
+  "224107a3-dc00-4b3d-8673-f694b5fd2892",
+  "e83086fc-820c-429d-a5ce-03159734d808",
+  "e6ff74d8-6b61-42ee-9ba2-4dd842ca44dd",
+  "adc5580d-2422-4632-a9ab-8711c9b01ae2",
+  "c7eac830-5169-4223-83ff-40580f3abe07",
+  "7b1bb180-15f8-4b3d-b314-9387a07484be",
+  "cc9bd129-92ed-4e9e-b496-5dd34cd84fce",
+  "c0869162-ee72-43d4-98c7-c0660f929765",
+  "72009313-0d5d-4ca3-92ea-dd786a35c746",
+  "9ebd0efb-f5ce-415e-adc5-86fbea462eda",
+  "9a535fe0-f633-4ff0-aa43-455c4beb874c",
+  "332c3222-e554-462f-87da-72d4d59e9214"
+ ],
+ "batches": {
+  "2026-12-05": [
+   {
+    "id": "linkers",
+    "photo": "0b83eff7-53a6-4470-a872-8c4d39f227d5",
+    "source": "stocksnap",
+    "page": "https://stocksnap.io/photo/writing-female-4NWLQDL9R7",
+    "file": "01-linkers.jpg"
+   },
+   {
+    "id": "part2-minute",
+    "photo": "224107a3-dc00-4b3d-8673-f694b5fd2892",
+    "source": "stocksnap",
+    "page": "https://stocksnap.io/photo/iphone-clock-9E6TROPMXI",
+    "file": "02-part2-minute.jpg"
+   },
+   {
+    "id": "paraphrase",
+    "photo": "e83086fc-820c-429d-a5ce-03159734d808",
+    "source": "stocksnap",
+    "page": "https://stocksnap.io/photo/woman-laptop-UVKZ3BIDYE",
+    "file": "03-paraphrase.jpg"
+   },
+   {
+    "id": "listening-spelling",
+    "photo": "e6ff74d8-6b61-42ee-9ba2-4dd842ca44dd",
+    "source": "stocksnap",
+    "page": "https://stocksnap.io/photo/headphones-music-1IXTRXOWOE",
+    "file": "04-listening-spelling.jpg"
+   },
+   {
+    "id": "reading-skim",
+    "photo": "9ebd0efb-f5ce-415e-adc5-86fbea462eda",
+    "source": "stocksnap",
+    "page": "https://stocksnap.io/photo/book-reading-MSNQMQOC7W",
+    "file": "05-reading-skim.jpg"
+   },
+   {
+    "id": "online-anywhere",
+    "photo": "c7eac830-5169-4223-83ff-40580f3abe07",
+    "source": "stocksnap",
+    "page": "https://stocksnap.io/photo/coffee-cup-AAQEBOVP95",
+    "file": "06-online-anywhere.jpg"
+   },
+   {
+    "id": "pte-describe-image",
+    "photo": "9a535fe0-f633-4ff0-aa43-455c4beb874c",
+    "source": "stocksnap",
+    "page": "https://stocksnap.io/photo/woman-working-KXZFG9X7XC",
+    "file": "07-pte-describe-image.jpg"
+   },
+   {
+    "id": "task1-overview",
+    "photo": "332c3222-e554-462f-87da-72d4d59e9214",
+    "source": "stocksnap",
+    "page": "https://stocksnap.io/photo/computer-laptop-CQBSJ32JV7",
+    "file": "08-task1-overview.jpg"
+   },
+   {
+    "id": "fillers",
+    "photo": "c0869162-ee72-43d4-98c7-c0660f929765",
+    "source": "stocksnap",
+    "page": "https://stocksnap.io/photo/microphone-music-8DG6GF0NSI",
+    "file": "09-fillers.jpg"
+   },
+   {
+    "id": "word-count",
+    "photo": "72009313-0d5d-4ca3-92ea-dd786a35c746",
+    "source": "stocksnap",
+    "page": "https://stocksnap.io/photo/office-work-IACWZFWQPK",
+    "file": "10-word-count.jpg"
+   }
+  ]
+ }
+}
