@@ -27,12 +27,16 @@
           <li><a href="/ielts">IELTS</a></li>
           <li><a href="/pte">PTE</a></li>
           <li><a href="/communicative-english">Communicative English</a></li>
+          <li><a href="/online-ielts-coaching">Online IELTS coaching</a></li>
+          <li><a href="/online-pte-coaching">Online PTE coaching</a></li>
+          <li><a href="/ielts-for-nurses">IELTS for nurses</a></li>
         </ul>
       </div>
 
       <div class="footer__col">
         <h2>Resources</h2>
         <ul>
+          <li><a href="/ielts-level-test">Free IELTS level test</a></li>
           <li><a href="/free-ielts-guide">Free IELTS guide (PDF)</a></li>
           <li><a href="/ielts#score-calculator">IELTS score calculator</a></li>
           <li><a href="/essay">IELTS essays</a></li>

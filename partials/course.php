@@ -32,6 +32,11 @@ $wa = wa_enquiry($course['short']);
           <a class="btn btn--red" href="tel:+918136835444">Call +91 81 36 835 444</a>
           <a class="btn btn--outline" href="<?= $wa ?>" target="_blank" rel="noopener">WhatsApp us</a>
         </div>
+<?php if ($course['short'] === 'IELTS'): ?>
+        <p class="phero__aside">Not sure of your level? <a href="/ielts-level-test">Take the free 10-minute level test</a> · <a href="/online-ielts-coaching">How online classes work</a></p>
+<?php elseif ($course['short'] === 'PTE'): ?>
+        <p class="phero__aside"><a href="/online-pte-coaching">How our online PTE classes work</a></p>
+<?php endif; ?>
       </div>
       <div class="phero__media">
         <img src="<?= e($course['image']) ?>" srcset="<?= srcset($course['image'], 1400) ?>" sizes="(min-width: 53.75em) 45vw, 100vw" fetchpriority="high" alt="<?= e($course['image_alt']) ?>" width="1400" height="1100">

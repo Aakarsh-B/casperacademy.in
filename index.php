@@ -23,7 +23,7 @@ include __DIR__ . '/partials/header.php';
       <p class="hero__sub">Your own trainer, live essay corrections and speaking practice, at times that suit you.</p>
       <div class="hero__actions">
         <a class="btn btn--red" href="<?= wa_link("Hi, I'd like to know about your online IELTS / PTE classes.") ?>" target="_blank" rel="noopener">Chat on WhatsApp</a>
-        <a class="btn btn--ghost" href="/free-ielts-guide">Free IELTS guide</a>
+        <a class="btn btn--ghost" href="/ielts-level-test">Free level test</a>
         <a class="hero__call" href="tel:+918136835444">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="currentColor"/></svg>
           +91 81 36 835 444
