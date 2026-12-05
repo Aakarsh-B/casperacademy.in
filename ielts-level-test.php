@@ -5,28 +5,28 @@
  * student to WhatsApp with their score prefilled. Nothing is sent anywhere until they tap that button.
  */
 require_once __DIR__ . '/partials/helpers.php';
-// [question, options, index of the correct option]
+// [question, options, index of the correct option, skill: g grammar, v vocabulary, r linking and reading]
 $questions = [
-  ['She ___ to work by bus every day.', ['go', 'goes', 'going', 'gone'], 1],
-  ['I have lived in Kochi ___ 2019.', ['for', 'since', 'from', 'during'], 1],
-  ['If it rains tomorrow, we ___ the match.', ['cancel', 'will cancel', 'would cancel', 'cancelled'], 1],
-  ['There aren’t ___ chairs for everyone.', ['enough', 'many enough', 'too', 'so'], 0],
-  ['Which spelling is correct?', ['accomodation', 'acommodation', 'accommodation', 'accommodasion'], 2],
-  ['The number of students ___ increased this year.', ['have', 'has', 'are', 'were'], 1],
-  ['He is interested ___ studying abroad.', ['on', 'in', 'at', 'for'], 1],
-  ['By the time we arrived, the film ___.', ['started', 'has started', 'had started', 'starts'], 2],
-  ['Which word is closest in meaning to “significant”?', ['small', 'important', 'quick', 'similar'], 1],
-  ['The government should ___ measures to reduce pollution.', ['do', 'make', 'take', 'give'], 2],
-  ['___ the heavy traffic, she arrived on time.', ['Although', 'Despite', 'However', 'Because'], 1],
-  ['The report ___ by the committee next week.', ['will publish', 'will be published', 'is publishing', 'publishes'], 1],
-  ['She suggested ___ a taxi to the airport.', ['to take', 'taking', 'take', 'took'], 1],
-  ['Public transport is cheap. ___, it reduces traffic.', ['However', 'Moreover', 'Otherwise', 'Instead'], 1],
-  ['Text: “The museum opens at 9 a.m. on weekdays.” Statement: “The museum opens at 9 a.m. on Saturdays.”', ['True', 'False', 'Not Given'], 2],
-  ['Hardly ___ the station when the train left.', ['I had reached', 'had I reached', 'I reached', 'did I reached'], 1],
-  ['The graph shows a ___ increase in prices in 2020.', ['sharp', 'tall', 'heavy', 'wide'], 0],
-  ['If I ___ about the problem earlier, I would have helped.', ['knew', 'had known', 'have known', 'would know'], 1],
-  ['Which word is closest in meaning to “mitigate”?', ['worsen', 'ignore', 'reduce', 'predict'], 2],
-  ['It is high time the city ___ its roads.', ['repairs', 'repaired', 'will repair', 'has repaired'], 1],
+  ['She ___ to work by bus every day.', ['go', 'goes', 'going', 'gone'], 1, 'g'],
+  ['I have lived in Kochi ___ 2019.', ['for', 'since', 'from', 'during'], 1, 'g'],
+  ['If it rains tomorrow, we ___ the match.', ['cancel', 'will cancel', 'would cancel', 'cancelled'], 1, 'g'],
+  ['There aren’t ___ chairs for everyone.', ['enough', 'many enough', 'too', 'so'], 0, 'g'],
+  ['Which spelling is correct?', ['accomodation', 'acommodation', 'accommodation', 'accommodasion'], 2, 'v'],
+  ['The number of students ___ increased this year.', ['have', 'has', 'are', 'were'], 1, 'g'],
+  ['He is interested ___ studying abroad.', ['on', 'in', 'at', 'for'], 1, 'g'],
+  ['By the time we arrived, the film ___.', ['started', 'has started', 'had started', 'starts'], 2, 'g'],
+  ['Which word is closest in meaning to “significant”?', ['small', 'important', 'quick', 'similar'], 1, 'v'],
+  ['The government should ___ measures to reduce pollution.', ['do', 'make', 'take', 'give'], 2, 'v'],
+  ['___ the heavy traffic, she arrived on time.', ['Although', 'Despite', 'However', 'Because'], 1, 'r'],
+  ['The report ___ by the committee next week.', ['will publish', 'will be published', 'is publishing', 'publishes'], 1, 'g'],
+  ['She suggested ___ a taxi to the airport.', ['to take', 'taking', 'take', 'took'], 1, 'g'],
+  ['Public transport is cheap. ___, it reduces traffic.', ['However', 'Moreover', 'Otherwise', 'Instead'], 1, 'r'],
+  ['Text: “The museum opens at 9 a.m. on weekdays.” Statement: “The museum opens at 9 a.m. on Saturdays.”', ['True', 'False', 'Not Given'], 2, 'r'],
+  ['Hardly ___ the station when the train left.', ['I had reached', 'had I reached', 'I reached', 'did I reached'], 1, 'g'],
+  ['The graph shows a ___ increase in prices in 2020.', ['sharp', 'tall', 'heavy', 'wide'], 0, 'v'],
+  ['If I ___ about the problem earlier, I would have helped.', ['knew', 'had known', 'have known', 'would know'], 1, 'g'],
+  ['Which word is closest in meaning to “mitigate”?', ['worsen', 'ignore', 'reduce', 'predict'], 2, 'v'],
+  ['It is high time the city ___ its roads.', ['repairs', 'repaired', 'will repair', 'has repaired'], 1, 'g'],
 ];
 $page = [
   'title' => 'Free IELTS Level Test: Estimate Your Band in 10 Minutes | Casper Academy',
@@ -77,8 +77,8 @@ include __DIR__ . '/partials/header.php';
           <p class="lt__count" id="lt-count" aria-live="polite"><b>1</b> / <?= count($questions) ?></p>
         </div>
         <div class="lt__bar" aria-hidden="true"><span id="lt-progress"></span></div>
-<?php foreach ($questions as $i => [$q, $opts, $ans]): ?>
-        <fieldset class="lt__q" data-answer="<?= $ans ?>"<?= $i ? ' hidden' : '' ?>>
+<?php foreach ($questions as $i => [$q, $opts, $ans, $skill]): ?>
+        <fieldset class="lt__q" data-answer="<?= $ans ?>" data-skill="<?= $skill ?>"<?= $i ? ' hidden' : '' ?>>
           <legend><?= e($q) ?></legend>
           <div class="lt__opts">
 <?php foreach ($opts as $j => $o): ?>
@@ -94,21 +94,51 @@ include __DIR__ . '/partials/header.php';
       </form>
 
       <div class="lt-result" id="lt-result" hidden tabindex="-1">
-        <p class="lt-result__kicker">Your result</p>
-        <p class="lt-result__score"><span id="lt-score"></span><small> / <?= count($questions) ?></small></p>
-        <p class="lt-result__band">Estimated IELTS band: <b id="lt-band"></b> <span id="lt-cefr"></span></p>
-        <p id="lt-advice"></p>
-        <div class="lt-result__cta">
-          <p><b>Want a plan to reach your target band?</b> Send your result to a trainer on WhatsApp. We'll tell you what to work on and set up a free trial class.</p>
-          <a class="btn btn--wa" id="lt-wa" href="#" target="_blank" rel="noopener">
-            <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm5.8 15.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 1.9.8 2.7.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5Z"/></svg>
-            Send my result on WhatsApp
-          </a>
+        <div class="lt-card lt-res">
+          <p class="lt-res__kicker">Your result</p>
+          <div class="lt-res__top">
+            <div class="lt-ring" aria-hidden="true">
+              <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="lt-ring__bg"/><circle cx="60" cy="60" r="52" class="lt-ring__fg" id="lt-ring"/></svg>
+              <p><b id="lt-score"></b><span>out of <?= count($questions) ?></span></p>
+            </div>
+            <div class="lt-res__band">
+              <p class="lt-res__label">Estimated IELTS band</p>
+              <p class="lt-res__value" id="lt-band"></p>
+              <p class="lt-res__cefr" id="lt-cefr"></p>
+            </div>
+          </div>
+          <div class="lt-scale" aria-hidden="true">
+            <div class="lt-scale__track"><span class="lt-scale__dot" id="lt-dot"></span></div>
+            <div class="lt-scale__labels"><span>4.5</span><span>5.5</span><span>6.5</span><span>7.5</span><span>8+</span></div>
+          </div>
+          <div class="lt-skills" id="lt-skills"></div>
+          <div class="lt-next">
+            <h2>What to work on next</h2>
+            <p id="lt-advice"></p>
+          </div>
         </div>
-        <p class="lt-result__fine">This test checks grammar, vocabulary and reading only, so the band is an estimate. Writing and Speaking need to be assessed by a trainer.</p>
-        <h2 class="h2 lt-review__title">Your answers</h2>
-        <ol class="lt-review" id="lt-review"></ol>
-        <button class="btn btn--outline" type="button" id="lt-again">Take the test again</button>
+
+        <div class="lt-offer">
+          <p class="lt-offer__tag">Free trial class</p>
+          <h2>Get a plan to reach your target band</h2>
+          <p>Send this result to a trainer on WhatsApp. We'll check your Writing and Speaking, tell you exactly what to fix, and set up a free one-on-one trial class.</p>
+          <a class="btn btn--wa lt-offer__btn" id="lt-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm5.8 15.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 1.9.8 2.7.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5Z"/></svg> Send my result on WhatsApp</a>
+          <p class="lt-offer__fine">No payment, no obligation. This test covers grammar, vocabulary and reading, so the band is an estimate.</p>
+        </div>
+
+        <div class="lt-card lt-mist">
+          <h2 id="lt-mist-title"></h2>
+          <ol class="lt-review" id="lt-review"></ol>
+          <details class="lt-all">
+            <summary>Show all <?= count($questions) ?> answers</summary>
+            <ol class="lt-review lt-review--all" id="lt-review-all"></ol>
+          </details>
+        </div>
+
+        <div class="lt-actions">
+          <a class="btn btn--outline lt-share" id="lt-share" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm5.8 15.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 1.9.8 2.7.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5Z"/></svg> Challenge a friend</a>
+          <button class="lt-again" type="button" id="lt-again">Take the test again</button>
+        </div>
       </div>
     </div>
   </section>
@@ -117,5 +147,5 @@ include __DIR__ . '/partials/header.php';
     <div class="wrap lt-wrap"><?php include __DIR__ . '/partials/guide-cta.php'; ?></div>
   </section>
 </main>
-<script src="/assets/js/level-test.js?v=2" defer></script>
+<script src="/assets/js/level-test.js?v=3" defer></script>
 <?php include __DIR__ . '/partials/footer.php'; ?>

@@ -72,31 +72,72 @@
     window.scrollTo({ top: form.getBoundingClientRect().top + window.scrollY - 100, behavior: reduce ? 'auto' : 'smooth' });
   });
 
+  var skills = { g: 'Grammar', v: 'Vocabulary', r: 'Linking & reading' };
+  var cefrName = { A2: 'Elementary', B1: 'Intermediate', B2: 'Upper intermediate', C1: 'Advanced', 'C1+': 'Advanced' };
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function reviewItem(q, n) {
+    var ans = +q.dataset.answer, pick = chosen(q), ok = pick === ans, opts = q.querySelectorAll('.lt__txt');
+    var li = el('li', ok ? 'is-right' : 'is-wrong');
+    li.appendChild(el('span', 'lt-review__n', n));
+    var body = el('div');
+    body.appendChild(el('p', 'lt-review__q', q.querySelector('legend').textContent));
+    var a = el('p', 'lt-review__a');
+    if (ok) a.appendChild(el('span', 'is-ok', '✓ ' + opts[ans].textContent));
+    else { a.appendChild(el('span', 'is-no', opts[pick].textContent)); a.appendChild(el('span', 'is-ok', '✓ ' + opts[ans].textContent)); }
+    body.appendChild(a); li.appendChild(body);
+    return li;
+  }
+
   function finish() {
-    var score = 0, review = document.getElementById('lt-review');
-    review.innerHTML = '';
-    qs.forEach(function (q) {
-      var ans = +q.dataset.answer, pick = chosen(q), ok = pick === ans;
-      if (ok) score++;
-      var opts = q.querySelectorAll('.lt__txt');
-      var li = document.createElement('li');
-      li.className = ok ? 'is-right' : 'is-wrong';
-      li.innerHTML = '<p class="lt-review__q"></p><p class="lt-review__a"></p>';
-      li.firstChild.textContent = q.querySelector('legend').textContent;
-      li.lastChild.textContent = ok ? '✓ ' + opts[ans].textContent : '✗ You chose “' + opts[pick].textContent + '”. Correct: “' + opts[ans].textContent + '”';
-      review.appendChild(li);
+    var score = 0, by = {}, review = document.getElementById('lt-review'), all = document.getElementById('lt-review-all');
+    review.innerHTML = ''; all.innerHTML = '';
+    qs.forEach(function (q, n) {
+      var ok = chosen(q) === +q.dataset.answer, k = q.dataset.skill;
+      by[k] = by[k] || [0, 0]; by[k][1]++;
+      if (ok) { score++; by[k][0]++; } else review.appendChild(reviewItem(q, n + 1));
+      all.appendChild(reviewItem(q, n + 1));
     });
+    var wrong = qs.length - score;
+    document.getElementById('lt-mist-title').textContent = wrong ? 'Your ' + wrong + (wrong === 1 ? ' mistake' : ' mistakes') : 'No mistakes. Excellent!';
     var lv = levels.filter(function (l) { return score >= l[0]; }).pop();
     document.getElementById('lt-score').textContent = score;
     document.getElementById('lt-band').textContent = lv[1];
-    document.getElementById('lt-cefr').textContent = '(CEFR ' + lv[2] + ')';
+    document.getElementById('lt-cefr').textContent = 'CEFR ' + lv[2] + ' · ' + cefrName[lv[2]];
     document.getElementById('lt-advice').textContent = lv[3];
+
+    // Skill bars
+    var box = document.getElementById('lt-skills'); box.innerHTML = '';
+    ['g', 'v', 'r'].forEach(function (k) {
+      if (!by[k]) return;
+      var row = el('div', 'lt-skill'), pct = by[k][0] / by[k][1] * 100;
+      row.appendChild(el('span', 'lt-skill__name', skills[k]));
+      row.appendChild(el('span', 'lt-skill__num', by[k][0] + '/' + by[k][1]));
+      var bar = el('span', 'lt-skill__bar'), fill = el('span', pct >= 75 ? 'is-good' : pct >= 50 ? 'is-mid' : 'is-low');
+      fill.dataset.w = pct; bar.appendChild(fill); row.appendChild(bar);
+      box.appendChild(row);
+    });
+
     var msg = 'Hi, I took the free IELTS level test on your website.\nMy score: ' + score + '/' + qs.length + ' (estimated band ' + lv[1] + ')\nAcademic or General:\nTarget band:\nTest date (if booked):\nI\'d like a free trial class.';
-    document.getElementById('lt-wa').href = form.dataset.wa.replace(/text=.*$/, 'text=') + encodeURIComponent(msg);
-    form.hidden = true; result.hidden = false; result.focus();
+    var base = form.dataset.wa.replace(/text=.*$/, 'text=');
+    document.getElementById('lt-wa').href = base + encodeURIComponent(msg);
+    var share = 'I scored ' + score + '/' + qs.length + ' on this free IELTS level test (estimated band ' + lv[1] + '). Takes 10 minutes. Can you beat me?\n' + 'https://www.casperacademy.in/ielts-level-test?utm_source=whatsapp&utm_medium=share&utm_campaign=level_test';
+    document.getElementById('lt-share').href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(share);
+
+    form.hidden = true; result.hidden = false; result.focus({ preventScroll: true });
     window.scrollTo({ top: result.getBoundingClientRect().top + window.scrollY - 110 });
+    // Animate the ring, marker and bars in
+    var ring = document.getElementById('lt-ring'), C = 2 * Math.PI * 52;
+    ring.style.strokeDasharray = C; ring.style.strokeDashoffset = C;
+    // Marker follows the band (scale labels 4.5, 5.5, 6.5, 7.5, 8+ sit at 0, 25, 50, 75, 100%)
+    var pos = [4, 19, 44, 69, 92][levels.indexOf(lv)];
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      ring.style.strokeDashoffset = C * (1 - score / qs.length);
+      document.getElementById('lt-dot').style.left = pos + '%';
+      box.querySelectorAll('[data-w]').forEach(function (f) { f.style.width = f.dataset.w + '%'; });
+    }); });
     if (window.fbq) fbq('trackCustom', 'LevelTestComplete', { score: score });
   }
+  document.getElementById('lt-share').addEventListener('click', function () { if (window.fbq) fbq('trackCustom', 'LevelTestShare'); });
 
   document.getElementById('lt-again').addEventListener('click', function () {
     form.reset(); result.hidden = true; form.hidden = false; show(0, true);
