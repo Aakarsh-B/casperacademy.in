@@ -88,6 +88,7 @@ include __DIR__ . '/partials/header.php';
         <a class="btn btn--outline" href="/ielts">Read more details</a>
       </div>
 
+<?php $tc_ref = 'home'; include __DIR__ . '/partials/test-cta.php'; ?>
 <?php include __DIR__ . '/partials/guide-cta.php'; ?>
     </div>
   </section>

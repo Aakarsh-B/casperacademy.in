@@ -33,7 +33,7 @@ $wa = wa_enquiry($course['short']);
           <a class="btn btn--outline" href="<?= $wa ?>" target="_blank" rel="noopener">Book a free trial class</a>
         </div>
 <?php if ($course['short'] === 'IELTS'): ?>
-        <p class="phero__aside">Not sure of your level? <a href="/ielts-level-test">Take a free level test</a> · <a href="/online-ielts-coaching">How online classes work</a></p>
+        <p class="phero__aside">Not sure of your level? <a href="/ielts-level-test?ref=ielts-page">Take a free level test</a> · <a href="/online-ielts-coaching">How online classes work</a></p>
 <?php elseif ($course['short'] === 'PTE'): ?>
         <p class="phero__aside"><a href="/online-pte-coaching">How our online PTE classes work</a></p>
 <?php endif; ?>
@@ -122,11 +122,15 @@ $list = array_values(array_filter($ACHIEVERS, fn($a) => empty($course['achievers
 if ($list) include __DIR__ . '/achievers.php';
 ?>
 
-<?php if (!empty($course['guide'])): ?>
   <section class="section section-guide">
-    <div class="wrap"><?php include __DIR__ . '/guide-cta.php'; ?></div>
+    <div class="wrap">
+      <?php $tc_ref = strtolower(preg_replace('/\W+/', '-', $course['short'])) . '-page';
+      if ($course['short'] === 'PTE') $tc_text = 'Not sure whether PTE or IELTS suits you? These free tests show your English level. A trainer checks your answers and tells you which exam is the faster route for you, on WhatsApp, free.';
+      if (stripos($course['short'], 'english') !== false) { $tc_level = 'elementary'; $tc_title = 'How good is your English? Take the free Elementary test'; }
+      include __DIR__ . '/test-cta.php'; ?>
+      <?php if (!empty($course['guide'])) include __DIR__ . '/guide-cta.php'; ?>
+    </div>
   </section>
-<?php endif; ?>
 
 <?php if (!empty($course['faqs'])): ?>
   <section class="section qa qa--course" id="faq">

@@ -65,5 +65,9 @@ include __DIR__ . '/partials/header.php';
       </div>
     </div>
   </section>
+
+  <section class="section section-guide">
+    <div class="wrap lp-narrow"><?php $tc_ref = 'guide-page'; $tc_title = 'Read the guide? Now find your level'; include __DIR__ . '/partials/test-cta.php'; ?></div>
+  </section>
 </main>
 <?php include __DIR__ . '/partials/footer.php'; ?>

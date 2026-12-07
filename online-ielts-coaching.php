@@ -1,6 +1,7 @@
 <?php
 $lp = [
   'short' => 'Online IELTS coaching', 'course' => 'IELTS', 'path' => '/online-ielts-coaching',
+  'test' => 'intermediate',
   'title' => 'Online IELTS Coaching in India | One-on-One Classes | Casper Academy',
   'description' => 'One-on-one online IELTS coaching for students anywhere in India. Live classes with your own trainer, essays corrected in class, speaking practice and mock tests, scheduled around your test date.',
   'kicker' => 'One-on-one · fully online',

@@ -1,6 +1,7 @@
 <?php
 $lp = [
   'short' => 'IELTS for nurses', 'course' => 'IELTS', 'path' => '/ielts-for-nurses',
+  'test' => 'advanced', 'test_title' => 'Aiming for 7.0? Take the free Advanced test',
   'title' => 'IELTS Coaching for Nurses | Online, Around Your Shifts | Casper Academy',
   'description' => 'One-on-one online IELTS Academic coaching for nurses going to the UK, Australia, Ireland and beyond. Classes scheduled around hospital shifts, with a focus on reaching high scores in every section.',
   'kicker' => 'For nurses and healthcare workers',

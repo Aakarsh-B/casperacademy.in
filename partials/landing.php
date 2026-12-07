@@ -44,7 +44,7 @@ $check = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L1
         <div class="phero__actions">
           <a class="btn btn--red" href="<?= $wa ?>" target="_blank" rel="noopener">Book a free trial class</a>
 <?php if ($lp['course'] === 'IELTS'): ?>
-          <a class="btn btn--outline" href="/ielts-level-test">Take the free level test</a>
+          <a class="btn btn--outline" href="/ielts-level-test?<?= !empty($lp['test']) ? 'test=' . $lp['test'] . '&amp;' : '' ?>ref=<?= e(trim($lp['path'], '/')) ?>">Take the free level test</a>
 <?php else: ?>
           <a class="btn btn--outline" href="tel:+918136835444">Call +91 81 36 835 444</a>
 <?php endif; ?>
@@ -116,9 +116,12 @@ $check = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L1
     </div>
   </section>
 
-<?php if ($lp['course'] === 'IELTS'): ?>
-  <section class="section section-guide"><div class="wrap lp-narrow"><?php include __DIR__ . '/guide-cta.php'; ?></div></section>
-<?php endif; ?>
+  <section class="section section-guide"><div class="wrap lp-narrow">
+    <?php $tc_level = $lp['test'] ?? null; $tc_ref = trim($lp['path'], '/'); if (!empty($lp['test_title'])) $tc_title = $lp['test_title'];
+    if ($lp['course'] !== 'IELTS') $tc_text = 'Not sure whether PTE or IELTS suits you? These free tests show your English level. A trainer checks your answers and tells you which exam is the faster route for you, on WhatsApp, free.';
+    include __DIR__ . '/test-cta.php'; ?>
+    <?php if ($lp['course'] === 'IELTS') include __DIR__ . '/guide-cta.php'; ?>
+  </div></section>
 
   <section class="section qa qa--course" id="faq">
     <div class="wrap qa__wrap">

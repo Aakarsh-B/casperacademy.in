@@ -19,6 +19,7 @@
           <button class="btn btn--red" type="submit">Calculate</button>
           <output class="calc__result" id="calc-result" aria-live="polite"></output>
         </div>
+        <p class="calc__test">No scores yet, or want to raise them? <a href="/ielts-level-test?ref=calculator">Take a free level test</a> and a trainer will tell you where you stand.</p>
       </form>
     </div>
   </section>

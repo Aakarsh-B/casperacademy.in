@@ -201,7 +201,7 @@ function blog_page($root, $m, $body_class, $main) {
 <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="alternate" type="application/rss+xml" title="Casper Academy blog" href="/blog/feed.xml" />
 <?php readfile("$root/partials/blog-wp-styles.html"); ?>
-<link rel='stylesheet' id='casper-site-css' href='/assets/css/style.css?ver=1.2.0' media='all' />
+<link rel='stylesheet' id='casper-site-css' href='/assets/css/style.css?ver=1.2.1' media='all' />
 <link rel='stylesheet' id='casper-blog-css' href='/assets/css/blog.css?ver=1.0.0' media='all' />
 <link rel="icon" href="/blog/wp-content/uploads/2021/09/logo-shortcut.png" sizes="32x32" />
 <link rel="icon" href="/blog/wp-content/uploads/2021/09/logo-shortcut.png" sizes="192x192" />
@@ -274,6 +274,16 @@ function blog_archive($root, $all, $list, $page, $total_pages, $base, $title, $c
 }
 
 /** One article (single.php in the old theme). */
+// Which free level test a blog post links to (partials/test-cta.php): null = the page with all three
+function blog_test_level($p) {
+  $t = strtolower($p['title']);
+  $cats = $p['categories'] ?? [];
+  if (preg_match('/pte|toefl|german|oet/', $t) || array_intersect($cats, ['pte-academic', 'toefl'])) return null;
+  if (preg_match('/band 7|band 8|8\.5|high band|high score|toughest|difficult|nurs/', $t)) return 'advanced';
+  if (in_array('english-skills', $cats, true) && !str_contains($t, 'ielts')) return 'elementary';
+  return 'intermediate';
+}
+
 function blog_single($p, $all, $cat_names) {
   $i = array_search($p['slug'], array_column($all, 'slug'), true);
   $prev = $all[$i + 1] ?? null;   // older
@@ -316,6 +326,7 @@ function blog_single($p, $all, $cat_names) {
         <div class="prose">
           <?= $p['content'] ?>
         </div>
+        <?php $tc_level = blog_test_level($p); $tc_ref = 'blog'; include dirname(__DIR__) . '/partials/test-cta.php'; ?>
         <?php include dirname(__DIR__) . '/partials/guide-cta.php'; ?>
         <nav class="article__pager" aria-label="More articles">
           <?php if ($prev) : ?>
@@ -331,6 +342,7 @@ function blog_single($p, $all, $cat_names) {
         <div class="aside-cta">
           <p class="aside-cta__title">Join the Best Institute for IELTS Preparation</p>
           <a class="btn btn--white" href="https://api.whatsapp.com/send?phone=918136835444&amp;text=Hi%2C%20I%20read%20your%20blog%20and%20I%27d%20like%20to%20know%20about%20IELTS%20%2F%20PTE%20classes." target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="aside-cta__link" href="/ielts-level-test?ref=blog">Free IELTS level test</a>
           <a class="aside-cta__link" href="/free-ielts-guide">Free IELTS guide (PDF)</a>
           <a class="aside-cta__link" href="tel:+918136835444">Call +91 81 36 835 444</a>
         </div>
