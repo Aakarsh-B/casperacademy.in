@@ -33,7 +33,7 @@ $wa = wa_enquiry($course['short']);
           <a class="btn btn--outline" href="<?= $wa ?>" target="_blank" rel="noopener">Book a free trial class</a>
         </div>
 <?php if ($course['short'] === 'IELTS'): ?>
-        <p class="phero__aside">Not sure of your level? <a href="/ielts-level-test">Take the free 10-minute level test</a> · <a href="/online-ielts-coaching">How online classes work</a></p>
+        <p class="phero__aside">Not sure of your level? <a href="/ielts-level-test">Take a free level test</a> · <a href="/online-ielts-coaching">How online classes work</a></p>
 <?php elseif ($course['short'] === 'PTE'): ?>
         <p class="phero__aside"><a href="/online-pte-coaching">How our online PTE classes work</a></p>
 <?php endif; ?>
