@@ -11,7 +11,7 @@
  */
 require_once __DIR__ . '/partials/helpers.php';
 require __DIR__ . '/partials/level-tests.php';
-$report_endpoint = '';
+$report_endpoint = 'https://script.google.com/macros/s/AKfycbxd-hpyVvHZKKO28e8ukLJ1oYxALMpTtUEInUKlP3WiBhhGpR-_iaU-95W2XG5pSFY/exec';
 
 $page = [
   'title' => 'Free IELTS Level Tests: Elementary, Intermediate & Advanced | Casper Academy',
