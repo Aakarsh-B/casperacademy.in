@@ -131,5 +131,5 @@ include __DIR__ . '/partials/header.php';
   </section>
 </main>
 <script type="application/json" id="lt-data"><?= json_encode($level_tests, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP) ?></script>
-<script src="/assets/js/level-test.js?v=6" defer></script>
+<script src="/assets/js/level-test.js?v=7" defer></script>
 <?php include __DIR__ . '/partials/footer.php'; ?>

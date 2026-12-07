@@ -89,6 +89,9 @@
     if (window.fbq) fbq('trackCustom', 'LevelTestStart', { test: key });
   });
   window.addEventListener('beforeunload', function (e) { if (inProgress) { e.preventDefault(); e.returnValue = ''; } });
+  // ?test=elementary|intermediate|advanced opens that test's intro directly (for links sent on WhatsApp and ads)
+  var startTest = (new URLSearchParams(location.search).get('test') || '').toLowerCase();
+  if (TESTS[startTest]) openIntro(startTest);
 
   // ---------- Steps ----------
   function render(focus) {
