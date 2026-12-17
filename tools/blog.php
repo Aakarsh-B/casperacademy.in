@@ -202,7 +202,7 @@ function blog_page($root, $m, $body_class, $main) {
 <link rel="alternate" type="application/rss+xml" title="Casper Academy blog" href="/blog/feed.xml" />
 <?php readfile("$root/partials/blog-wp-styles.html"); ?>
 <link rel='stylesheet' id='casper-site-css' href='/assets/css/style.css?ver=1.2.1' media='all' />
-<link rel='stylesheet' id='casper-blog-css' href='/assets/css/blog.css?ver=1.0.0' media='all' />
+<link rel='stylesheet' id='casper-blog-css' href='/assets/css/blog.css?ver=1.0.2' media='all' />
 <link rel="icon" href="/blog/wp-content/uploads/2021/09/logo-shortcut.png" sizes="32x32" />
 <link rel="icon" href="/blog/wp-content/uploads/2021/09/logo-shortcut.png" sizes="192x192" />
 <link rel="apple-touch-icon" href="/blog/wp-content/uploads/2021/09/logo-shortcut.png" />

@@ -33,14 +33,14 @@ $lp = [
   'extra' => [
     'title' => 'IELTS scores nurses usually need',
     'rows' => [
-      ['UK (NMC)', 'IELTS Academic: overall 7.0, with at least 7.0 in Listening, Reading and Speaking, and at least 6.5 in Writing.'],
+      ['UK (NMC)', 'IELTS Academic with at least 7.0 in Listening, Reading and Speaking, and at least 6.5 in Writing.'],
       ['Australia (NMBA)', 'IELTS Academic with high minimum scores in each section, set by the Nursing and Midwifery Board of Australia.'],
       ['Ireland, New Zealand, Canada and others', 'Each regulator sets its own minimums, and many also accept OET.'],
     ],
     'note' => 'Requirements change. Always confirm the current scores with your regulator before you book your test.',
   ],
   'faqs' => [
-    ['What IELTS score do nurses need for the UK?', 'The Nursing and Midwifery Council (NMC) asks for IELTS Academic with an overall score of 7.0, at least 7.0 in Listening, Reading and Speaking, and at least 6.5 in Writing. Confirm the current requirement with the NMC before booking.'],
+    ['What IELTS score do nurses need for the UK?', 'The Nursing and Midwifery Council (NMC) asks for IELTS Academic with at least 7.0 in Listening, Reading and Speaking, and at least 6.5 in Writing. There is no separate overall score requirement. Confirm the current requirement with the NMC before booking.'],
     ['Should nurses take IELTS Academic or General Training?', 'Nursing registration usually requires IELTS Academic. Check your regulator’s requirements, because General Training is not accepted for registration in most countries.'],
     ['Can I take classes around night shifts?', 'Yes. There is no fixed batch, so we schedule each class around your rota.'],
     ['IELTS or OET: which should I take?', 'Many nursing regulators, including the NMC, accept both. OET is healthcare-specific; IELTS is accepted more widely, including for visas and study. Choose based on what your regulator and visa accept.'],
