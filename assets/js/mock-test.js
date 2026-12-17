@@ -535,15 +535,9 @@
   }
 
   // ---------- Listening audio ----------
-  var durations = [];
+  var durations = mock.sections.listening.parts.map(function (p) { return p.duration || 330; });
+  var nextAudio = null;
   function startListening() {
-    var parts = mock.sections.listening.parts;
-    parts.forEach(function (p, i) {
-      if (durations[i]) return;
-      var a = new Audio(); a.preload = 'metadata';
-      a.addEventListener('loadedmetadata', function () { durations[i] = a.duration; });
-      a.src = p.audio;
-    });
     if (!S.listen) S.listen = { part: 0, t: 0 };
     if (S.listen.checkEnd) return;
     playPart(S.listen.part, S.listen.t || 0);
@@ -551,7 +545,8 @@
   function playPart(i, from) {
     var parts = mock.sections.listening.parts;
     stopAudio();
-    var a = audio = new Audio(parts[i].audio);
+    var a = audio = (nextAudio && nextAudio.dataset.part == i) ? nextAudio : new Audio(parts[i].audio);
+    nextAudio = null;
     a.volume = +$('mk-vol').value;
     a.preload = 'auto';
     S.listen.part = i;
@@ -561,6 +556,10 @@
     a.addEventListener('loadedmetadata', function () { durations[i] = a.duration; if (from && !started && live()) a.currentTime = from; });
     a.addEventListener('timeupdate', function () { if (live()) S.listen.t = a.currentTime; });
     a.addEventListener('playing', function () { started = true; if (live()) listenStatus(''); });
+    a.addEventListener('canplaythrough', function () {
+      // load the next part in the background so there is no gap between parts
+      if (live() && !nextAudio && i + 1 < parts.length) { nextAudio = new Audio(); nextAudio.dataset.part = i + 1; nextAudio.preload = 'auto'; nextAudio.src = parts[i + 1].audio; }
+    });
     a.addEventListener('ended', function () {
       if (!live()) return;
       S.listen.t = 0;
@@ -580,6 +579,7 @@
     clearInterval(saveTimer); saveTimer = setInterval(save, 3000);
   }
   function stopAudio() { var a = audio; audio = null; if (a) { a.pause(); a.removeAttribute('src'); a.load(); } }
+  function dropNext() { if (nextAudio) { nextAudio.removeAttribute('src'); nextAudio.load(); nextAudio = null; } }
   function listenStatus(html) {
     var bar = $('mk-listen-status');
     if (!bar) { bar = document.createElement('div'); bar.id = 'mk-listen-status'; bar.className = 'mk-listen-status'; parthead.after(bar); }
@@ -599,7 +599,7 @@
       [['Go back', null, false], [last ? 'Finish test' : 'Finish section', endSection, true]]);
   });
   function endSection() {
-    clearInterval(timerTick); clearInterval(saveTimer); stopAudio(); listenStatus('');
+    clearInterval(timerTick); clearInterval(saveTimer); stopAudio(); dropNext(); listenStatus('');
     $('mk-hidden').hidden = true;
     S.finished[secKey()] = true;
     S.si++;

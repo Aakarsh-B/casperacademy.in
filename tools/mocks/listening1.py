@@ -142,7 +142,7 @@ listening = {
  'title': 'Listening',
  'minutes': 30, 'check_seconds': 120,
  'parts': [
-  {'title': 'Part 1', 'instruction': 'Listen and answer questions 1–10.', 'audio': '/assets/audio/mock/listening-1-part-1.mp3',
+  {'title': 'Part 1', 'instruction': 'Listen and answer questions 1–10.', 'audio': '/assets/audio/mock/listening-1-part-1.mp3', 'duration': 318,
    'groups': [
     {'q': [1, 10], 'type': 'gap',
      'instructions': 'Complete the notes below. Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.',
@@ -164,7 +164,7 @@ listening = {
                  5: ['families', 'family'], 6: ['Marsden'], 7: ['Fenwick'], 8: ['07962448310', '07962 448 310', '07962 448310'],
                  9: ['leaflet'], 10: ['nuts', 'nut']}},
    ]},
-  {'title': 'Part 2', 'instruction': 'Listen and answer questions 11–20.', 'audio': '/assets/audio/mock/listening-1-part-2.mp3',
+  {'title': 'Part 2', 'instruction': 'Listen and answer questions 11–20.', 'audio': '/assets/audio/mock/listening-1-part-2.mp3', 'duration': 305,
    'groups': [
     {'q': [11, 14], 'type': 'mcq', 'instructions': 'Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>.',
      'items': [
@@ -185,7 +185,7 @@ listening = {
       {'n': 20, 'text': 'Orchard', 'answer': 'D'},
      ]},
    ]},
-  {'title': 'Part 3', 'instruction': 'Listen and answer questions 21–30.', 'audio': '/assets/audio/mock/listening-1-part-3.mp3',
+  {'title': 'Part 3', 'instruction': 'Listen and answer questions 21–30.', 'audio': '/assets/audio/mock/listening-1-part-3.mp3', 'duration': 347,
    'groups': [
     {'q': [21, 24], 'type': 'mcq', 'instructions': 'Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>.',
      'items': [
@@ -207,7 +207,7 @@ listening = {
       {'n': 30, 'text': 'Conclusion', 'answer': 'E'},
      ]},
    ]},
-  {'title': 'Part 4', 'instruction': 'Listen and answer questions 31–40.', 'audio': '/assets/audio/mock/listening-1-part-4.mp3',
+  {'title': 'Part 4', 'instruction': 'Listen and answer questions 31–40.', 'audio': '/assets/audio/mock/listening-1-part-4.mp3', 'duration': 264,
    'groups': [
     {'q': [31, 40], 'type': 'gap', 'instructions': 'Complete the notes below. Write <strong>ONE WORD ONLY</strong> for each answer.',
      'html': '<h4>Mangroves</h4>'

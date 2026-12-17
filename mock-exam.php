@@ -89,6 +89,6 @@ foreach (glob(__DIR__ . '/content/mocks/*.json') as $f) {
   <noscript><p class="mk-noscript">Please turn on JavaScript to take the mock test.</p></noscript>
 </div>
 <script id="mk-data" type="application/json"><?= json_encode($mocks, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
-<script src="/assets/js/mock-test.js?v=1"></script>
+<script src="/assets/js/mock-test.js?v=2"></script>
 </body>
 </html>

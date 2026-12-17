@@ -13,6 +13,7 @@
      "title": "Part 1",
      "instruction": "Listen and answer questions 1–10.",
      "audio": "/assets/audio/mock/listening-1-part-1.mp3",
+     "duration": 318,
      "groups": [
       {
        "q": [
@@ -72,6 +73,7 @@
      "title": "Part 2",
      "instruction": "Listen and answer questions 11–20.",
      "audio": "/assets/audio/mock/listening-1-part-2.mp3",
+     "duration": 305,
      "groups": [
       {
        "q": [
@@ -182,6 +184,7 @@
      "title": "Part 3",
      "instruction": "Listen and answer questions 21–30.",
      "audio": "/assets/audio/mock/listening-1-part-3.mp3",
+     "duration": 347,
      "groups": [
       {
        "q": [
@@ -297,6 +300,7 @@
      "title": "Part 4",
      "instruction": "Listen and answer questions 31–40.",
      "audio": "/assets/audio/mock/listening-1-part-4.mp3",
+     "duration": 264,
      "groups": [
       {
        "q": [
