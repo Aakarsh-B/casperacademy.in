@@ -1,3 +1,5 @@
 dist/
 social/*.zip
 social/weekly/*/
+tools/mocks/kokoro/
+tools/mocks/__pycache__/

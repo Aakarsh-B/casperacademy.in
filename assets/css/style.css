@@ -952,3 +952,18 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
   .lp-table th { width: 40%; }
 }
 .phero__aside { margin-top: 18px; font-size: .95rem; color: var(--muted); } .phero__aside a { color: var(--red); font-weight: 600; }
+
+/* Mock tests landing page (/ielts-mock-test) */
+.mt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.mt-card { display: flex; flex-direction: column; gap: 12px; padding: 28px; border: 1px solid var(--line); border-radius: 24px; background: var(--white); }
+.mt-card--locked { background: var(--mist); }
+.mt-card__tag { font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--red); }
+.mt-card--locked .mt-card__tag { color: var(--muted); }
+.mt-card__name { font-family: var(--serif); font-size: 1.6rem; line-height: 1.15; color: var(--navy); }
+.mt-card__list { display: grid; gap: 6px; color: var(--muted); padding-left: 1.1em; list-style: disc; }
+.mt-card__text { color: var(--muted); }
+.mt-card .btn { margin-top: auto; align-self: flex-start; }
+.mt-how { margin-top: clamp(48px, 7vw, 80px); max-width: 760px; }
+.mt-steps { margin-top: 20px; display: grid; gap: 14px; padding-left: 1.3em; list-style: decimal; }
+.mt-steps li { padding-left: 4px; }
+.mt-note { margin-top: 20px; color: var(--muted); font-size: .95rem; }

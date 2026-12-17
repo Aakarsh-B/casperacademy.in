@@ -59,7 +59,7 @@ foreach (glob("$root/*.php") as $file) {
   ob_start();
   (function () use ($file) { include $file; })();
   write("$out/$name.html", ob_get_clean());
-  if (!in_array($name, ['404'], true)) $pages[] = $name === 'index' ? '/' : "/$name";
+  if (!in_array($name, ['404', 'mock-exam'], true)) $pages[] = $name === 'index' ? '/' : "/$name";
   echo "$name.html\n";
 }
 

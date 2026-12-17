@@ -37,6 +37,7 @@
         <h2>Resources</h2>
         <ul>
           <li><a href="/ielts-level-test">Free IELTS level test</a></li>
+          <li><a href="/ielts-mock-test">Free IELTS mock test</a></li>
           <li><a href="/free-ielts-guide">Free IELTS guide (PDF)</a></li>
           <li><a href="/ielts#score-calculator">IELTS score calculator</a></li>
           <li><a href="/essay">IELTS essays</a></li>
