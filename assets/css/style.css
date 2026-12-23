@@ -963,6 +963,15 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
 .mt-card__list { display: grid; gap: 6px; color: var(--muted); padding-left: 1.1em; list-style: disc; }
 .mt-card__text { color: var(--muted); }
 .mt-card .btn { margin-top: auto; align-self: flex-start; }
+.mt-students { margin-top: clamp(32px, 5vw, 48px); padding: clamp(24px, 4vw, 40px); border: 1px solid var(--line); border-radius: 24px; background: var(--mist); }
+.mt-students__lead { margin-top: 12px; max-width: 680px; color: var(--muted); }
+.mt-sets { margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 28px; }
+.mt-set__name { font-size: 1.05rem; font-weight: 700; color: var(--navy); }
+.mt-set__list { margin-top: 12px; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+.mt-set__list a { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; border: 1px solid var(--line); border-radius: 12px; background: var(--white); color: var(--navy); font-weight: 600; text-decoration: none; }
+.mt-set__list a:hover, .mt-set__list a:focus-visible { border-color: var(--red); color: var(--red); }
+.mt-set__list svg { width: 17px; height: 17px; }
+.mt-students__btns { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; }
 .mt-how { margin-top: clamp(48px, 7vw, 80px); max-width: 760px; }
 .mt-steps { margin-top: 20px; display: grid; gap: 14px; padding-left: 1.3em; list-style: decimal; }
 .mt-steps li { padding-left: 4px; }

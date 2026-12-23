@@ -4,7 +4,8 @@
  * /mock-exam?mock=academic-1 (or general-1). Full screen, without the site header, laid out like the
  * computer-delivered exam: top bar (test taker, timer, Options / Help / Hide), part header, split screen
  * for Reading and Writing, and a bottom bar with every question number.
- * Content: content/mocks/<id>.json (all mocks are embedded; locked ones need an access code).
+ * Content: content/mocks/<id>.json (free mocks, embedded in the page) and content/mocks-locked.json (Mock 2
+ * onwards: only names, encrypted file addresses and the passcode-wrapped key; see tools/mocks/lock.py).
  * assets/js/mock-test.js runs the test, marks Listening and Reading in the browser (students see their
  * estimated bands), and posts the full report, including Writing, to the same Google Apps Script as the
  * level tests (tools/level-test/report-email.gs), which emails it to Casper Academy and logs the lead.
@@ -16,6 +17,7 @@ foreach (glob(__DIR__ . '/content/mocks/*.json') as $f) {
   $m = json_decode(file_get_contents($f), true);
   $mocks[$m['id']] = $m;
 }
+$locked = json_decode(file_get_contents(__DIR__ . '/content/mocks-locked.json'), true);
 ?><!doctype html>
 <html lang="en">
 <head>
@@ -24,7 +26,7 @@ foreach (glob(__DIR__ . '/content/mocks/*.json') as $f) {
   <title>IELTS-style mock test | Casper Academy</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="stylesheet" href="/assets/css/mock-test.css?v=1">
+  <link rel="stylesheet" href="/assets/css/mock-test.css?v=2">
 </head>
 <body class="mk" data-contrast="bw" data-size="regular">
 <div id="mk-app" data-endpoint="<?= e($report_endpoint) ?>" data-wa="<?= e(html_entity_decode(wa_link(''))) ?>">
@@ -89,6 +91,7 @@ foreach (glob(__DIR__ . '/content/mocks/*.json') as $f) {
   <noscript><p class="mk-noscript">Please turn on JavaScript to take the mock test.</p></noscript>
 </div>
 <script id="mk-data" type="application/json"><?= json_encode($mocks, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
-<script src="/assets/js/mock-test.js?v=2"></script>
+<script id="mk-locked" type="application/json"><?= json_encode($locked, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
+<script src="/assets/js/mock-test.js?v=3"></script>
 </body>
 </html>

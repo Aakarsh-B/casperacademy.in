@@ -4,6 +4,8 @@
  * Listening and Reading are marked here and shown as estimated bands; the full report (every answer,
  * plus the Writing) is posted to the Google Apps Script for the trainer.
  * Progress is saved in this browser, so a refresh or a dropped connection does not lose the test.
+ * Mock 2 onwards is for Casper students: the test and its recordings are encrypted files that are decrypted
+ * here with the students' passcode (see tools/mocks/lock.py). The passcode is asked once per device.
  */
 (function () {
   'use strict';
@@ -13,7 +15,73 @@
   var $ = function (id) { return document.getElementById(id); };
   var main = $('mk-main'), top = $('mk-top'), nav = $('mk-nav'), parthead = $('mk-parthead');
   var params = new URLSearchParams(location.search);
-  var mock = MOCKS[params.get('mock')] || MOCKS['academic-1'];
+  var LOCKED = JSON.parse(document.getElementById('mk-locked').textContent);
+  var lockedInfo = (LOCKED.mocks || []).filter(function (m) { return m.id === params.get('mock'); })[0];
+  if (lockedInfo) openLocked(lockedInfo); else run(MOCKS[params.get('mock')] || MOCKS['academic-1']);
+
+  // ---------- Passcode (locked mocks) ----------
+  function openLocked(info) {
+    var subtle = window.crypto && window.crypto.subtle, W = LOCKED.wrap, STORE = 'casper-mock-key', mockP = null;
+    document.title = info.name + ' | Casper Academy';
+    function bytes(b64) { return Uint8Array.from(atob(b64), function (c) { return c.charCodeAt(0); }); }
+    function screen(html) { main.className = 'mk-main mk-main--page'; main.innerHTML = '<div class="mk-page"><p class="mk-brand">Casper Academy · IELTS-style mock test</p><h1>' + info.name + '</h1>' + html + '</div>'; }
+    function getFile(key, url) {
+      return fetch(url).then(function (r) { if (!r.ok) throw new Error('network'); return r.arrayBuffer(); })
+        .then(function (b) { return subtle.decrypt({ name: 'AES-GCM', iv: new Uint8Array(b, 0, 12) }, key, new Uint8Array(b, 12)); });
+    }
+    function open(raw) {
+      screen('<p class="mk-lead" role="status">Opening the test…</p>');
+      subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']).then(function (key) {
+        return getFile(key, info.file).then(function (buf) {
+          var m = JSON.parse(new TextDecoder().decode(buf));
+          m.sections.listening.parts.forEach(function (p) {
+            var pending = null;
+            // p.load() downloads and decrypts this part once, then sets p.audio
+            p.load = function () {
+              if (!pending) pending = getFile(key, p.audio_bin).then(function (b) { p.audio = URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' })); })
+                .catch(function (e) { pending = null; throw e; });
+              return pending;
+            };
+          });
+          mockP = m;
+        });
+      }).then(function () { run(mockP); }, function () {
+        screen('<p class="mk-lead">The test could not be opened. Check your internet connection and try again.</p><div class="mk-actions"><button class="mk-btn mk-btn--big" id="mk-again" type="button">Try again</button></div>');
+        document.getElementById('mk-again').addEventListener('click', function () { open(raw); });
+      });
+    }
+    function ask() {
+      var wa = app.dataset.wa + encodeURIComponent('Hi, please send me the passcode for the ' + info.name + '.');
+      screen('<p class="mk-lead">This mock test is for Casper Academy students. Enter the passcode from your trainer to open it.</p>' +
+        '<form class="mk-form" id="mk-code-form" novalidate><label class="mk-field"><span>Passcode</span>' +
+        '<input id="mk-code" class="mk-code" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="40" aria-describedby="mk-code-err"></label>' +
+        '<p class="mk-err" id="mk-code-err" role="alert"></p>' +
+        '<div class="mk-actions"><button class="mk-btn mk-btn--big" id="mk-code-btn" type="submit">Open the test</button><a class="mk-btn mk-btn--ghost" href="' + wa.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '" target="_blank" rel="noopener">Ask for the passcode</a></div></form>' +
+        '<p class="mk-small">You only need to enter it once on this device. Not a student yet? <a href="/mock-exam?mock=' + info.id.replace(/\d+$/, '1') + '">Take the free mock test</a>.</p>');
+      var input = document.getElementById('mk-code'), err = document.getElementById('mk-code-err'), btn = document.getElementById('mk-code-btn');
+      input.focus();
+      if (!subtle) { err.textContent = 'This browser cannot open the test. Please use an up-to-date version of Chrome, Edge, Firefox or Safari.'; btn.disabled = true; return; }
+      document.getElementById('mk-code-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var code = input.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+        if (!code) { err.textContent = 'Please enter the passcode.'; input.focus(); return; }
+        err.textContent = ''; btn.disabled = true; btn.textContent = 'Checking…';
+        subtle.importKey('raw', new TextEncoder().encode(code), 'PBKDF2', false, ['deriveKey'])
+          .then(function (k) { return subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: bytes(W.salt), iterations: W.iter }, k, { name: 'AES-GCM', length: 256 }, false, ['decrypt']); })
+          .then(function (k) { return subtle.decrypt({ name: 'AES-GCM', iv: bytes(W.iv) }, k, bytes(W.key)); })
+          .then(function (raw) {
+            raw = new Uint8Array(raw);
+            try { localStorage.setItem(STORE, JSON.stringify({ v: W.iv, k: btoa(String.fromCharCode.apply(null, raw)) })); } catch (e2) {}
+            open(raw);
+          }, function () { btn.disabled = false; btn.textContent = 'Open the test'; err.textContent = 'That passcode is not right. Check it with your trainer.'; input.select(); });
+      });
+    }
+    var saved = null; try { saved = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) {}
+    if (subtle && saved && saved.v === W.iv) open(bytes(saved.k)); else ask();   // a new passcode asks every device again
+  }
+
+  // ---------- The test ----------
+  function run(mock) {
   var ref = (params.get('ref') || '').replace(/[^\w\- ]/g, '').slice(0, 40);
   var KEY = 'casper-mock:' + mock.id;
   var NAMES = { listening: 'Listening', reading: 'Reading', writing: 'Writing' };
@@ -176,13 +244,24 @@
       '<h2 class="mk-caps">Information for candidates</h2><ul>' + info[2].map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>' +
       (k === 'listening' ? soundCheck() : '') +
       '<div class="mk-actions"><button class="mk-btn mk-btn--big" id="mk-start" type="button">Start test</button></div>');
-    if (k === 'listening') bindSoundCheck();
+    if (k === 'listening') { bindSoundCheck(); needAudio(0, [$('mk-snd'), $('mk-start')]); }
     $('mk-start').addEventListener('click', function () { startSection(); });
   }
   function soundCheck() {
     return '<div class="mk-sound"><h2>Test your sound</h2><p>Put on your headphones and click <strong>Play sound</strong>. You will hear the start of the recording. Adjust the volume so that you can hear it clearly.</p>' +
       '<div class="mk-actions"><button class="mk-btn mk-btn--ghost" id="mk-snd" type="button">Play sound</button>' +
       '<label class="mk-vol mk-vol--inline">Volume <input type="range" id="mk-vol2" min="0" max="1" step="0.05" value="0.9"></label></div></div>';
+  }
+  // Locked mocks: download the recording for part i first; the buttons stay off until it is ready
+  function needAudio(i, btns) {
+    var p = mock.sections.listening.parts[i];
+    if (!p.load || p.audio) return;
+    var labels = btns.map(function (b) { return b.textContent; }), start = btns[btns.length - 1];
+    btns.forEach(function (b) { b.disabled = true; }); start.textContent = 'Loading the recording…';
+    p.load().then(function () { btns.forEach(function (b, j) { b.disabled = false; b.textContent = labels[j]; }); }, function () {
+      start.disabled = false; start.textContent = 'Could not load the recording. Try again';
+      start.addEventListener('click', function again(e) { e.stopImmediatePropagation(); start.removeEventListener('click', again, true); start.textContent = labels[labels.length - 1]; needAudio(i, btns); }, true);
+    });
   }
   var sndAudio = null;
   function bindSoundCheck() {
@@ -215,6 +294,7 @@
     if (k === 'listening' && S.listen) {
       // audio needs a click to start again
       page('<h1>Continue Listening</h1><p>The recording will continue from Part ' + (S.listen.part + 1) + ', where you stopped.</p><div class="mk-actions"><button class="mk-btn mk-btn--big" id="mk-start" type="button">Continue</button></div>');
+      if (!S.listen.checkEnd) needAudio(S.listen.part, [$('mk-start')]);
       $('mk-start').addEventListener('click', startSection);
       return;
     }
@@ -536,7 +616,7 @@
 
   // ---------- Listening audio ----------
   var durations = mock.sections.listening.parts.map(function (p) { return p.duration || 330; });
-  var nextAudio = null;
+  var nextAudio = null, waiting = 0;
   function startListening() {
     if (!S.listen) S.listen = { part: 0, t: 0 };
     if (S.listen.checkEnd) return;
@@ -545,6 +625,19 @@
   function playPart(i, from) {
     var parts = mock.sections.listening.parts;
     stopAudio();
+    if (!parts[i].audio) {
+      var turn = ++waiting;
+      S.listen.part = i; S.listen.t = from || 0;
+      if (S.part.listening !== i) showPart(i);
+      listenStatus('Loading the recording…');
+      parts[i].load().then(function () { if (turn === waiting) playPart(i, from); }, function () {
+        if (turn !== waiting) return;
+        listenStatus('The recording could not be loaded. Check your internet connection. <button type="button" class="mk-btn mk-btn--small" id="mk-retry-audio">Try again</button>');
+        $('mk-retry-audio').addEventListener('click', function () { playPart(i, from); });
+      });
+      return;
+    }
+    waiting++;
     var a = audio = (nextAudio && nextAudio.dataset.part == i) ? nextAudio : new Audio(parts[i].audio);
     nextAudio = null;
     a.volume = +$('mk-vol').value;
@@ -558,7 +651,9 @@
     a.addEventListener('playing', function () { started = true; if (live()) listenStatus(''); });
     a.addEventListener('canplaythrough', function () {
       // load the next part in the background so there is no gap between parts
-      if (live() && !nextAudio && i + 1 < parts.length) { nextAudio = new Audio(); nextAudio.dataset.part = i + 1; nextAudio.preload = 'auto'; nextAudio.src = parts[i + 1].audio; }
+      if (!live() || nextAudio || i + 1 >= parts.length) return;
+      if (!parts[i + 1].audio) { parts[i + 1].load().catch(function () {}); return; }
+      nextAudio = new Audio(); nextAudio.dataset.part = i + 1; nextAudio.preload = 'auto'; nextAudio.src = parts[i + 1].audio;
     });
     a.addEventListener('ended', function () {
       if (!live()) return;
@@ -599,7 +694,7 @@
       [['Go back', null, false], [last ? 'Finish test' : 'Finish section', endSection, true]]);
   });
   function endSection() {
-    clearInterval(timerTick); clearInterval(saveTimer); stopAudio(); dropNext(); listenStatus('');
+    waiting++; clearInterval(timerTick); clearInterval(saveTimer); stopAudio(); dropNext(); listenStatus('');
     $('mk-hidden').hidden = true;
     S.finished[secKey()] = true;
     S.si++;
@@ -669,7 +764,7 @@
       '<p class="mk-send" id="mk-send" role="status"></p><button type="button" class="mk-btn mk-btn--ghost" id="mk-send-retry" hidden>Try sending again</button>' +
       '<div class="mk-next"><h2>What next?</h2><p>A Casper Academy trainer has your full answers and will message you on WhatsApp to go through what you got wrong and what to work on.</p>' +
       '<div class="mk-actions"><a class="mk-btn" href="' + esc(wa) + '" target="_blank" rel="noopener">Message us on WhatsApp</a><a class="mk-btn mk-btn--ghost" href="/ielts-mock-test">Back to mock tests</a></div>' +
-      '<p class="mk-small">More full mock tests are available to Casper Academy students.</p></div>');
+      '<p class="mk-small">' + (mock.free ? 'More full mock tests are available to Casper Academy students.' : 'Choose your next mock test from the list on the mock tests page.') + '</p></div>');
     send(R);
   }
 
@@ -741,5 +836,6 @@
   } else {
     if (saved && saved.done) clearSaved();
     startScreen();
+  }
   }
 })();
