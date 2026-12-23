@@ -70,13 +70,6 @@
    "file": "/assets/mocks/academic-10.d9f296e4a9b6.bin"
   },
   {
-   "id": "academic-11",
-   "n": 11,
-   "name": "Academic Mock Test 11",
-   "module": "Academic",
-   "file": "/assets/mocks/academic-11.678305cfa345.bin"
-  },
-  {
    "id": "general-2",
    "n": 2,
    "name": "General Training Mock Test 2",
@@ -138,13 +131,6 @@
    "name": "General Training Mock Test 10",
    "module": "General Training",
    "file": "/assets/mocks/general-10.eab95bac7325.bin"
-  },
-  {
-   "id": "general-11",
-   "n": 11,
-   "name": "General Training Mock Test 11",
-   "module": "General Training",
-   "file": "/assets/mocks/general-11.d230ed1f954b.bin"
   }
  ]
 }
