@@ -92,6 +92,6 @@ $locked = json_decode(file_get_contents(__DIR__ . '/content/mocks-locked.json'),
 </div>
 <script id="mk-data" type="application/json"><?= json_encode($mocks, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
 <script id="mk-locked" type="application/json"><?= json_encode($locked, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
-<script src="/assets/js/mock-test.js?v=3"></script>
+<script src="/assets/js/mock-test.js?v=4"></script>
 </body>
 </html>

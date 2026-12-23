@@ -1,5 +1,6 @@
 {
  "id": "academic-1",
+ "rev": 2,
  "name": "Academic Mock Test 1",
  "module": "Academic",
  "free": true,
@@ -12,128 +13,146 @@
     {
      "title": "Part 1",
      "instruction": "Listen and answer questions 1–10.",
-     "audio": "/assets/audio/mock/listening-1-part-1.mp3",
-     "duration": 318,
+     "audio": "/assets/audio/mock/listening-1-part-1-v2.mp3",
      "groups": [
       {
-       "q": [
-        1,
-        10
-       ],
        "type": "gap",
-       "instructions": "Complete the notes below. Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.",
-       "html": "<h4>Greenfield Community Centre: cookery classes</h4><p><strong>Course:</strong> Cooking for Beginners</p><p><strong>Day:</strong> <span class=\"mk-example\">Wednesday</span></p><p><strong>Start time:</strong> [[1]] pm</p><p><strong>Length of course:</strong> [[2]] weeks</p><p><strong>Cost:</strong> £[[3]] (member price)</p><p><strong>Students must bring:</strong> an [[4]]</p><p><strong>In the final week,</strong> students cook a meal for their [[5]]</p><h4>Booking details</h4><p><strong>Name:</strong> Daniel [[6]]</p><p><strong>Address:</strong> 14 [[7]] Street</p><p><strong>Mobile number:</strong> [[8]]</p><p><strong>Heard about the course from:</strong> a [[9]] in the library</p><p><strong>Food allergy:</strong> [[10]]</p>",
+       "html": "<h4>Greenfield Community Centre: cookery course</h4><ul><li>Day of the new beginners’ class: [[1]]</li><li>Number of lessons: [[2]]</li><li>Price for members: £[[3]]</li><li>Students should bring a [[4]] with a lid</li><li>In the last class, students cook for local [[5]]</li><li>The teacher has worked in a [[6]] and on a ship</li></ul><h5>Booking details</h5><ul><li>Address: 40 [[7]] Street</li><li>Course was recommended by his [[8]]</li><li>Cannot eat [[9]]</li><li>Evening parking is available at the [[10]]</li></ul>",
        "answers": {
         "1": [
-         "7.15",
-         "7:15",
-         "7.15pm",
-         "7:15pm",
-         "quarter past seven",
-         "19.15",
-         "19:15"
+         "Tuesday",
+         "Tuesdays"
         ],
         "2": [
          "10",
          "ten"
         ],
         "3": [
-         "135"
+         "142"
         ],
         "4": [
-         "apron"
+         "container"
         ],
         "5": [
-         "families",
-         "family"
+         "pensioners"
         ],
         "6": [
-         "Marsden"
+         "hospital"
         ],
         "7": [
-         "Fenwick"
+         "Wrexford"
         ],
         "8": [
-         "07962448310",
-         "07962 448 310",
-         "07962 448310"
+         "dentist"
         ],
         "9": [
-         "leaflet"
+         "shellfish"
         ],
         "10": [
-         "nuts",
-         "nut"
+         "library"
         ]
-       }
+       },
+       "q": [
+        1,
+        10
+       ],
+       "instructions": "Complete the notes below. Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer."
       }
-     ]
+     ],
+     "duration": 329.2
     },
     {
      "title": "Part 2",
      "instruction": "Listen and answer questions 11–20.",
-     "audio": "/assets/audio/mock/listening-1-part-2.mp3",
-     "duration": 305,
+     "audio": "/assets/audio/mock/listening-1-part-2-v2.mp3",
      "groups": [
       {
-       "q": [
-        11,
-        14
-       ],
        "type": "mcq",
-       "instructions": "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>.",
        "items": [
         {
          "n": 11,
-         "text": "What does Helen say about the volunteer scheme?",
+         "text": "Which people would Helen like to see more of as volunteers?",
          "options": [
-          "It started when the park opened.",
-          "It has grown quickly in recent years.",
-          "Most of its volunteers are retired."
+          "students",
+          "people with full-time jobs",
+          "people who no longer work"
          ],
-         "answer": "B"
+         "answer": "C"
         },
         {
          "n": 12,
-         "text": "Volunteers are asked to",
+         "text": "What does Helen ask volunteers to do?",
          "options": [
-          "come at least once every week.",
-          "attend a minimum of two sessions a month.",
-          "stay with the scheme for at least six months."
+          "attend at least once a week",
+          "inform staff if they are unable to come",
+          "stay with the scheme until the summer"
          ],
          "answer": "B"
         },
         {
          "n": 13,
-         "text": "Before using machines with engines, volunteers must",
+         "text": "Volunteers who want to use machines with engines",
          "options": [
-          "complete a separate training course.",
-          "ask a ranger for permission.",
-          "watch a safety video."
+          "need to complete some training first.",
+          "must show that they have used them before.",
+          "should get permission from a ranger."
          ],
          "answer": "A"
         },
         {
          "n": 14,
-         "text": "What does Helen say about clothing?",
+         "text": "What does Helen recommend that regular volunteers should buy?",
          "options": [
-          "Volunteers need to bring their own waterproofs.",
-          "Volunteers should buy suitable boots.",
-          "Gloves must be returned after each session."
+          "gloves",
+          "waterproof jackets",
+          "boots"
          ],
-         "answer": "A"
+         "answer": "C"
         }
-       ]
+       ],
+       "q": [
+        11,
+        14
+       ],
+       "instructions": "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
       },
       {
-       "q": [
-        15,
-        20
-       ],
        "type": "select",
-       "instructions": "Label the map below. Choose the correct letter, <strong>A–H</strong>, for questions 15–20.",
+       "items": [
+        {
+         "n": 15,
+         "text": "volunteer hut",
+         "answer": "B"
+        },
+        {
+         "n": 16,
+         "text": "tree nursery",
+         "answer": "G"
+        },
+        {
+         "n": 17,
+         "text": "bird hide",
+         "answer": "C"
+        },
+        {
+         "n": 18,
+         "text": "picnic area",
+         "answer": "F"
+        },
+        {
+         "n": 19,
+         "text": "adventure playground",
+         "answer": "E"
+        },
+        {
+         "n": 20,
+         "text": "orchard",
+         "answer": "A"
+        }
+       ],
+       "letters_only": true,
        "image": "/assets/img/mock/listening-1-map.svg",
-       "image_alt": "Map of Ashcombe Country Park with locations labelled A to H",
+       "image_alt": "Map with locations labelled A to H",
        "options": [
         "A",
         "B",
@@ -144,210 +163,177 @@
         "G",
         "H"
        ],
-       "letters_only": true,
-       "items": [
-        {
-         "n": 15,
-         "text": "Volunteer hut",
-         "answer": "G"
-        },
-        {
-         "n": 16,
-         "text": "Bird hide",
-         "answer": "C"
-        },
-        {
-         "n": 17,
-         "text": "Picnic area",
-         "answer": "H"
-        },
-        {
-         "n": 18,
-         "text": "Tree nursery",
-         "answer": "A"
-        },
-        {
-         "n": 19,
-         "text": "Adventure playground",
-         "answer": "F"
-        },
-        {
-         "n": 20,
-         "text": "Orchard",
-         "answer": "D"
-        }
-       ]
+       "q": [
+        15,
+        20
+       ],
+       "instructions": "Label the map below. Choose the correct letter, <strong>A–H</strong>, for each question."
       }
-     ]
+     ],
+     "duration": 324.3
     },
     {
      "title": "Part 3",
      "instruction": "Listen and answer questions 21–30.",
-     "audio": "/assets/audio/mock/listening-1-part-3.mp3",
-     "duration": 347,
+     "audio": "/assets/audio/mock/listening-1-part-3-v2.mp3",
      "groups": [
       {
-       "q": [
-        21,
-        24
-       ],
        "type": "mcq",
-       "instructions": "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>.",
        "items": [
         {
          "n": 21,
-         "text": "Why did Maya and Tom choose food waste as their topic?",
+         "text": "What made Maya and Tom choose food waste as their topic?",
          "options": [
-          "Their tutor suggested it.",
-          "Maya had worked in a café.",
-          "They had seen the problem themselves."
+          "Maya’s experience of working in a café",
+          "something they saw in the canteen",
+          "a suggestion made by their tutor"
          ],
-         "answer": "C"
+         "answer": "B"
         },
         {
          "n": 22,
-         "text": "What problem did they have with their survey?",
+         "text": "What was the problem with question five in the survey?",
          "options": [
-          "Too few students replied.",
-          "One question was misunderstood.",
-          "It took too long to complete."
+          "It could be understood in different ways.",
+          "Many students did not answer it.",
+          "It came at the end of a long survey."
          ],
-         "answer": "B"
+         "answer": "A"
         },
         {
          "n": 23,
-         "text": "What surprised them most about the canteen’s food waste?",
+         "text": "What surprised the students most when they visited the kitchen?",
          "options": [
-          "the amount of bread thrown away",
-          "how much food was wasted before it was served",
-          "the waste from vegetarian meals"
+          "the attitude of the staff",
+          "the amount of bread that was thrown away",
+          "the stage at which much of the food was wasted"
          ],
-         "answer": "B"
-        },
-        {
-         "n": 24,
-         "text": "What does Tom think about the canteen’s booking app?",
-         "options": [
-          "Few students are likely to use it.",
-          "It should be made compulsory.",
-          "It will save students money."
-         ],
-         "answer": "A"
-        }
-       ]
-      },
-      {
-       "q": [
-        25,
-        26
-       ],
-       "type": "multi",
-       "instructions": "Choose <strong>TWO</strong> letters, <strong>A–E</strong>.",
-       "text": "Which TWO recommendations will Maya and Tom include in their report?",
-       "options": [
-        "using smaller plates",
-        "selling smaller portions at a lower price",
-        "a weekly display of food waste",
-        "training for kitchen staff",
-        "removing trays"
-       ],
-       "answer": [
-        "B",
-        "C"
-       ]
-      },
-      {
-       "q": [
-        27,
-        30
-       ],
-       "type": "select",
-       "instructions": "What do Maya and Tom decide to do about each section of their report? Choose <strong>FOUR</strong> answers from the box and select the correct letter, <strong>A–E</strong>, next to questions 27–30.",
-       "box_title": "Actions",
-       "options": [
-        "shorten it",
-        "add more data",
-        "move part of it to the appendix",
-        "rewrite it completely",
-        "ask their tutor for advice"
-       ],
-       "items": [
-        {
-         "n": 27,
-         "text": "Introduction",
-         "answer": "A"
-        },
-        {
-         "n": 28,
-         "text": "Methods",
          "answer": "C"
         },
         {
-         "n": 29,
-         "text": "Results",
+         "n": 24,
+         "text": "What does Tom think about the new app?",
+         "options": [
+          "It will save students money.",
+          "Its effects will not last.",
+          "It should be tested at another college first."
+         ],
          "answer": "B"
+        },
+        {
+         "n": 25,
+         "text": "Which recommendation do the students agree to make?",
+         "options": [
+          "using plates that are smaller",
+          "removing trays from the canteen",
+          "offering a choice of portion sizes"
+         ],
+         "answer": "C"
+        }
+       ],
+       "q": [
+        21,
+        25
+       ],
+       "instructions": "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+      },
+      {
+       "type": "select",
+       "items": [
+        {
+         "n": 26,
+         "text": "Introduction",
+         "answer": "E"
+        },
+        {
+         "n": 27,
+         "text": "Methods",
+         "answer": "D"
+        },
+        {
+         "n": 28,
+         "text": "Results",
+         "answer": "G"
+        },
+        {
+         "n": 29,
+         "text": "Discussion",
+         "answer": "A"
         },
         {
          "n": 30,
          "text": "Conclusion",
-         "answer": "E"
+         "answer": "B"
         }
-       ]
+       ],
+       "box_title": "Actions",
+       "options": [
+        "look for the source of some information",
+        "leave it as it is",
+        "ask their tutor for advice",
+        "move part of it",
+        "remove part of it",
+        "redraw the charts",
+        "add some information"
+       ],
+       "q": [
+        26,
+        30
+       ],
+       "instructions": "What do the students decide to do about each of the following sections of their report? Choose <strong>FIVE</strong> answers from the box and select the correct letter, A–G, for each question."
       }
-     ]
+     ],
+     "duration": 395.1
     },
     {
      "title": "Part 4",
      "instruction": "Listen and answer questions 31–40.",
-     "audio": "/assets/audio/mock/listening-1-part-4.mp3",
-     "duration": 264,
+     "audio": "/assets/audio/mock/listening-1-part-4-v2.mp3",
      "groups": [
       {
+       "type": "gap",
+       "html": "<h4>Mangrove forests</h4><h5>Background</h5><ul><li>In the past, mangrove areas were regarded as [[31]]</li></ul><h5>How mangroves survive</h5><ul><li>Thin roots that grow upwards supply the tree with [[32]]</li><li>In some species, salt is removed through the [[33]]</li><li>Seeds begin to grow on the tree; young plants can float for [[34]]</li></ul><h5>Why they are important</h5><ul><li>They reduce the force of waves, but cannot protect people from a [[35]]</li><li>They act as a [[36]] for fish</li><li>When a forest is cleared, most of the carbon comes from the [[37]]</li></ul><h5>Loss and restoration</h5><ul><li>Shrimp ponds are often abandoned because of [[38]]</li><li>In the Philippines, trees were planted in unsuitable places because the land had no [[39]]</li><li>Better projects start by removing [[40]], so that sea water can return</li></ul>",
+       "answers": {
+        "31": [
+         "wasteland"
+        ],
+        "32": [
+         "oxygen"
+        ],
+        "33": [
+         "leaves"
+        ],
+        "34": [
+         "months"
+        ],
+        "35": [
+         "tsunami"
+        ],
+        "36": [
+         "nursery"
+        ],
+        "37": [
+         "soil"
+        ],
+        "38": [
+         "disease"
+        ],
+        "39": [
+         "owners",
+         "owner"
+        ],
+        "40": [
+         "walls"
+        ]
+       },
        "q": [
         31,
         40
        ],
-       "type": "gap",
-       "instructions": "Complete the notes below. Write <strong>ONE WORD ONLY</strong> for each answer.",
-       "html": "<h4>Mangroves</h4><h5>Where they grow</h5><ul><li>Along tropical and subtropical coasts, mostly between 30°N and 30°S</li><li>In [[31]] water, a mixture of fresh water and sea water</li></ul><h5>Adaptations</h5><ul><li>Roots: some grow up out of the mud to take in [[32]]</li><li>Leaves: some species remove salt through special [[33]]</li><li>Seeds: begin to grow while still attached to the [[34]]</li></ul><h5>Why mangroves matter</h5><ul><li>Reduce the height of waves and limit [[35]] during storms</li><li>Provide shelter for young [[36]]</li><li>Store large amounts of [[37]]: up to four times more than rainforests</li></ul><h5>Threats</h5><ul><li>Since 1980, around a [[38]] of the world’s mangroves have been lost</li><li>Main cause: land cleared for fish and [[39]] farms</li></ul><h5>Restoration</h5><ul><li>Early projects often failed because the wrong [[40]] were planted</li></ul>",
-       "answers": {
-        "31": [
-         "brackish"
-        ],
-        "32": [
-         "oxygen",
-         "air"
-        ],
-        "33": [
-         "glands"
-        ],
-        "34": [
-         "tree",
-         "parent"
-        ],
-        "35": [
-         "flooding",
-         "floods"
-        ],
-        "36": [
-         "fish"
-        ],
-        "37": [
-         "carbon"
-        ],
-        "38": [
-         "fifth"
-        ],
-        "39": [
-         "shrimp",
-         "shrimps"
-        ],
-        "40": [
-         "species"
-        ]
-       }
+       "instructions": "Complete the notes below. Write <strong>ONE WORD ONLY</strong> for each answer."
       }
-     ]
+     ],
+     "duration": 323.5
     }
    ]
   },
@@ -357,202 +343,192 @@
    "parts": [
     {
      "title": "Part 1",
-     "instruction": "You should spend about 20 minutes on questions 1–13, which are based on Reading Passage 1.",
      "passage": {
-      "title": "The bicycle: two centuries of change",
+      "title": "The bicycle: an obvious idea that took its time",
       "paras": [
        [
         null,
-        "Few machines have changed as much, or as often, as the bicycle. Today it is so familiar that it is easy to forget how strange the first versions looked, and how many problems had to be solved before the bicycle became the practical, comfortable machine that hundreds of millions of people now ride every day."
+        "A bicycle consists of two wheels, a frame, a saddle and a chain, and contains almost nothing that could not have been made by a skilled medieval blacksmith. It is therefore surprising that nobody seems to have made one before the nineteenth century. The absence has troubled people sufficiently for them to fill it. When a sketch of a remarkably modern bicycle was discovered in the 1970s, during the restoration of a manuscript by Leonardo da Vinci, it was reproduced all over the world. Most scholars now believe that the drawing was added long after Leonardo’s death, possibly while the manuscript was being repaired."
        ],
        [
         null,
-        "The story is usually said to begin in 1817, when a German official named Karl Drais demonstrated what he called a ‘running machine’. It had two wheels in a line and a wooden frame, but no pedals: the rider sat on the frame and pushed against the ground with his feet. On his first public ride, Drais covered around 13 kilometres in less than an hour, considerably faster than walking. The machine was briefly fashionable among wealthy young men in Germany, France and Britain, but it was heavy, it was useless on the rough roads of the time, and riders who used the pavements instead were unpopular with pedestrians. Within a few years, several cities had banned it, and interest faded."
+        "The first machine that can be regarded with confidence as an ancestor of the bicycle was demonstrated in Germany in 1817 by Karl Drais, a forestry official. It had two wheels in a line and a wooden frame, but no pedals: the rider pushed himself along with his feet. The harvest of the previous year had been disastrous, and the price of oats had risen so steeply that many horses starved. It has often been suggested that Drais was looking for something to replace them. The theory is attractive, but direct evidence for it is thin. On his first public ride he covered some thirteen kilometres in under an hour, and for a season or two the machine was the height of fashion. The roads, however, were so bad that riders took to the pavements, to the fury of pedestrians, and one city after another prohibited it. Drais, whose design had been freely copied by others, died without a penny."
        ],
        [
         null,
-        "For several decades, little progress was made. Then, in the 1860s, French makers began fixing pedals directly to the front wheel. These machines, known as velocipedes, could be ridden without touching the ground, but they had iron tyres on wooden wheels, and on cobbled streets the ride was so uncomfortable that English speakers gave them the nickname ‘boneshakers’. Even so, they were a commercial success. Riding schools opened in Paris, London and New York, and for a short period cycling became a popular hobby."
+        "Pedals were added in Paris in the 1860s. Whether the credit belongs to the carriage maker Pierre Michaux or to a young mechanic named Pierre Lallement was a matter of bitter dispute at the time, and remains so. The new velocipede had iron tyres, and was known in English as the ‘boneshaker’, yet it sold in large numbers, and riding schools opened on both sides of the Atlantic. The French might have dominated the industry for decades had it not been for the war with Prussia in 1870, when their workshops were turned over to the production of weapons. The lead passed to England, and in particular to Coventry, where manufacturers of sewing machines were looking for something else to make."
        ],
        [
         null,
-        "Because the pedals were attached to the front wheel, each turn of the pedals moved the machine forward by exactly one turn of the wheel. Makers soon realised that a larger front wheel would carry the rider further with every turn, and by the 1870s front wheels had grown to as much as one and a half metres across. These ‘high-wheelers’, later called penny-farthings, were faster and, thanks to their size and new rubber tyres, smoother than the boneshaker. But they were also dangerous. The rider sat high above the front wheel, and if the wheel hit a stone or a hole, he could be thrown over the handlebars head first. Riding them was largely a sport for athletic young men, and most other people kept their distance."
+        "As the pedals were fixed directly to the front wheel, one turn of the legs produced one turn of the wheel, and the only way to go faster was to make the wheel bigger. By the 1870s it had reached a metre and a half in diameter. The ‘penny-farthing’ was swift and, with its rubber tyres, comparatively smooth, but its rider sat almost directly above the front axle, and any obstacle was liable to send him over the handlebars head first. For the young men who rode it, the risk was part of the appeal. Women and older people who wished to cycle were generally directed to the tricycle, of which even Queen Victoria ordered an example."
        ],
        [
         null,
-        "The breakthrough came in 1885, when the English inventor John Kemp Starley produced the Rover. It had two wheels of similar size, the rider sat between them, and the pedals turned the back wheel by means of a chain. Because the chain could be connected to gears of different sizes, the wheel no longer needed to be enormous to travel fast. The new design was soon described as the ‘safety bicycle’, and within a few years almost every manufacturer had copied it. The last major problem, comfort, was solved by the air-filled tyre. A Scottish vet, John Boyd Dunlop, developed one in 1888 for his young son’s tricycle, and the idea was quickly adapted for bicycles."
+        "In 1885 John Kemp Starley of Coventry introduced the Rover. It had wheels of nearly equal size, with the rider seated between them, and a chain linked the pedals to the back wheel. Since the relative size of the cogs now determined how far the machine would travel, there was no longer any need for a giant wheel. Admirers of the penny-farthing made fun of it until it began to break records. Comfort followed three years later, when John Boyd Dunlop, a vet working in Belfast, fitted an air-filled tyre to his son’s tricycle. He took out a patent, only to learn that a fellow Scotsman, Robert Thomson, had registered the same idea in the 1840s, when there had been nothing suitable to use it on."
        ],
        [
         null,
-        "The result was a cycling boom. In the 1890s, factories in Europe and the United States produced bicycles in enormous numbers, and as production rose, prices fell. The bicycle, which had been a toy for the rich, became something that office workers and skilled labourers could afford. For the first time, ordinary people could travel easily beyond their own neighbourhoods, and some historians have argued that the bicycle widened the choice of marriage partners in rural areas. Cyclists’ organisations also campaigned for smoother, better-maintained roads, years before the motor car made such roads a necessity."
+        "What followed was close to a mania. In the mid-1890s American factories were turning out over a million bicycles a year, and competition drove prices down until an ordinary worker could afford one. It also drove many firms out of business; others applied what they had learned to the manufacture of cars. Cyclists campaigned for better road surfaces at a time when motor vehicles were hardly known. The social effects were wider still. In country districts, church registers show a marked increase in the distance between the homes of brides and grooms, and at least one geneticist has ranked the bicycle among the most important events in recent human evolution. Women discovered that they could go out without a companion, and exchanged their long skirts for loose trousers, to the horror of the newspapers. Doctors, meanwhile, warned of a condition known as ‘bicycle face’: the strain of keeping one’s balance, they believed, would leave the face permanently hardened."
        ],
        [
         null,
-        "The bicycle had a particularly strong effect on the lives of women. Long skirts made riding difficult, and women who cycled began to wear shorter skirts or loose trousers called bloomers, which some newspapers considered shocking. More importantly, the bicycle allowed women to travel alone, without needing a carriage or a companion. In 1896 the American campaigner Susan B. Anthony said that cycling had ‘done more to emancipate women than anything else in the world’."
-       ],
-       [
-        null,
-        "In the twentieth century, the car replaced the bicycle as the main form of private transport in most wealthy countries, although in parts of Asia the bicycle remained dominant for decades. Now, however, many cities are encouraging cycling again, as a way to reduce traffic and air pollution. Electric bicycles, which help the rider with a small motor, have made cycling possible for older people and for those who live in hilly areas. More than two hundred years after Drais’s running machine, the basic design of the safety bicycle has hardly changed, which is perhaps the best evidence of how well it was designed."
+        "How the balance is in fact kept turns out to be a harder question than it looks. For a century it was explained by the spinning of the wheels, or by the angle at which the front fork meets the ground. In 2011 a group of engineers built a small riderless bicycle in which both effects had been cancelled out. Given a push, it rolled along and stayed upright all the same. More than two hundred years after Drais, several billion people know how to ride a bicycle, and nobody can say with complete certainty why it does not fall over."
        ]
       ]
      },
      "groups": [
       {
-       "q": [
-        1,
-        7
-       ],
        "type": "choice",
        "choices": [
         "TRUE",
         "FALSE",
         "NOT GIVEN"
        ],
-       "instructions": "Do the following statements agree with the information given in Reading Passage 1? Choose<br><strong>TRUE</strong> if the statement agrees with the information<br><strong>FALSE</strong> if the statement contradicts the information<br><strong>NOT GIVEN</strong> if there is no information on this",
        "items": [
         {
          "n": 1,
-         "text": "Drais’s running machine allowed its rider to travel faster than a person on foot.",
-         "answer": "TRUE"
+         "text": "It is now generally accepted that Leonardo da Vinci made a drawing of a bicycle.",
+         "answer": "FALSE"
         },
         {
          "n": 2,
-         "text": "Drais made a large profit from selling his running machine.",
-         "answer": "NOT GIVEN"
+         "text": "There is clear proof that Drais invented his machine because of a shortage of horses.",
+         "answer": "FALSE"
         },
         {
          "n": 3,
-         "text": "The running machine was popular with people walking in cities.",
-         "answer": "FALSE"
-        },
-        {
-         "n": 4,
-         "text": "The velocipede was developed soon after Drais’s running machine.",
-         "answer": "FALSE"
-        },
-        {
-         "n": 5,
-         "text": "Velocipede riding schools were more successful in Paris than in London.",
+         "text": "Drais’s machine was more popular with women than with men.",
          "answer": "NOT GIVEN"
         },
         {
-         "n": 6,
-         "text": "The size of the penny-farthing’s front wheel made it faster than earlier machines.",
+         "n": 4,
+         "text": "There is still disagreement about who first added pedals to the machine.",
          "answer": "TRUE"
         },
         {
-         "n": 7,
-         "text": "The penny-farthing was mainly ridden by young men.",
+         "n": 5,
+         "text": "A military conflict influenced where the bicycle industry developed.",
          "answer": "TRUE"
+        },
+        {
+         "n": 6,
+         "text": "Tricycles were more expensive to buy than penny-farthings.",
+         "answer": "NOT GIVEN"
+        },
+        {
+         "n": 7,
+         "text": "Dunlop was the first person to patent a tyre filled with air.",
+         "answer": "FALSE"
         }
-       ]
+       ],
+       "q": [
+        1,
+        7
+       ],
+       "instructions": "Do the following statements agree with the information given in Reading Passage 1? Choose<br><strong>TRUE</strong> if the statement agrees with the information<br><strong>FALSE</strong> if the statement contradicts the information<br><strong>NOT GIVEN</strong> if there is no information on this"
       },
       {
+       "type": "gap",
+       "html": "<h4>The modern bicycle</h4><ul><li>The Rover was not taken seriously until it set new [[8]]</li><li>Some bicycle manufacturers survived by starting to produce [[9]]</li><li>Evidence that people were marrying partners from farther away can be found in church [[10]]</li><li>The bicycle allowed women to travel without a [[11]]</li><li>Some doctors believed that cycling could affect a person’s [[12]]</li><li>In 2011, researchers showed that spinning wheels are not essential for a bicycle to remain [[13]]</li></ul>",
+       "answers": {
+        "8": [
+         "records"
+        ],
+        "9": [
+         "cars"
+        ],
+        "10": [
+         "registers"
+        ],
+        "11": [
+         "companion"
+        ],
+        "12": [
+         "face"
+        ],
+        "13": [
+         "upright"
+        ]
+       },
        "q": [
         8,
         13
        ],
-       "type": "gap",
-       "instructions": "Complete the notes below. Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.",
-       "html": "<h4>The safety bicycle and its effects</h4><ul><li>The Rover: the rider sat between two wheels of similar size, and a [[8]] turned the back wheel</li><li>Dunlop first made an air-filled tyre for a [[9]] belonging to his son</li><li>In the 1890s, mass production caused [[10]] to fall</li><li>In rural areas, bicycles may have increased people’s choice of [[11]] partners</li><li>Cycling groups called for better [[12]] before cars were common</li><li>Some women cycled in loose trousers known as [[13]]</li></ul>",
-       "answers": {
-        "8": [
-         "chain"
-        ],
-        "9": [
-         "tricycle"
-        ],
-        "10": [
-         "prices"
-        ],
-        "11": [
-         "marriage"
-        ],
-        "12": [
-         "roads"
-        ],
-        "13": [
-         "bloomers"
-        ]
-       }
+       "instructions": "Complete the notes below. Choose <strong>ONE WORD ONLY</strong> from Reading Passage 1 for each answer."
       }
-     ]
+     ],
+     "instruction": "You should spend about 20 minutes on questions 1–13, which are based on Reading Passage 1."
     },
     {
      "title": "Part 2",
-     "instruction": "You should spend about 20 minutes on questions 14–26, which are based on Reading Passage 2.",
      "passage": {
-      "title": "Why teenagers sleep late",
+      "title": "Out of step: the science of teenage sleep",
       "paras": [
        [
         "A",
-        "Parents of teenagers often complain that their children stay up too late at night and are almost impossible to wake in the morning. For a long time, this behaviour was blamed on laziness, or on the distractions of television and, more recently, mobile phones. Over the past thirty years, however, sleep researchers have built up a very different picture. Their findings suggest that the late nights of adolescence have a strong biological basis, and that the problem may lie less with teenagers than with the times at which they are expected to start school."
+        "Every weekday morning, in millions of homes, somebody shouts up the stairs for the third time. That adolescents go to bed late and cannot be got out of it has long been regarded as a failure of character, or, more recently, as the fault of the telephone. The complaint is far older than the telephone. It is also found in societies that differ widely in their habits and their technology, which ought to have aroused suspicion earlier than it did. Over the past forty years, laboratory research has gradually established that the change is not chiefly a matter of attitude at all."
        ],
        [
         "B",
-        "The key to understanding this is the body clock, the internal system that controls when we feel sleepy and when we feel alert. One of its main signals is a hormone called melatonin, which the brain begins to release in the evening and which makes us feel ready for sleep. In a series of laboratory studies, Dr Laura Benn measured melatonin levels in young people at different stages of development. She found that during puberty, the evening release of melatonin begins later, by as much as two hours in some individuals. In other words, a typical sixteen-year-old is not physically ready for sleep at the time that would have suited them at the age of ten."
+        "The person who did most to demonstrate this was Mary Carskadon of Brown University. In the 1970s and 1980s she ran a summer camp at which children had their sleep recorded, year after year, as they grew up. She had expected to find that the need for sleep declined with age. It did not. In the 1990s she turned to melatonin, a hormone that the brain releases when it is getting ready for the night and that can be measured in a drop of saliva. In adolescents its release was delayed, and what predicted the delay was not how old they were but how far their physical development had advanced. A boy of thirteen who had matured early was, in this respect, older than a boy of fourteen who had not."
        ],
        [
         "C",
-        "A second process also seems to change. Throughout the day, the longer we stay awake, the more pressure to sleep builds up. Professor Kenji Ota’s research suggests that in teenagers this pressure builds more slowly than in children, which makes it easier for them to stay awake late into the evening. The two changes together create a strong pull towards later bedtimes. Importantly, the amount of sleep that teenagers need does not fall at the same time. Most studies put the figure at between eight and ten hours a night, which is more than most adults need."
+        "Hormones are only half of the story. Quite apart from the body’s internal clock, the longer we have been awake, the sleepier we become, as if a weight were slowly being added to one side of a pair of scales. Oskar Jenni, a Swiss specialist in child development, compared the brain activity of younger and more mature adolescents who had been kept awake for well over a day, and concluded that in the second group the weight accumulates more slowly. A ten-year-old who is still up at eleven o’clock is fighting against sleep. A seventeen-year-old may have nothing to fight. The two mechanisms reinforce one another, and it takes very little, whether homework or a glowing screen, to push the hour of sleep back still further."
        ],
        [
         "D",
-        "The difficulty is that most teenagers have no control over the time at which they must get up. If a student cannot fall asleep before midnight but has to leave home at seven, the result is a regular shortage of sleep during the week, which many try to make up at the weekend by sleeping until midday. Researchers call this pattern ‘social jet lag’, because its effects resemble those of flying across several time zones every week. Surveys in several countries have found that a majority of secondary school students sleep less than eight hours on school nights."
+        "None of this would matter if teenagers could simply get up later. It is the fixed hour of the first lesson that turns a harmless change into a chronic shortage. The German biologist Till Roenneberg has compared the resulting way of life to flying several time zones to the west every Friday evening and back again on Monday morning, and has given it the name ‘social jetlag’. He has found it in people of all ages, but nowhere is it as severe as in those in their late teens. The long sleep on Saturday, which parents are inclined to regard as proof of idleness, is better understood as the repayment of a debt. Unfortunately, by exposing the sleeper to less morning light, it also tends to make Monday worse."
        ],
        [
         "E",
-        "The consequences go beyond tiredness. Short sleep has been linked to poorer concentration and memory, which affect learning directly. Dr Ruth Adeyemi, who studies the effects of sleep on mood, has found that teenagers who regularly sleep less than seven hours report higher levels of anxiety and are more likely to describe themselves as unhappy. Among older students, lack of sleep is also a safety issue, since tired young drivers are at a greater risk of road accidents."
+        "What the debt costs is not easily measured, because young people who are short of sleep often differ from others in further ways as well. Even so, the evidence points in one direction. Memories formed during the day are strengthened at night, so that a pupil who has studied until two may retain less than one who gave up at eleven. Lack of sleep has been associated with low mood, and with a greater readiness to take risks. Kyla Wahlstrom of the University of Minnesota, who followed several American schools that had decided to begin later, reported that in some of the districts road accidents involving drivers of sixteen to eighteen fell sharply, in one of them by as much as seventy percent."
        ],
        [
         "F",
-        "In response, a number of school districts in the United States have experimented with later start times. One widely reported study compared students before and after their schools moved the start of the day from around 7.50 a.m. to 8.45 a.m. After the change, students slept on average more than thirty minutes longer each night, attendance improved, and fewer students reported falling asleep in class. However, later start times are not always popular. Parents may find them hard to combine with their own working hours, the cost of school buses can rise, and sports teams have less time for practice after school. Some researchers also point out that the improvements may be smaller where teenagers simply use the extra time to go to bed later."
+        "The most careful test so far took place in Seattle, where in 2016 the city’s high schools moved the start of the day from 7.50 to 8.45. Sceptics predicted that pupils would merely go to bed later. Horacio de la Iglesia and his colleagues did not rely on asking them, but had two groups of pupils, one before the change and one after it, wear a device on the wrist that recorded movement and light. The second group slept for thirty-four minutes longer. They went to bed at practically the same time as their predecessors; it was only the morning that had altered. At the poorer of the two schools studied, attendance also improved, which had not been the case at the wealthier one."
        ],
        [
         "G",
-        "Changing school timetables is not the only answer. Researchers generally agree that exposure to bright light in the morning helps to move the body clock earlier, while bright screens late at night have the opposite effect. Regular bedtimes, even at weekends, also help. But most experts accept that such changes can only do so much. As Professor Ota puts it, asking a teenager to fall asleep at ten o’clock is a little like asking an adult to fall asleep in the middle of the afternoon: possible, perhaps, but not easy, and not something that good advice alone is likely to achieve."
+        "It might be thought that the matter was now settled. In 2019 California became the first American state to require its high schools to begin no earlier than 8.30, but few others have followed. The objections are seldom scientific. Buses that serve several schools in turn must be rescheduled, sports teams lose the daylight, and parents who start work at eight do not wish to leave a sleeping child behind them. These are real difficulties, although it is worth noticing whose convenience they concern. In the meantime, families can do something for themselves: bright light at breakfast and dim light in the evening both help to move the clock in the right direction. But an adviser who tells a sixteen-year-old to be asleep by ten should first try being asleep by seven."
        ]
       ]
      },
      "groups": [
       {
-       "q": [
-        14,
-        19
-       ],
        "type": "select",
-       "instructions": "Reading Passage 2 has seven paragraphs, <strong>A–G</strong>. Choose the correct heading for paragraphs <strong>B–G</strong> from the list of headings below.",
        "box_title": "List of Headings",
        "roman": true,
        "options": [
-        "A trial that produced encouraging results",
-        "Why a well-known explanation may be wrong",
-        "A hormone that arrives later in the evening",
-        "Practical steps with limited effect",
-        "Effects on learning, mood and safety",
-        "A mismatch between body and timetable",
-        "Slower build-up of the need to sleep",
-        "The role of diet in sleep problems"
+        "Measuring behaviour instead of asking about it",
+        "Practical obstacles to reform",
+        "Why adults need less sleep than children",
+        "An indicator that is more reliable than age",
+        "A pressure that builds up at a different rate",
+        "How technology created a modern problem",
+        "A weekly pattern of loss and recovery",
+        "Consequences for the mind and for safety"
        ],
        "items": [
         {
          "n": 14,
          "text": "Paragraph B",
-         "answer": "C"
+         "answer": "D"
         },
         {
          "n": 15,
          "text": "Paragraph C",
-         "answer": "G"
+         "answer": "E"
         },
         {
          "n": 16,
          "text": "Paragraph D",
-         "answer": "F"
+         "answer": "G"
         },
         {
          "n": 17,
          "text": "Paragraph E",
-         "answer": "E"
+         "answer": "H"
         },
         {
          "n": 18,
@@ -562,238 +538,236 @@
         {
          "n": 19,
          "text": "Paragraph G",
-         "answer": "D"
+         "answer": "B"
         }
-       ]
+       ],
+       "q": [
+        14,
+        19
+       ],
+       "instructions": "Reading Passage 2 has seven paragraphs, <strong>A–G</strong>. Choose the correct heading for paragraphs <strong>B–G</strong> from the list of headings below."
       },
       {
-       "q": [
-        20,
-        22
-       ],
        "type": "select",
-       "instructions": "Look at the following findings and the list of researchers below. Match each finding with the correct researcher, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>.",
-       "box_title": "List of Researchers",
-       "options": [
-        "Dr Laura Benn",
-        "Professor Kenji Ota",
-        "Dr Ruth Adeyemi"
-       ],
        "items": [
         {
          "n": 20,
-         "text": "Teenagers who sleep too little are more likely to feel anxious.",
-         "answer": "C"
+         "text": "Later lessons did not cause young people to stay up later.",
+         "answer": "E"
         },
         {
          "n": 21,
-         "text": "The body releases a sleep hormone later in the evening during puberty.",
+         "text": "Growing older did not reduce the amount of sleep that young people required.",
          "answer": "A"
         },
         {
          "n": 22,
-         "text": "Teenagers find it easier than children to stay awake in the evening.",
-         "answer": "B"
+         "text": "Changing the school day may have made young people safer.",
+         "answer": "D"
+        },
+        {
+         "n": 23,
+         "text": "The conflict between natural sleep and daily obligations is greatest at a particular stage of life.",
+         "answer": "C"
         }
-       ]
+       ],
+       "box_title": "List of Researchers",
+       "options": [
+        "Mary Carskadon",
+        "Oskar Jenni",
+        "Till Roenneberg",
+        "Kyla Wahlstrom",
+        "Horacio de la Iglesia"
+       ],
+       "q": [
+        20,
+        23
+       ],
+       "instructions": "Look at the following findings and the list of researchers below. Match each finding with the correct researcher, A–E."
       },
       {
-       "q": [
-        23,
-        26
-       ],
        "type": "gap",
-       "instructions": "Complete the sentences below. Choose <strong>NO MORE THAN THREE WORDS</strong> from the passage for each answer.",
-       "html": "<p><strong>23</strong> The weekly pattern of losing sleep and catching up at weekends is known as [[23]].</p><p><strong>24</strong> Among older students, a lack of sleep increases the risk of [[24]].</p><p><strong>25</strong> After a later start time was introduced, both sleep and [[25]] improved.</p><p><strong>26</strong> Getting [[26]] in the morning can help to shift the body clock earlier.</p>",
+       "html": "<h4>What can be done?</h4><p>Sleeping late on Saturday helps teenagers to make up for lost sleep, but it means that they receive less [[24]] in the morning. In Seattle, a later start to the day led to better [[25]] at one of the schools. Many places have not introduced such a change, partly because [[26]] would need a new timetable.</p>",
        "answers": {
-        "23": [
-         "social jet lag",
-         "social jetlag"
-        ],
         "24": [
-         "road accidents",
-         "accidents"
+         "light"
         ],
         "25": [
          "attendance"
         ],
         "26": [
-         "bright light",
-         "light"
+         "buses"
         ]
-       }
+       },
+       "q": [
+        24,
+        26
+       ],
+       "instructions": "Complete the summary below. Choose <strong>ONE WORD ONLY</strong> from Reading Passage 2 for each answer."
       }
-     ]
+     ],
+     "instruction": "You should spend about 20 minutes on questions 14–26, which are based on Reading Passage 2."
     },
     {
      "title": "Part 3",
-     "instruction": "You should spend about 20 minutes on questions 27–40, which are based on Reading Passage 3.",
      "passage": {
-      "title": "Can a city be designed for happiness?",
+      "title": "The happy city",
       "paras": [
        [
         null,
-        "For most of the twentieth century, city planners measured success in terms of movement and growth. A well-planned city was one in which traffic flowed freely, new housing was built quickly and business districts expanded. In recent years, however, a growing number of planners, economists and psychologists have begun to ask a different question: not how efficiently a city works, but how its residents feel. The idea that cities can be deliberately designed to make people happier is an attractive one. Yet I believe it deserves more careful examination than it usually receives."
+        "Every generation of planners has known exactly what a city was for. To the Victorians it was a machine for the production of wealth, which regrettably also produced smells. To their successors in the middle of the twentieth century it was a problem of circulation, to be solved with wide roads and tall buildings set well apart. We have now been informed that the purpose of a city is to make its inhabitants happy. There are conferences on the subject, and consultants, and a league table that is published each year and quoted with pride by whichever city has come first. I am in favour of happiness, and it may seem ungracious to raise objections. But a good idea has more to fear from its admirers than from its enemies."
        ],
        [
         null,
-        "The case for ‘happy city’ design rests on a substantial body of research. Studies have consistently found that people who spend a long time commuting report lower life satisfaction than those who travel shorter distances, and that this effect is not fully balanced by higher salaries or larger homes. Access to green space has been linked to lower stress, while streets that encourage walking appear to increase the number of casual encounters between neighbours, which in turn are associated with a stronger sense of belonging. On the basis of findings like these, some cities have narrowed roads, widened pavements, created small parks on unused land and introduced car-free zones in their centres."
+        "Let me begin with what is sound. It has been shown repeatedly that long journeys to work make people miserable, and, more interestingly, that they fail to anticipate this. Two Swiss economists, Alois Stutzer and Bruno Frey, found that those who commuted for longer were on average less content with their lives, even though a better salary or a larger house ought to have compensated them. We choose the extra bedroom because we can picture it, and overlook the traffic because we cannot. Research on parks, on noise and on streets in which neighbours come across one another by chance points to equally sensible conclusions. No one who has crossed a six-lane road with a small child needs to be persuaded that there are better ways of using the space."
        ],
        [
         null,
-        "Few people would object to any of these changes in themselves. A tree-lined street is pleasanter than a six-lane road, and I have yet to meet anyone who enjoys a two-hour commute. My concern is rather with the confidence with which such measures are sometimes promoted. Much of the research behind them shows correlation rather than cause. People who live near parks may be happier, but they may also be wealthier, and it is difficult to separate the two. Similarly, neighbourhoods where people walk a great deal tend to be older, denser areas that differ from newer suburbs in many other ways. It is quite possible that some of the benefits credited to design are actually the result of other factors."
+        "My doubts begin at the point at which such findings are turned into a recipe. People who live beside a park report that they are happier than those who do not. They are also, as a rule, richer, and it is no easy matter to decide which of these facts explains the other. Researchers are well aware of the difficulty, and say so, generally on the last page. By the time their work has reached a mayor, the last page has usually gone missing. What remains is a picture of a tree and a percentage."
        ],
        [
         null,
-        "There is also a question of whose happiness is being measured. Improvements to a neighbourhood often increase its popularity, and with it the price of housing. A street that has been made safer and more attractive may, within a few years, become too expensive for the people who lived there when the changes were made. In such cases, the residents who are happier are, to a significant extent, not the same people. Planners who wish to improve wellbeing therefore need to consider housing costs at the same time as they redesign public spaces, something which, in my experience, rarely happens."
+        "Nor is it often asked whose happiness is under discussion. Suppose that a shabby street is given benches, trees and a wider pavement. It becomes a pleasant place in which to live, and is discovered by people who had never previously thought of living there. Rents rise. Five years later a survey reports that the residents are considerably more satisfied than they used to be, and so they are, for they are different residents. Those who were there at the beginning are now on the edge of the city, with a longer journey to work. I do not say that this is inevitable. It can be prevented, by building enough homes and by protecting tenants. But in the many plans of this kind that I have been asked to read, I can recall only two in which the matter was so much as mentioned."
        ],
        [
         null,
-        "A further difficulty is that people do not all want the same things from a city. A quiet residential street that suits a family with young children may feel dull to a twenty-year-old who has just moved to the city for work. Older people may value benches, public toilets and step-free access far more than the cycle lanes that dominate many recent schemes. Surveys of wellbeing tend to report averages, and averages can conceal large differences between groups. The danger is that a single idea of the ‘happy’ city, usually reflecting the preferences of the professionals who design it, comes to be applied everywhere."
+        "Then there is the awkward fact that people want different things. The quiet that is a blessing to the parents of a baby is a sentence of death to a student. Older residents, when anybody troubles to consult them, ask for toilets, for seats with arms that they can push themselves up on, and for more time to cross the road. They seldom ask for cycle lanes, which occupy a large place in the literature, perhaps because so many of those who write it ride a bicycle. An average can hide all this. A city in which half of the people are delighted and the other half are in despair will obtain exactly the same score as one in which everybody is mildly bored."
        ],
        [
         null,
-        "None of this means that planners should abandon the goal of wellbeing. On the contrary, I would argue that it is more sensible than many of the goals it has replaced. Traffic flow, after all, was never valuable for its own sake; it mattered only because it was assumed to make people’s lives better. Placing human experience at the centre of planning is a welcome correction. What is needed is a more modest approach: one that treats each change as an experiment, measures its effects on different groups of residents over several years, and is prepared to admit when something has not worked."
+        "It will be said that I am defending the bad old days. I am not. Traffic was never worth anything in itself; it was valued because it was supposed to make life better, and to ask directly whether life is in fact better is a clear advance. What I should like to see is a little more modesty. Some cities already show the way. Before spending millions, they close a street for a summer with nothing more than paint and some flowerpots, and then they watch. If the shops complain and the benches stay empty, the pots can be on a lorry by Monday. If it works, the stone and the steel can follow. Few of these experiments win prizes. An architect cannot put a flowerpot on the cover of a magazine."
        ],
        [
         null,
-        "Some cities have begun to move in this direction. Rather than committing large sums to permanent changes, they test ideas with temporary materials, such as planters and paint, and observe how people use the space before deciding whether to make the changes permanent. Others involve residents in deciding what to change, on the reasonable assumption that the people who live in a place are likely to know more about it than visiting experts do. These approaches are slower and less dramatic than the large projects that attract international attention. But if the aim is genuinely to make people happier, rather than to produce impressive photographs, they are likely to be more effective."
+        "There is one further point, which enthusiasts are reluctant to discuss. Cities have always attracted people who were not, in the first instance, looking for happiness. They came for work, for freedom from the opinions of their relatives, for the company of others as peculiar as themselves; and they have put up with a good deal of discomfort in order to have these things. If contentment were all that mattered, a great many of them would have stayed in the village. A city that has been arranged so that nothing in it is ever irritating may turn out to be a very agreeable place, and one that the interesting people have left."
        ]
       ]
      },
      "groups": [
       {
-       "q": [
-        27,
-        31
-       ],
        "type": "mcq",
-       "instructions": "Choose the correct letter, <strong>A</strong>, <strong>B</strong>, <strong>C</strong> or <strong>D</strong>.",
        "items": [
         {
          "n": 27,
-         "text": "According to the writer, twentieth-century planners judged a city by",
+         "text": "What is the writer’s attitude to ‘happy city’ planning in the first paragraph?",
          "options": [
-          "how happy its residents were.",
-          "how quickly people and buildings could move and expand.",
-          "how attractive its public spaces were.",
-          "how cheaply housing could be built."
+          "It is the first theory to consider the needs of residents.",
+          "It is a fashion that will soon be forgotten.",
+          "Its supporters may do it more harm than good.",
+          "It has been misunderstood by the general public."
          ],
-         "answer": "B"
+         "answer": "C"
         },
         {
          "n": 28,
-         "text": "What does research say about long commutes?",
+         "text": "The writer mentions an extra bedroom in order to show that people",
          "options": [
-          "They are acceptable if people are paid more.",
-          "They reduce people’s satisfaction with life.",
-          "They mainly affect people in large homes.",
-          "They are becoming less common."
+          "would be happier in smaller homes.",
+          "are poor judges of what will affect their well-being.",
+          "are willing to pay more to live near their work.",
+          "cannot always afford the house that they want."
          ],
          "answer": "B"
         },
         {
          "n": 29,
-         "text": "In the third paragraph, the writer’s main criticism is that",
+         "text": "What criticism does the writer make in the third paragraph?",
          "options": [
-          "parks are less useful than people believe.",
-          "walking does not make people happier.",
-          "the research does not prove that design causes happiness.",
-          "older neighbourhoods are unsuitable for families."
+          "Researchers fail to recognise the limits of their work.",
+          "Parks are less popular than is often claimed.",
+          "Mayors refuse to pay for further research.",
+          "Important reservations are lost when research is put to use."
          ],
-         "answer": "C"
+         "answer": "D"
         },
         {
          "n": 30,
-         "text": "The writer mentions housing prices in order to show that",
+         "text": "The writer describes a street that is improved in order to argue that",
          "options": [
-          "improved areas may benefit new residents rather than existing ones.",
-          "planners should build more homes in city centres.",
-          "wealthy people are happier than poor people.",
-          "safer streets are not always more attractive."
+          "a rise in satisfaction may be misleading.",
+          "surveys should be carried out more frequently.",
+          "residents often object to changes in their area.",
+          "improvements are usually badly planned."
          ],
          "answer": "A"
-        },
-        {
-         "n": 31,
-         "text": "What is the writer’s concern about surveys of wellbeing?",
-         "options": [
-          "They ask the wrong questions.",
-          "They are too expensive to carry out.",
-          "Their averages may hide differences between groups.",
-          "They are mostly completed by young people."
-         ],
-         "answer": "C"
         }
-       ]
+       ],
+       "q": [
+        27,
+        30
+       ],
+       "instructions": "Choose the correct letter, <strong>A</strong>, <strong>B</strong>, <strong>C</strong> or <strong>D</strong>."
       },
       {
-       "q": [
-        32,
-        36
-       ],
        "type": "choice",
        "choices": [
         "YES",
         "NO",
         "NOT GIVEN"
        ],
-       "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose<br><strong>YES</strong> if the statement agrees with the claims of the writer<br><strong>NO</strong> if the statement contradicts the claims of the writer<br><strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this",
        "items": [
         {
+         "n": 31,
+         "text": "It is impossible to stop improvements to an area from driving out its original residents.",
+         "answer": "NO"
+        },
+        {
          "n": 32,
-         "text": "Changes such as wider pavements and small parks are reasonable in themselves.",
+         "text": "The interests of the authors may explain why cycle lanes receive so much attention.",
          "answer": "YES"
         },
         {
          "n": 33,
-         "text": "Planners usually consider housing costs when they redesign public spaces.",
-         "answer": "NO"
-        },
-        {
-         "n": 34,
-         "text": "Cycle lanes are the most effective way to improve wellbeing in cities.",
+         "text": "Older people are generally less satisfied with city life than younger people.",
          "answer": "NOT GIVEN"
         },
         {
-         "n": 35,
-         "text": "Making wellbeing the aim of planning is an improvement on earlier goals.",
+         "n": 34,
+         "text": "It is reasonable to judge a city by asking whether it improves people’s lives.",
          "answer": "YES"
         },
         {
-         "n": 36,
-         "text": "Large, high-profile projects are likely to be the most effective way to increase happiness.",
+         "n": 35,
+         "text": "People who move to cities have always done so mainly in the hope of being happier.",
          "answer": "NO"
         }
-       ]
+       ],
+       "q": [
+        31,
+        35
+       ],
+       "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose<br><strong>YES</strong> if the statement agrees with the claims of the writer<br><strong>NO</strong> if the statement contradicts the claims of the writer<br><strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this"
       },
       {
-       "q": [
-        37,
-        40
-       ],
        "type": "gapselect",
-       "instructions": "Complete the summary using the list of words, <strong>A–H</strong>, below.",
        "box_title": "List of words",
        "options": [
-        "experts",
-        "temporary",
-        "residents",
         "permanent",
-        "expensive",
-        "photographs",
-        "experiment",
-        "averages"
+        "cheap",
+        "averages",
+        "success",
+        "failure",
+        "recognition",
+        "residents",
+        "busy",
+        "opposition"
        ],
-       "html": "<h4>A more modest approach</h4><p>The writer argues that each change to a city should be treated as an [[37]], with its effects measured over several years. Some cities now try out ideas using [[38]] materials before making a final decision. Others ask [[39]] to help decide what should change, since they are likely to understand a place better than outsiders. These methods attract less attention than large schemes, which may be designed partly to produce impressive [[40]].</p>",
+       "html": "<h4>A more modest approach</h4><p>The writer approves of cities that try out their ideas with [[36]] materials before they make any [[37]] changes. If a scheme proves to be a [[38]], it can easily be reversed. Such projects, however, bring little [[39]] to those who design them. The writer also objects to the use of [[40]], since they may conceal great differences between groups.</p>",
        "answers": {
-        "37": "G",
-        "38": "B",
-        "39": "C",
-        "40": "F"
-       }
+        "36": "B",
+        "37": "A",
+        "38": "E",
+        "39": "F",
+        "40": "C"
+       },
+       "q": [
+        36,
+        40
+       ],
+       "instructions": "Complete the summary using the list of words, <strong>A–I</strong>, below."
       }
-     ]
+     ],
+     "instruction": "You should spend about 20 minutes on questions 27–40, which are based on Reading Passage 3."
     }
    ]
   },

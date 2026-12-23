@@ -1,4 +1,5 @@
-"""python3 gen_audio_private.py NN ...: voices the Listening scripts in private/NN.txt into private/audio/*.mp3 (Kokoro, see README)."""
+"""python3 gen_audio_private.py NN ...: voices the Listening scripts in private/NN.txt into private/audio/*.mp3 (Kokoro, see README).
+Mock 1 is free: it is read from 01.txt instead, and its recordings are then copied to assets/audio/mock/. ONLY=1,2 limits the parts."""
 import sys, os, re, hashlib, numpy as np, soundfile as sf, subprocess, parse, onnxruntime as ort
 from kokoro_onnx import Kokoro
 H = os.path.dirname(os.path.abspath(__file__)); KD = os.environ.get('KOKORO_DIR', H + '/kokoro'); out = H + '/private/audio/'
@@ -6,8 +7,9 @@ os.makedirs(out, exist_ok=True)
 so = ort.SessionOptions(); so.intra_op_num_threads = int(os.environ.get('THREADS', '2'))
 k = Kokoro.from_session(ort.InferenceSession(KD + '/kokoro-v1.0.onnx', so, providers=['CPUExecutionProvider']), KD + '/voices-v1.0.bin')
 for num in sys.argv[1:]:
-    *_, scripts = parse.build(int(num), f'{H}/private/{int(num):02d}.txt')
+    *_, scripts = parse.build(int(num), f'{H}/{"" if int(num) == 1 else "private/"}{int(num):02d}.txt')
     for key, t in scripts.items():
+        if os.environ.get('ONLY') and key[-1] not in os.environ['ONLY']: continue
         sig = hashlib.sha256(repr(t).encode()).hexdigest(); sf_ = out + key + '.sig'
         if os.path.exists(sf_) and open(sf_).read() == sig and os.path.exists(out + key + '.mp3'): continue
         parts, sr = [], 24000

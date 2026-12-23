@@ -1,7 +1,7 @@
 """python3 check.py [NN ...]: parse sources and report answer-key problems, balance and lengths."""
 import sys, os, glob, re, collections, parse
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'private')
-for f in sorted(glob.glob(D + '/[0-9][0-9].txt')):
+for f in [os.path.dirname(D) + '/01.txt'] + sorted(glob.glob(D + '/[0-9][0-9].txt')):
     num = int(os.path.basename(f)[:2])
     if len(sys.argv) > 1 and str(num) not in sys.argv[1:]: continue
     parse.problems.clear()

@@ -1,0 +1,426 @@
+%% L1 A=bf_emma B=bm_george speed=1.0 intro=a telephone conversation between a receptionist at a community centre and a man who wants to join a cookery course.
+A: Greenfield Community Centre, Sarah speaking.
+B: Oh, hello. I'm ringing about the evening cookery classes. I've got your brochure here, but I think it might be an old one.
+A: If it's got a red cover, it's last year's. Quite a lot has changed since then.
+B: It has, yes. So is there still a beginners' course on Mondays?
+A: There is, but I'm afraid it's full, and so's the Thursday one. We've added an extra class, though, on Tuesdays, and I can see five places on that.
+B: Tuesday. I play badminton on Tuesdays, but I could move that to another day. What time does it start?
+A: It says seven in the brochure, but people were coming straight from work and arriving late, so we've put it back to a quarter past. And it finishes at nine.
+B: And is it still eight weeks?
+A: Ten, now. There's a week off in the middle for the school holiday, so it's eleven weeks from start to finish, but you're only paying for the ten.
+B: And how much is that?
+A: A hundred and sixty-five pounds. Are you a member here?
+B: I use the gym a couple of times a week.
+A: Ah, then it's a hundred and forty-two. That includes all the ingredients, by the way. We used to charge for those separately, but nobody liked it.
+B: Good. And do I have to buy any equipment? I haven't got much. One decent knife and a frying pan.
+A: Leave them at home. We've got plenty of both, and we're not keen on people carrying knives on the bus! You'll need an apron, but there's a box of those by the door. The only thing we do ask you to bring is a container, with a lid, because you'll be taking home whatever you've cooked.
+B: OK, I can manage that. And what sort of thing do you cook? I'm hoping that it isn't all cakes.
+A: No, there's hardly any baking. The first three weeks are vegetables and sauces, then it's meat and fish. In the last session, instead of a lesson, everybody works together and makes a dinner. Last year they invited their families, but it got terribly crowded. So this time it'll be for some of our older neighbours, the pensioners who come to the lunch club.
+B: That's a nice idea. Who's the teacher?
+A: Her name's Rosa. She used to run the kitchen in a hospital, so nothing worries her. Before that she was on a cruise ship, I believe.
+B: She sounds perfect for me. I once set fire to a salad.
+A: She'll enjoy that. Shall I book you in?
+B: Yes, please. It's Daniel Marsden. That's M, A, R, S, D, E, N.
+A: M, A, R, S, D, E, N. And your address, Mr Marsden?
+B: Forty Wrexford Street. It's spelt with a W at the beginning. W, R, E, X, F, O, R, D.
+A: Is that near the station?
+B: It's on the other side of town. People always think of Wexford Road, which is a different place altogether. My post is forever going there.
+A: I'll be careful, then. And how did you hear about us? We've been trying to find out if it's worth paying for the adverts on the local radio.
+B: I don't think I've ever heard one, sorry. I'd seen something on your website months ago, but I didn't do anything about it. Then the other day my dentist told me that she'd done the course herself, and couldn't stop talking about it. That's what made me ring.
+A: Well, that's free advertising! Now, is there anything you can't eat?
+B: I had to avoid milk when I was a child, but I grew out of that. Nuts are fine. It's shellfish that I've got to keep away from. Even a prawn makes my face swell up.
+A: I'll make a note of that for Rosa. She's very strict about it, so don't worry. The last thing is payment. You can do it online, or come in and pay by card. We don't take cash any more, or cheques.
+B: I'll come in. I'll be at the gym on Friday, anyway.
+A: That's fine, as long as it's before the end of the month. After that, we offer the place to someone on the waiting list. If you do have to cancel, tell us a week before the first class, and you'll get everything back except for ten pounds.
+B: Right. And is there somewhere to park?
+A: There's a car park behind the building, but it's closed in the evenings at the moment, because they're resurfacing it. Most people use the one at the library. It's free after six.
+B: The library. Great. Thanks very much for your help.
+%% Q
+@gap 1N notes
+# Greenfield Community Centre: cookery course
+- Day of the new beginners' class: {Tuesday/Tuesdays}
+- Number of lessons: {10/ten}
+- Price for members: £{142}
+- Students should bring a {container} with a lid
+- In the last class, students cook for local {pensioners}
+- The teacher has worked in a {hospital} and on a ship
+## Booking details
+- Address: 40 {Wrexford} Street
+- Course was recommended by his {dentist}
+- Cannot eat {shellfish}
+- Evening parking is available at the {library}
+%% L2 A=bf_isabella speed=1.04 intro=a talk given to new volunteers at a country park.
+A: Good morning, everyone, and welcome to Ashcombe Country Park. I'm Helen Price, the volunteer coordinator. Can everybody hear me? I've got a bit of a cold, so do wave if I fade away.
+A: I'll start with a little history. The park opened in nineteen ninety-four, and there were people helping out informally from the very first summer, although it was two thousand and nine before anybody wrote their names down. We had six then, and we've got a hundred and twenty now. When journalists come, they always want a photograph of somebody with white hair. I have to tell them that half of you are students, or in full-time jobs. In fact, the group we'd really like more of is people who've retired, because they're free on weekdays, and that's when the school parties come.
+A: What do we expect from you? The scheme used to ask for one session a week, and we found that people signed up in the spring, full of enthusiasm, and had vanished by July. So we've stopped that. Two sessions a month is what we'd like, but nobody's going to count. The thing that does cause us trouble is when somebody's put their name down for a particular day, and then they simply don't appear. If you can't make it, send us a message, even if it's only an hour before.
+A: Now, tools. This morning you'll watch a short film about safety, and that covers spades, saws, and so on. Anything with an engine is another matter. You may well have used a hedge trimmer for twenty years at home, and I'm sure you're very good at it. But our insurers won't accept that, and it's no use asking a ranger to make an exception. You've got to do our one-day course and have the certificate in your hand. It's free, and there's one every month.
+A: As for what to wear, we'll give you gloves and a yellow vest. We've got a store full of boots, in every size, and I used to tell people to help themselves. But I've had so many complaints about blisters that I'd now say get your own, if you're going to come regularly. Waterproof jackets we do lend out, and those are fine, as long as you hang them up to dry afterwards.
+BREAK 14
+A: Let's look at the map. We're in the visitor centre, just inside the main entrance, at the bottom. There's a path going left from here, to the car park, and another going right, and between them they go all the way round the lake.
+A: You'll begin and end every session at the volunteer hut. It used to be next to the car park, but it kept being broken into. So now you take the path towards the car park, turn up towards the lake, and follow the path as it bends round the western shore. The hut's on your left, with the water on your right.
+A: On your way there, you'll go past the tree nursery. It's on that same stretch of path from the car park, on the left-hand side, before you get to the lake. We grow about two thousand young trees a year in there. Please keep the gate shut, because the rabbits are waiting.
+A: Next, the bird hide. A lot of maps still show that on the eastern shore, beside the old boathouse, but it's been moved, because the evening sun was in everybody's eyes. It's now right on the edge of the water on the north side, so you look south across the lake.
+A: The picnic area. People expect it to be directly behind this building, by the water, and that's where it was, until the ground got too wet. So you need to come out and take the path to the right. You'll see the tables on your left, before the path turns north.
+A: If you go round that corner and carry on up the eastern side, you'll come to the adventure playground. It's on your right, a little way before the boathouse. If you've reached the boathouse, you've gone too far.
+A: And lastly, the orchard. For that you go round to the top of the lake, on the western side, take the small path that leads off to the left, and go through the trees. It's beyond the woods, right in the corner of the park. We've got forty kinds of apple, and in October we'll want every one of you up there with a basket.
+A: Right. Let's go and watch that film.
+%% Q
+@mcq
+? Which people would Helen like to see more of as volunteers?
+- students
+- people with full-time jobs
++ people who no longer work
+? What does Helen ask volunteers to do?
+- attend at least once a week
++ inform staff if they are unable to come
+- stay with the scheme until the summer
+? Volunteers who want to use machines with engines
++ need to complete some training first.
+- must show that they have used them before.
+- should get permission from a ranger.
+? What does Helen recommend that regular volunteers should buy?
+- gloves
+- waterproof jackets
++ boots
+@letters H map1
+B volunteer hut
+G tree nursery
+C bird hide
+F picnic area
+E adventure playground
+A orchard
+%% L3 A=bf_lily B=bm_lewis speed=1.05 intro=two students, Maya and Tom, discussing a project about food waste in their university canteen.
+A: Tom, have you got a minute? We need to sort out this food waste presentation. I thought we could begin by saying why we picked the topic.
+B: Fine. Though it wasn't exactly planned, was it? It wasn't on Dr Hughes's list at all. We were down for packaging.
+A: I know. And I expect people will think it's because I worked in that café, and saw what went in the bins. That did make me angry, but it was two years ago. I'd half forgotten about it.
+B: For me it was that lunchtime in October, when we were sitting next to the place where everybody leaves their trays. We counted eleven plates that had hardly been touched.
+A: Yes, and that was the moment that we both said, "Let's do this instead." So we should tell them that.
+B: OK. Then there's the survey. Two hundred and eighty replies. I'd have been happy with a hundred.
+A: Me too. I'd worried that it was too long, but nearly everybody got to the end of it.
+B: What annoys me is question five. "How would you describe the size of the portions?" Some people thought we meant the main course, and some of them meant the whole tray. We can't use a single one of those answers.
+A: No. If we'd only tried it out on a few friends first. We'll just have to admit it.
+B: And what about the kitchen visit? I was amazed at how friendly they were.
+A: So was I. But the thing I couldn't get over was the figure that the manager gave us. Nearly forty percent of it gets thrown away before a student's even seen it.
+B: I know. I'd have guessed ten. I'd always blamed us, not them. And everyone told us it'd be bread, and it was, so that was no great surprise.
+A: Now, what did you think about this app that they're bringing in? You order your lunch the night before, and the kitchen knows exactly how much to cook.
+B: On paper, it's brilliant. They tried it at my sister's college, and the waste went down by a third in the first month.
+A: So you're in favour?
+B: Well, by the end of the year, hardly anybody was still using it. You don't know the night before what you'll feel like eating, do you? I can't see it being any different here.
+A: They could give you a discount.
+B: They did. It didn't help.
+A: OK. So, what are we going to recommend ourselves? Smaller plates always come up when you read about this.
+B: They do, and there's decent evidence for them in restaurants. But that's where you're served once. In our canteen you can go back for more, and people would.
+A: True. Then I'd go for letting people choose a half portion, and pay less for it. A lot of people wrote that at the bottom of the survey, without being asked.
+B: Yes, that's our strongest one, because it came from them. And somebody suggested getting rid of the trays, but they did that in September.
+BREAK 25
+A: Right. Now, the draft of the report. Dr Hughes has sent us her comments. Shall we go through it section by section?
+B: Go on, then. How bad is it?
+A: Not too bad. She likes the introduction. She says it's lively. But we've got a whole page there about food waste in different countries, and she couldn't see what it had to do with a canteen.
+B: That page took me an entire weekend! But all right, I can see her point. It goes.
+A: The whole page?
+B: The whole page. What about the methods?
+A: That's the bit where we printed the survey, all three pages of it, right in the middle. She wasn't cross about it, but she said it stops you reading.
+B: We can't leave it out, though. People have got to be able to check what we asked. Couldn't it go at the very end, as an appendix?
+A: That's just what I was going to say. Then, the results. I was quite proud of those charts.
+B: So was I. What's wrong with them?
+A: Nothing at all. It's just that they're all about the students. There's not one number in there from the kitchen, and we go on about it in the conclusion as if we'd already told people.
+B: The forty percent! How did we miss that out? OK, that's got to go in, and the manager's weekly totals as well.
+A: And then the discussion. She's put a question mark next to the paragraph where we say that students waste less when they're paying for the food themselves.
+B: But that's right, isn't it? I'm sure I read it somewhere.
+A: So am I, but I've looked, and I can't find where. And if we can't say where it's from, we can't keep it.
+B: Give me until tomorrow. I'll go back through my notes, and if I find the article, we'll put in the reference.
+A: OK. And the conclusion. You wanted to rewrite that.
+B: I did, on Monday. But I read it again last night and, you know, I wouldn't change a word. She hasn't written anything on it, either.
+A: Then let's not touch it. When do we have to hand the final version in?
+B: Friday, at noon. And we're presenting on the Tuesday after that.
+A: Then let's meet on Thursday, and read it out loud to each other. That's how I find all my mistakes.
+%% Q
+@mcq
+? What made Maya and Tom choose food waste as their topic?
+- Maya's experience of working in a café
++ something they saw in the canteen
+- a suggestion made by their tutor
+? What was the problem with question five in the survey?
++ It could be understood in different ways.
+- Many students did not answer it.
+- It came at the end of a long survey.
+? What surprised the students most when they visited the kitchen?
+- the attitude of the staff
+- the amount of bread that was thrown away
++ the stage at which much of the food was wasted
+? What does Tom think about the new app?
+- It will save students money.
++ Its effects will not last.
+- It should be tested at another college first.
+? Which recommendation do the students agree to make?
+- using plates that are smaller
+- removing trays from the canteen
++ offering a choice of portion sizes
+@match Actions
+! What do the students decide to do about each of the following sections of their report? Choose **FIVE** answers from the box and select the correct letter, A–G, for each question.
+= look for the source of some information
+= leave it as it is
+= ask their tutor for advice
+= move part of it
+= remove part of it
+= redraw the charts
+= add some information
+E Introduction
+D Methods
+G Results
+A Discussion
+B Conclusion
+%% L4 A=am_michael speed=1.05 intro=part of a lecture about mangrove forests.
+A: Good morning. Last week we looked at coral reefs, which everybody loves. Today I'd like to turn to an ecosystem that has had a much worse press. For centuries, European travelers described mangrove forests as dark, stinking places, full of mosquitoes and fever, and governments saw them as wasteland that ought to be drained and put to some use. It's only in the last few decades that we've begun to understand what we were destroying.
+A: So what is a mangrove? It isn't a single family of plants. It's a name for about seventy species, many of them quite unrelated, that have all found ways of living where the land meets the sea in the tropics. The conditions there are about as difficult as they could be for a tree. The ground is soft, it's flooded twice a day, and the water's salty.
+A: Let's take the ground first. The mud contains practically no oxygen, so ordinary roots would suffocate. Some mangroves have solved this by sending up thousands of thin roots, which stick out of the mud like pencils and work rather like a snorkel. Others stand on tall, curved roots that look like stilts, and these also hold the tree steady when there's no firm soil to grip.
+A: Then there's the salt. Certain species have such good filters in their roots that they keep out more than ninety percent of it. Others let it in, and then push it out again through their leaves. If you lick one of those leaves, and I have, it tastes like a potato chip. There's an old idea that some species send the salt to their oldest leaves, which then drop off and carry it away, but recent measurements have thrown doubt on that.
+A: The part that my students usually enjoy most is how they reproduce. A seed that fell into the sea in the normal way would be washed off long before it could take root. So in many species, the seed starts growing while it's still on the parent tree. It's fed by it, in much the same way as a mammal feeds its young before birth. What finally drops is a young plant, up to half a meter long. If the tide's out, it may stick straight into the mud, like a dart. If it isn't, it floats, and it can survive like that for months. That's how mangroves have managed to cross entire oceans.
+A: Why should we care about them? The answer most people give is storms, and it's true that a belt of mangroves a hundred meters wide can take a good deal of the energy out of waves. I'd only add a note of caution there. They won't stop a large tsunami, and communities that have been told otherwise have been put in danger.
+A: What's less well known is their value to fishermen. The tangle of roots serves as a nursery, where small fish can hide from bigger ones. In the Caribbean, researchers compared reefs that had mangroves nearby with reefs that didn't, and for some species there was twice the weight of fish on the first kind.
+A: And finally there's carbon. In an ordinary forest, a dead leaf rots, and most of its carbon goes back into the air within a few years. In that airless mud, it hardly rots at all. It just gets buried, and in places those layers are several meters deep, and thousands of years old. So when a mangrove forest's cleared, it isn't only the trees that release carbon, it's the soil, and that's much the larger part.
+A: Since nineteen eighty or so, we've lost something like a fifth of the world's mangroves, a lot of them to make room for shrimp ponds. What makes that so sad is that the ponds rarely last. Within five or ten years, they're often so full of disease that they're simply abandoned, and the owners move along the coast and start again.
+A: The good news is that people now want to put things right. But here, too, there's a lesson. In the Philippines, millions of young trees were planted over about twenty years, and in many places, fewer than one in five survived. Why? They'd been planted on open mud that was too far out, where mangroves had never grown. That land was available, because nobody owned it. The places where they would have grown were the old ponds, and those had owners. Today, the better projects begin with a shovel, and not with a seedling. They break down the walls of the ponds and let the tide back in. If the water's right, the trees generally come back without any help at all.
+%% Q
+@gap 1 notes
+# Mangrove forests
+## Background
+- In the past, mangrove areas were regarded as {wasteland}
+## How mangroves survive
+- Thin roots that grow upwards supply the tree with {oxygen}
+- In some species, salt is removed through the {leaves}
+- Seeds begin to grow on the tree; young plants can float for {months}
+## Why they are important
+- They reduce the force of waves, but cannot protect people from a {tsunami}
+- They act as a {nursery} for fish
+- When a forest is cleared, most of the carbon comes from the {soil}
+## Loss and restoration
+- Shrimp ponds are often abandoned because of {disease}
+- In the Philippines, trees were planted in unsuitable places because the land had no {owners/owner}
+- Better projects start by removing {walls}, so that sea water can return
+%% R1
+## The bicycle: an obvious idea that took its time
+A bicycle consists of two wheels, a frame, a saddle and a chain, and contains almost nothing that could not have been made by a skilled medieval blacksmith. It is therefore surprising that nobody seems to have made one before the nineteenth century. The absence has troubled people sufficiently for them to fill it. When a sketch of a remarkably modern bicycle was discovered in the 1970s, during the restoration of a manuscript by Leonardo da Vinci, it was reproduced all over the world. Most scholars now believe that the drawing was added long after Leonardo's death, possibly while the manuscript was being repaired.
+The first machine that can be regarded with confidence as an ancestor of the bicycle was demonstrated in Germany in 1817 by Karl Drais, a forestry official. It had two wheels in a line and a wooden frame, but no pedals: the rider pushed himself along with his feet. The harvest of the previous year had been disastrous, and the price of oats had risen so steeply that many horses starved. It has often been suggested that Drais was looking for something to replace them. The theory is attractive, but direct evidence for it is thin. On his first public ride he covered some thirteen kilometres in under an hour, and for a season or two the machine was the height of fashion. The roads, however, were so bad that riders took to the pavements, to the fury of pedestrians, and one city after another prohibited it. Drais, whose design had been freely copied by others, died without a penny.
+Pedals were added in Paris in the 1860s. Whether the credit belongs to the carriage maker Pierre Michaux or to a young mechanic named Pierre Lallement was a matter of bitter dispute at the time, and remains so. The new velocipede had iron tyres, and was known in English as the 'boneshaker', yet it sold in large numbers, and riding schools opened on both sides of the Atlantic. The French might have dominated the industry for decades had it not been for the war with Prussia in 1870, when their workshops were turned over to the production of weapons. The lead passed to England, and in particular to Coventry, where manufacturers of sewing machines were looking for something else to make.
+As the pedals were fixed directly to the front wheel, one turn of the legs produced one turn of the wheel, and the only way to go faster was to make the wheel bigger. By the 1870s it had reached a metre and a half in diameter. The 'penny-farthing' was swift and, with its rubber tyres, comparatively smooth, but its rider sat almost directly above the front axle, and any obstacle was liable to send him over the handlebars head first. For the young men who rode it, the risk was part of the appeal. Women and older people who wished to cycle were generally directed to the tricycle, of which even Queen Victoria ordered an example.
+In 1885 John Kemp Starley of Coventry introduced the Rover. It had wheels of nearly equal size, with the rider seated between them, and a chain linked the pedals to the back wheel. Since the relative size of the cogs now determined how far the machine would travel, there was no longer any need for a giant wheel. Admirers of the penny-farthing made fun of it until it began to break records. Comfort followed three years later, when John Boyd Dunlop, a vet working in Belfast, fitted an air-filled tyre to his son's tricycle. He took out a patent, only to learn that a fellow Scotsman, Robert Thomson, had registered the same idea in the 1840s, when there had been nothing suitable to use it on.
+What followed was close to a mania. In the mid-1890s American factories were turning out over a million bicycles a year, and competition drove prices down until an ordinary worker could afford one. It also drove many firms out of business; others applied what they had learned to the manufacture of cars. Cyclists campaigned for better road surfaces at a time when motor vehicles were hardly known. The social effects were wider still. In country districts, church registers show a marked increase in the distance between the homes of brides and grooms, and at least one geneticist has ranked the bicycle among the most important events in recent human evolution. Women discovered that they could go out without a companion, and exchanged their long skirts for loose trousers, to the horror of the newspapers. Doctors, meanwhile, warned of a condition known as 'bicycle face': the strain of keeping one's balance, they believed, would leave the face permanently hardened.
+How the balance is in fact kept turns out to be a harder question than it looks. For a century it was explained by the spinning of the wheels, or by the angle at which the front fork meets the ground. In 2011 a group of engineers built a small riderless bicycle in which both effects had been cancelled out. Given a push, it rolled along and stayed upright all the same. More than two hundred years after Drais, several billion people know how to ride a bicycle, and nobody can say with complete certainty why it does not fall over.
+%% Q
+@tf
+F It is now generally accepted that Leonardo da Vinci made a drawing of a bicycle.
+F There is clear proof that Drais invented his machine because of a shortage of horses.
+N Drais's machine was more popular with women than with men.
+T There is still disagreement about who first added pedals to the machine.
+T A military conflict influenced where the bicycle industry developed.
+N Tricycles were more expensive to buy than penny-farthings.
+F Dunlop was the first person to patent a tyre filled with air.
+@gap 1 notes
+# The modern bicycle
+- The Rover was not taken seriously until it set new {records}
+- Some bicycle manufacturers survived by starting to produce {cars}
+- Evidence that people were marrying partners from farther away can be found in church {registers}
+- The bicycle allowed women to travel without a {companion}
+- Some doctors believed that cycling could affect a person's {face}
+- In 2011, researchers showed that spinning wheels are not essential for a bicycle to remain {upright}
+%% R2
+## Out of step: the science of teenage sleep
+[A] Every weekday morning, in millions of homes, somebody shouts up the stairs for the third time. That adolescents go to bed late and cannot be got out of it has long been regarded as a failure of character, or, more recently, as the fault of the telephone. The complaint is far older than the telephone. It is also found in societies that differ widely in their habits and their technology, which ought to have aroused suspicion earlier than it did. Over the past forty years, laboratory research has gradually established that the change is not chiefly a matter of attitude at all.
+[B] The person who did most to demonstrate this was Mary Carskadon of Brown University. In the 1970s and 1980s she ran a summer camp at which children had their sleep recorded, year after year, as they grew up. She had expected to find that the need for sleep declined with age. It did not. In the 1990s she turned to melatonin, a hormone that the brain releases when it is getting ready for the night and that can be measured in a drop of saliva. In adolescents its release was delayed, and what predicted the delay was not how old they were but how far their physical development had advanced. A boy of thirteen who had matured early was, in this respect, older than a boy of fourteen who had not.
+[C] Hormones are only half of the story. Quite apart from the body's internal clock, the longer we have been awake, the sleepier we become, as if a weight were slowly being added to one side of a pair of scales. Oskar Jenni, a Swiss specialist in child development, compared the brain activity of younger and more mature adolescents who had been kept awake for well over a day, and concluded that in the second group the weight accumulates more slowly. A ten-year-old who is still up at eleven o'clock is fighting against sleep. A seventeen-year-old may have nothing to fight. The two mechanisms reinforce one another, and it takes very little, whether homework or a glowing screen, to push the hour of sleep back still further.
+[D] None of this would matter if teenagers could simply get up later. It is the fixed hour of the first lesson that turns a harmless change into a chronic shortage. The German biologist Till Roenneberg has compared the resulting way of life to flying several time zones to the west every Friday evening and back again on Monday morning, and has given it the name 'social jetlag'. He has found it in people of all ages, but nowhere is it as severe as in those in their late teens. The long sleep on Saturday, which parents are inclined to regard as proof of idleness, is better understood as the repayment of a debt. Unfortunately, by exposing the sleeper to less morning light, it also tends to make Monday worse.
+[E] What the debt costs is not easily measured, because young people who are short of sleep often differ from others in further ways as well. Even so, the evidence points in one direction. Memories formed during the day are strengthened at night, so that a pupil who has studied until two may retain less than one who gave up at eleven. Lack of sleep has been associated with low mood, and with a greater readiness to take risks. Kyla Wahlstrom of the University of Minnesota, who followed several American schools that had decided to begin later, reported that in some of the districts road accidents involving drivers of sixteen to eighteen fell sharply, in one of them by as much as seventy percent.
+[F] The most careful test so far took place in Seattle, where in 2016 the city's high schools moved the start of the day from 7.50 to 8.45. Sceptics predicted that pupils would merely go to bed later. Horacio de la Iglesia and his colleagues did not rely on asking them, but had two groups of pupils, one before the change and one after it, wear a device on the wrist that recorded movement and light. The second group slept for thirty-four minutes longer. They went to bed at practically the same time as their predecessors; it was only the morning that had altered. At the poorer of the two schools studied, attendance also improved, which had not been the case at the wealthier one.
+[G] It might be thought that the matter was now settled. In 2019 California became the first American state to require its high schools to begin no earlier than 8.30, but few others have followed. The objections are seldom scientific. Buses that serve several schools in turn must be rescheduled, sports teams lose the daylight, and parents who start work at eight do not wish to leave a sleeping child behind them. These are real difficulties, although it is worth noticing whose convenience they concern. In the meantime, families can do something for themselves: bright light at breakfast and dim light in the evening both help to move the clock in the right direction. But an adviser who tells a sixteen-year-old to be asleep by ten should first try being asleep by seven.
+%% Q
+@heads
+= Measuring behaviour instead of asking about it >F
+= Practical obstacles to reform >G
+= Why adults need less sleep than children
+= An indicator that is more reliable than age >B
+= A pressure that builds up at a different rate >C
+= How technology created a modern problem
+= A weekly pattern of loss and recovery >D
+= Consequences for the mind and for safety >E
+@match List of Researchers
+! Look at the following findings and the list of researchers below. Match each finding with the correct researcher, A–E.
+= Mary Carskadon
+= Oskar Jenni
+= Till Roenneberg
+= Kyla Wahlstrom
+= Horacio de la Iglesia
+E Later lessons did not cause young people to stay up later.
+A Growing older did not reduce the amount of sleep that young people required.
+D Changing the school day may have made young people safer.
+C The conflict between natural sleep and daily obligations is greatest at a particular stage of life.
+@gap 1 summary
+# What can be done?
+Sleeping late on Saturday helps teenagers to make up for lost sleep, but it means that they receive less {light} in the morning. In Seattle, a later start to the day led to better {attendance} at one of the schools. Many places have not introduced such a change, partly because {buses} would need a new timetable.
+%% R3
+## The happy city
+Every generation of planners has known exactly what a city was for. To the Victorians it was a machine for the production of wealth, which regrettably also produced smells. To their successors in the middle of the twentieth century it was a problem of circulation, to be solved with wide roads and tall buildings set well apart. We have now been informed that the purpose of a city is to make its inhabitants happy. There are conferences on the subject, and consultants, and a league table that is published each year and quoted with pride by whichever city has come first. I am in favour of happiness, and it may seem ungracious to raise objections. But a good idea has more to fear from its admirers than from its enemies.
+Let me begin with what is sound. It has been shown repeatedly that long journeys to work make people miserable, and, more interestingly, that they fail to anticipate this. Two Swiss economists, Alois Stutzer and Bruno Frey, found that those who commuted for longer were on average less content with their lives, even though a better salary or a larger house ought to have compensated them. We choose the extra bedroom because we can picture it, and overlook the traffic because we cannot. Research on parks, on noise and on streets in which neighbours come across one another by chance points to equally sensible conclusions. No one who has crossed a six-lane road with a small child needs to be persuaded that there are better ways of using the space.
+My doubts begin at the point at which such findings are turned into a recipe. People who live beside a park report that they are happier than those who do not. They are also, as a rule, richer, and it is no easy matter to decide which of these facts explains the other. Researchers are well aware of the difficulty, and say so, generally on the last page. By the time their work has reached a mayor, the last page has usually gone missing. What remains is a picture of a tree and a percentage.
+Nor is it often asked whose happiness is under discussion. Suppose that a shabby street is given benches, trees and a wider pavement. It becomes a pleasant place in which to live, and is discovered by people who had never previously thought of living there. Rents rise. Five years later a survey reports that the residents are considerably more satisfied than they used to be, and so they are, for they are different residents. Those who were there at the beginning are now on the edge of the city, with a longer journey to work. I do not say that this is inevitable. It can be prevented, by building enough homes and by protecting tenants. But in the many plans of this kind that I have been asked to read, I can recall only two in which the matter was so much as mentioned.
+Then there is the awkward fact that people want different things. The quiet that is a blessing to the parents of a baby is a sentence of death to a student. Older residents, when anybody troubles to consult them, ask for toilets, for seats with arms that they can push themselves up on, and for more time to cross the road. They seldom ask for cycle lanes, which occupy a large place in the literature, perhaps because so many of those who write it ride a bicycle. An average can hide all this. A city in which half of the people are delighted and the other half are in despair will obtain exactly the same score as one in which everybody is mildly bored.
+It will be said that I am defending the bad old days. I am not. Traffic was never worth anything in itself; it was valued because it was supposed to make life better, and to ask directly whether life is in fact better is a clear advance. What I should like to see is a little more modesty. Some cities already show the way. Before spending millions, they close a street for a summer with nothing more than paint and some flowerpots, and then they watch. If the shops complain and the benches stay empty, the pots can be on a lorry by Monday. If it works, the stone and the steel can follow. Few of these experiments win prizes. An architect cannot put a flowerpot on the cover of a magazine.
+There is one further point, which enthusiasts are reluctant to discuss. Cities have always attracted people who were not, in the first instance, looking for happiness. They came for work, for freedom from the opinions of their relatives, for the company of others as peculiar as themselves; and they have put up with a good deal of discomfort in order to have these things. If contentment were all that mattered, a great many of them would have stayed in the village. A city that has been arranged so that nothing in it is ever irritating may turn out to be a very agreeable place, and one that the interesting people have left.
+%% Q
+@mcq
+? What is the writer's attitude to 'happy city' planning in the first paragraph?
+- It is the first theory to consider the needs of residents.
+- It is a fashion that will soon be forgotten.
++ Its supporters may do it more harm than good.
+- It has been misunderstood by the general public.
+? The writer mentions an extra bedroom in order to show that people
+- would be happier in smaller homes.
++ are poor judges of what will affect their well-being.
+- are willing to pay more to live near their work.
+- cannot always afford the house that they want.
+? What criticism does the writer make in the third paragraph?
+- Researchers fail to recognise the limits of their work.
+- Parks are less popular than is often claimed.
+- Mayors refuse to pay for further research.
++ Important reservations are lost when research is put to use.
+? The writer describes a street that is improved in order to argue that
++ a rise in satisfaction may be misleading.
+- surveys should be carried out more frequently.
+- residents often object to changes in their area.
+- improvements are usually badly planned.
+@yn
+F It is impossible to stop improvements to an area from driving out its original residents.
+T The interests of the authors may explain why cycle lanes receive so much attention.
+N Older people are generally less satisfied with city life than younger people.
+T It is reasonable to judge a city by asking whether it improves people's lives.
+F People who move to cities have always done so mainly in the hope of being happier.
+@bank
+= permanent
+= cheap
+= averages
+= success
+= failure
+= recognition
+= residents
+= busy
+= opposition
+# A more modest approach
+The writer approves of cities that try out their ideas with {B} materials before they make any {A} changes. If a scheme proves to be a {E}, it can easily be reversed. Such projects, however, bring little {F} to those who design them. The writer also objects to the use of {C}, since they may conceal great differences between groups.
+%% G1
+## Weekend courses at Northvale Adult College
+[A] **Digital Photography.** Six Saturday mornings, covering everything from composition to editing. Bring whatever you normally take pictures with, even if it is only a phone. The editing is done on our computers, so there is no software to buy. The final session is a walk along the canal, or a visit to a gallery if it is wet. £95.
+[B] **Conversational Spanish.** Ten Sunday afternoons of talking, with as little grammar as we can get away with. You should already be able to introduce yourself and order a meal. If you are not sure whether you are ready, call our tutor for a five-minute chat. The course book is yours to keep. £120.
+[C] **Furniture Restoration.** Rescue an old chair or a small table. Choose something that you can carry up two flights of stairs, as the workshop has no lift. Wood, glue and varnish are charged according to what you use, and are paid for on the last day. Eight Saturday afternoons. £140.
+[D] **First Aid at Work.** A single intensive weekend, 9 a.m. to 5 p.m. on both days, with lunch. There is a practical test on the Sunday afternoon. Those who pass are qualified for three years; those who do not may repeat the test within a month without paying again. £180.
+[E] **Creative Writing.** A friendly group for writers of stories, poems and first chapters. Each week two members read out their work, and the others say what they think, kindly. No experience is required. Ten Sunday mornings. £85, or £60 for students and the over-65s.
+## CityCycle: how our bike-share scheme works
+CityCycle bikes can be hired at any hour from sixty docking stations around the city. Download the app, register a payment card, and scan the code on the handlebars of the bike you want. You may hire up to four bikes at once on a single account, but the account holder is responsible for all of them.
+Members pay £60 a year, for which the first thirty minutes of every journey are free. After that they pay 10p a minute, the same as everyone else. Non-members also pay £2 to unlock each bike. A journey of more than twenty-four hours is treated as a theft: the full cost of the bike, £850, will be taken from your card, and refunded, less a charge of £50, if the bike reappears.
+To end your journey, push the bike firmly into an empty dock until you hear a beep. Without the beep, you are still paying. If the station is full, tell the app, which will direct you to the nearest one with space and give you fifteen minutes to get there at no cost. Leaving a bike anywhere else costs £20.
+Riders must be sixteen or over. The law does not oblige you to wear a helmet, and we do not supply them, although we would urge you to use one. The lights come on by themselves as soon as the wheels turn. The basket will hold up to seven kilograms; please do not use it for children or animals.
+Before you set off, check the brakes and the tyres. If there is something wrong, press the button marked with a spanner and take a different bike. As long as you do so within five minutes you will not be charged for the first one. Faults that develop later should be reported when you return the bike.
+%% Q
+@letters E
+! Look at the five courses, A–E, in the first text. For which course are the following statements true? Choose the correct letter, A–E. You may use any letter more than once.
+C The total cost of the course is not known in advance.
+B Some previous knowledge is necessary.
+E Not everybody pays the same fee.
+A The programme may be altered because of the weather.
+D A second attempt is allowed at no extra cost.
+C This course may not suit people who have difficulty with stairs.
+E Students give their opinions about what others have produced.
+@tf of=the second text, <em>CityCycle</em>
+T One person can hire bikes for a group of friends.
+F Members never pay more than £60 a year to use the bikes.
+F Someone who keeps a bike for two days and then returns it will get all of their money back.
+N Most docking stations are full during the rush hour.
+F Riders are required by law to wear a helmet.
+T Riders do not need to turn on the lights themselves.
+T A rider who finds a fault at once can change to another bike without paying for the first.
+%% G2
+## Booking annual leave: a guide for staff at Harlow Logistics
+Full-time staff have twenty-five days of paid leave a year, in addition to public holidays. Those who work part-time have the same entitlement in proportion to their hours. The leave year begins on 1 April. Anyone who joins the company after that date will receive a share of the annual total, which is shown on the first payslip.
+Leave must be requested through the staff portal. A conversation with your manager, however friendly, does not count as a request, and nor does an email. For absences of up to three days, two weeks' notice is sufficient; for anything longer, we need a month. You should have an answer within five working days. Do not pay for flights or hotels until you have received it, as we cannot compensate you if your request is refused.
+Requests are normally dealt with in the order in which they arrive. In November and December, however, when the warehouse is at its busiest, no more than two people from any one team may be away at once, and priority is given to those who had to work during the previous Christmas.
+Up to five days may be carried forward to the next year, but they will be lost unless they are taken by the end of June. The only exceptions are for employees who have been prevented from using them by long-term illness or by parental leave. Unused days cannot be exchanged for money, except when somebody leaves the company.
+If you become ill during your holiday, you can ask for the days to be given back to you. Telephone your manager on the first day that you are unwell, rather than waiting until you come home, and bring a medical certificate with you when you return. One written in another language is acceptable.
+## Your first week at Brightwell Supermarkets
+**Uniform.** You will be given two shirts and a fleece. Shoes with non-slip soles are compulsory on the shop floor; buy your own, and we will refund up to £35 if you hand in the receipt. In the bakery and at the fresh food counters, hair must be covered and jewellery removed.
+**Lifting.** More of our staff are hurt by lifting than by everything else put together. You may not move stock until you have taken the half-day handling course. Nobody should lift more than twenty kilograms alone. The weight is printed on the side of each box, so look before you bend.
+**Spills.** Never walk away from a spill, even to fetch a mop. Stand beside it, keep customers at a distance, and call for a colleague over your headset. The yellow sign should remain in place until the floor is completely dry, and not merely clean.
+**Fire.** The alarm is tested at ten o'clock every Tuesday and lasts for a few seconds. If it goes on for longer than that, or sounds at any other time, go out by the nearest exit, taking any customers with you, and gather beside the recycling bins. Leave your belongings behind. Your supervisor will call the register.
+**Accidents.** Every accident must be entered in the accident book at the customer service desk, however trivial it seems at the time. A small cut can become infected, and without a record it is difficult to show that it happened at work. Photographs of our first aiders are on the wall of the staff room.
+**Difficult customers.** You are not expected to put up with abuse. Stay calm, do not argue, and press the bell under the till. A manager will come and take over.
+%% Q
+@gap 2 sentences of=the first text
+New employees can find out how much leave they have by looking at their {first payslip/payslip}.
+Employees should not book {flights} or accommodation before their request has been approved.
+Before Christmas, a limit applies to the number of people in each {team} who can be on holiday.
+Leave that has been carried forward must normally be used before the end of {June}.
+Employees can receive {money} for unused leave only if they are leaving the company.
+Employees who are ill on holiday must provide a {medical certificate}.
+@gap 1 notes of=the second text
+# Working at Brightwell
+- Staff must keep the {receipt} for their shoes in order to get some money back
+- Bakery staff are not allowed to wear {jewellery/jewelry}
+- Check the {weight} of a box before lifting it
+- If there is a spill, use your {headset} to ask for help
+- Do not remove the sign before the floor is {dry}
+- After a fire alarm, the supervisor checks who is present by calling the {register}
+- If a customer is rude, use the {bell} to call a manager
+%% G3
+## The box that changed the world
+[A] Almost everything we own has at some point travelled inside a steel box. The shipping container has no engine, no moving parts apart from its doors, and nothing that anyone could call beauty. It was not even a new idea when it became successful. Yet a number of economists have argued that it did more for world trade than all the international agreements signed in the fifty years that followed.
+[B] To see why, it is necessary to picture a port in the early 1950s. A single ship might carry two hundred thousand separate items: sacks of coffee, barrels of oil, bundles of timber, crates of whisky. Each was carried on board and fitted into the hold by gangs of men, who had to decide, as in some enormous puzzle, what could safely go on top of what. A vessel could easily spend as long tied up in port as it did at sea. Goods were crushed, soaked and dropped, and a good many were stolen. It was said that the wages of a docker were twenty dollars a day and all the Scotch he could carry home.
+[C] Malcolm McLean was not a sailor. He owned a trucking company in North Carolina, and it had occurred to him, while sitting in a queue at the docks, that it would be simpler to lift the entire body of his truck on to the ship. In April 1956 a converted oil tanker, the <em>Ideal X</em>, left New Jersey for Texas with fifty-eight metal boxes on its deck. Before it had even arrived, McLean's staff were taking orders for the return journey. Loading a ship in the traditional manner cost nearly six dollars a ton. On the <em>Ideal X</em> the figure was less than sixteen cents.
+[D] One might have expected everyone to copy him at once. In fact, for a decade progress was slow, because each company used boxes of its own size, which fitted nobody else's ships, trucks or cranes. Years of dull and sometimes angry meetings were needed before standard dimensions were agreed. McLean helped by giving up his patent on the metal corners by which containers are lifted and locked together, so that anyone could use them without payment. A box could now travel from a factory in one continent to a shop in another without being opened once on the way.
+[E] The war in Vietnam gave the system its greatest test. The American army was sending supplies to a country with hardly any deep harbours, and ships were waiting for weeks to unload. McLean persuaded the generals to let him build a container port, and the problem all but disappeared. He was paid for the round trip, which meant that anything he carried on the way home was pure profit. So he sent his empty ships to Japan, whose factories were just beginning to produce radios and televisions that Americans wanted to buy.
+[F] Not everyone gained. Container ships needed deep water and a great deal of flat land, and the old docks in the middle of cities had neither. Within twenty years the piers of Manhattan and the docks of East London had fallen silent, while an unimportant English harbour called Felixstowe became the busiest in the country. A crane driver and a few assistants now did the work of a hundred men. In some ports the unions obtained generous payments for those who lost their jobs; in others they obtained nothing. The warehouses stood empty until somebody realised that people would pay high prices to live in them.
+[G] The largest vessels today carry more than twenty thousand containers with a crew of about twenty-five, and the cost of moving a pair of shoes from Asia to Europe is a matter of pennies. The price of such efficiency is that very little has to go wrong. In March 2021 one ship became stuck across the Suez Canal for six days, and factories on the other side of the world ran out of parts. Several hundred boxes, perhaps more, fall overboard in an average year. One that was lost in the Pacific in 1992 held nearly twenty-nine thousand plastic ducks and other bath toys, which have been turning up on beaches ever since, and have taught scientists a good deal about ocean currents.
+%% Q
+@para
+E an example of a journey that brought an additional benefit
+G a mention of an accident that proved useful to researchers
+B a comparison between a job and a game
+D a reference to a person who gave something away
+F a description of a building that found a new use
+@mcq
+? What does the writer say about the shipping container in paragraph A?
+- It was designed by an economist.
+- It was the result of an international agreement.
+- It has been improved many times.
++ Its importance is not obvious from its appearance.
+? What point is made about ports in the early 1950s?
+- Ships were often too large to enter them.
++ Goods were frequently damaged or taken.
+- Dockers were among the best-paid workers.
+- Most of the cargo consisted of food and drink.
+? How did McLean get his idea?
+- He had worked on an oil tanker.
+- He had seen containers used by another company.
++ He had experienced delays in his own business.
+- He had been asked to reduce the cost of loading.
+? What was the main reason for the slow spread of containers?
++ There was no agreement on their size.
+- They could not be locked together safely.
+- McLean refused to share his invention.
+- Companies did not believe that they would save money.
+@gap 1 summary
+# Winners and losers
+Old city docks could not provide the deep water and flat {land} that container ships required. Trade moved to other places, such as Felixstowe, which had previously been {unimportant}. Many dockers lost their jobs, although in some places their {unions} managed to obtain payments for them. The system is now extremely efficient, but when a ship blocked the Suez Canal, some factories ran short of {parts}.
+%% WA1 academic-1-task-1
+The chart below shows the percentage of households in one country that owned four types of device in 2010, 2015 and 2020.
+Bar chart: percentage of households owning a desktop computer, laptop, tablet and smart speaker in 2010, 2015 and 2020. Desktop 72, 58, 41. Laptop 45, 68, 79. Tablet 8, 47, 55. Smart speaker 0, 6, 34.
+%% WA2
+In many countries, more and more people now work from home for part or all of the week.
+Do the advantages of this development outweigh the disadvantages?
+%% WG1
+You recently stayed at a hotel and, when you got home, you realised you had left something valuable in your room.
+Write a letter to the hotel manager. In your letter
+- give details of your stay
+- describe the item you left behind
+- explain how you would like the item to be returned to you
+Dear Sir or Madam,
+%% WG2
+In many countries, young adults are living with their parents for longer before moving into a home of their own.
+Why is this happening? Is it a positive or a negative development?

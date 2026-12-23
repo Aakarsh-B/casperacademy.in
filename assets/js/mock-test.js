@@ -17,7 +17,23 @@
   var params = new URLSearchParams(location.search);
   var LOCKED = JSON.parse(document.getElementById('mk-locked').textContent);
   var lockedInfo = (LOCKED.mocks || []).filter(function (m) { return m.id === params.get('mock'); })[0];
-  if (lockedInfo) openLocked(lockedInfo); else run(MOCKS[params.get('mock')] || MOCKS['academic-1']);
+  if (lockedInfo) openLocked(lockedInfo); else openFree(MOCKS[params.get('mock')] || MOCKS['academic-1']);
+
+  // Free mocks: each part is downloaded in full before it plays. The host does not answer range requests, so an
+  // <audio> pointed at the file itself cannot jump back to where a student was after a reload.
+  function openFree(m) {
+    m.sections.listening.parts.forEach(function (p) {
+      var url = p.audio, pending = null;
+      p.audio = null;
+      p.load = function () {
+        if (!pending) pending = fetch(url).then(function (r) { if (!r.ok) throw new Error('network'); return r.blob(); })
+          .then(function (b) { p.audio = URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' })); })
+          .catch(function (e) { pending = null; throw e; });
+        return pending;
+      };
+    });
+    run(m);
+  }
 
   // ---------- Passcode (locked mocks) ----------
   function openLocked(info) {
@@ -83,7 +99,7 @@
   // ---------- The test ----------
   function run(mock) {
   var ref = (params.get('ref') || '').replace(/[^\w\- ]/g, '').slice(0, 40);
-  var KEY = 'casper-mock:' + mock.id;
+  var KEY = 'casper-mock:' + mock.id + (mock.rev ? ':r' + mock.rev : '');
   var NAMES = { listening: 'Listening', reading: 'Reading', writing: 'Writing' };
   var S = null;               // saved state
   var timerTick = null, audio = null, saveTimer = null;
@@ -252,7 +268,7 @@
       '<div class="mk-actions"><button class="mk-btn mk-btn--ghost" id="mk-snd" type="button">Play sound</button>' +
       '<label class="mk-vol mk-vol--inline">Volume <input type="range" id="mk-vol2" min="0" max="1" step="0.05" value="0.9"></label></div></div>';
   }
-  // Locked mocks: download the recording for part i first; the buttons stay off until it is ready
+  // Download the recording for part i first; the buttons stay off until it is ready
   function needAudio(i, btns) {
     var p = mock.sections.listening.parts[i];
     if (!p.load || p.audio) return;

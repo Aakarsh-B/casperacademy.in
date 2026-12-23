@@ -56,7 +56,7 @@ include __DIR__ . '/partials/header.php';
       <div class="mt-students" id="students">
         <p class="mt-card__tag">Casper students</p>
         <h2 class="h2"><?= count($locked) ?> more full mock tests</h2>
-        <p class="mt-students__lead">Harder than Mock Test 1 and closer to the pressure of exam day. You need the student passcode, which you enter once on each device. Your trainer goes through every test with you afterwards.</p>
+        <p class="mt-students__lead">Set at the same level as Mock Test 1, so you can keep practising right up to exam day. You need the student passcode, which you enter once on each device. Your trainer goes through every test with you afterwards.</p>
         <div class="mt-sets">
 <?php foreach (['Academic', 'General Training'] as $mod): ?>
           <div class="mt-set">

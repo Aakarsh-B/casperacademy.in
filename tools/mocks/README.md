@@ -4,11 +4,10 @@
 
 Source for the mock tests at /ielts-mock-test (exam screen: `mock-exam.php`, `assets/js/mock-test.js`, `assets/css/mock-test.css`).
 
-- `listening1.py`: Listening test 1 (questions, answers and the recording scripts). Shared by Academic and General Training Mock 1.
-- `reading_ac1.py`, `reading_gt1.py`: Academic and General Training Reading.
-- `writing1.py`: Writing tasks for both. Images are in `assets/img/mock/`.
-- `assemble.py`: builds `content/mocks/academic-1.json` and `general-1.json`, and checks that every question 1–40 has an answer. Run `python3 assemble.py` after editing.
-- `gen_audio.py`: makes the Listening MP3s in `assets/audio/mock/` with the free Kokoro voices (`pip install kokoro-onnx soundfile`, plus `kokoro-v1.0.onnx` and `voices-v1.0.bin` in `KOKORO_DIR`, and ffmpeg).
+- `01.txt`: the whole of Mock 1 (Listening, both Readings, both Writings), in the markup that `parse.py` reads. Images are in `assets/img/mock/`.
+- `python3 check.py 1`: checks the answer key, lengths and numbering.
+- `KOKORO_DIR=... python3 gen_audio_private.py 1`: voices the recordings into `private/audio/` with the free Kokoro voices (`pip install kokoro-onnx soundfile`, plus `kokoro-v1.0.onnx` and `voices-v1.0.bin` in `KOKORO_DIR`, and ffmpeg). Copy them to `assets/audio/mock/listening-1-part-N-vX.mp3`, with a new X each time.
+- `python3 assemble.py`: builds `content/mocks/academic-1.json` and `general-1.json`. Raise `REV` (and `AUDIO`) in it when questions (or recordings) change.
 
 ## Mock 2 onwards (students only, behind the passcode)
 
