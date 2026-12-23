@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Arial, Helvetica, sans-serif">
+  <rect x="10" y="10" width="780" height="510" fill="#f4f7ee" stroke="#333" stroke-width="3"/>
+  <text x="400" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">Ashcombe Country Park</text>
+  <g fill="#cfe3c4" stroke="#6b8f5a" stroke-width="1.5">
+    <circle cx="70" cy="110" r="26"/><circle cx="115" cy="85" r="24"/><circle cx="160" cy="115" r="25"/><circle cx="105" cy="145" r="24"/>
+    <circle cx="200" cy="80" r="22"/><circle cx="60" cy="175" r="22"/><circle cx="150" cy="170" r="20"/>
+  </g>
+  <text x="125" y="208" text-anchor="middle" font-size="15" fill="#3d5a2f" font-style="italic">Woods</text>
+  <ellipse cx="420" cy="250" rx="165" ry="95" fill="#bcdcf2" stroke="#3a7ab0" stroke-width="2"/>
+  <text x="420" y="256" text-anchor="middle" font-size="18" fill="#1f5a8a" font-style="italic">Lake</text>
+  <g fill="none" stroke="#a88a5a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".75">
+    <path d="M400 505 L400 470"/>
+    <path d="M330 470 L150 470"/>
+    <path d="M225 470 L225 320 Q 230 300 260 300"/>
+    <path d="M470 470 L640 470 L640 250 Q 640 140 600 120 L 740 70"/>
+    <path d="M260 300 Q 210 250 250 175 Q 300 120 420 130 Q 540 128 600 120"/>
+    <path d="M250 175 L 170 60"/>
+  </g>
+  <rect x="330" y="440" width="140" height="48" fill="#fff" stroke="#333" stroke-width="2"/>
+  <text x="400" y="469" text-anchor="middle" font-size="15" font-weight="bold">Visitor centre</text>
+  <rect x="60" y="440" width="110" height="60" fill="#e6e6e6" stroke="#333" stroke-width="1.5"/>
+  <text x="115" y="475" text-anchor="middle" font-size="15">Car park</text>
+  <rect x="650" y="215" width="70" height="38" fill="#ddd" stroke="#333" stroke-width="1.5"/>
+  <text x="685" y="232" text-anchor="middle" font-size="12">Old</text><text x="685" y="246" text-anchor="middle" font-size="12">boathouse</text>
+  <path d="M385 520 L385 506 M415 520 L415 506" stroke="#333" stroke-width="3"/>
+  <text x="400" y="545" text-anchor="middle" font-size="15" font-weight="bold">Main entrance</text>
+  <g font-size="20" font-weight="bold" text-anchor="middle">
+    <g transform="translate(55 60)"><circle r="17" fill="#fff" stroke="#111" stroke-width="2"/><text y="7">A</text></g>
+    <g transform="translate(205 255)"><circle r="17" fill="#fff" stroke="#111" stroke-width="2"/><text y="7">B</text></g>
+    <g transform="translate(420 170)"><circle r="17" fill="#fff" stroke="#111" stroke-width="2"/><text y="7">C</text></g>
+    <g transform="translate(750 55)"><circle r="17" fill="#fff" stroke="#111" stroke-width="2"/><text y="7">D</text></g>
+    <g transform="translate(740 330)"><circle r="17" fill="#fff" stroke="#111" stroke-width="2"/><text y="7">E</text></g>
+    <g transform="translate(530 420)"><circle r="17" fill="#fff" stroke="#111" stroke-width="2"/><text y="7">F</text></g>
+    <g transform="translate(195 390)"><circle r="17" fill="#fff" stroke="#111" stroke-width="2"/><text y="7">G</text></g>
+    <g transform="translate(400 380)"><circle r="17" fill="#fff" stroke="#111" stroke-width="2"/><text y="7">H</text></g>
+  </g>
+  <g transform="translate(745 470)"><path d="M0 -28 L9 0 L0 -6 L-9 0 Z" fill="#111"/><text y="18" text-anchor="middle" font-size="15" font-weight="bold">N</text></g>
+</svg>
