@@ -35,6 +35,48 @@
    "file": "/assets/mocks/academic-5.c626e343b21a.bin"
   },
   {
+   "id": "academic-6",
+   "n": 6,
+   "name": "Academic Mock Test 6",
+   "module": "Academic",
+   "file": "/assets/mocks/academic-6.711768d15207.bin"
+  },
+  {
+   "id": "academic-7",
+   "n": 7,
+   "name": "Academic Mock Test 7",
+   "module": "Academic",
+   "file": "/assets/mocks/academic-7.ae4f28a02be3.bin"
+  },
+  {
+   "id": "academic-8",
+   "n": 8,
+   "name": "Academic Mock Test 8",
+   "module": "Academic",
+   "file": "/assets/mocks/academic-8.a418e4727a0b.bin"
+  },
+  {
+   "id": "academic-9",
+   "n": 9,
+   "name": "Academic Mock Test 9",
+   "module": "Academic",
+   "file": "/assets/mocks/academic-9.de05ad8b7e57.bin"
+  },
+  {
+   "id": "academic-10",
+   "n": 10,
+   "name": "Academic Mock Test 10",
+   "module": "Academic",
+   "file": "/assets/mocks/academic-10.d9f296e4a9b6.bin"
+  },
+  {
+   "id": "academic-11",
+   "n": 11,
+   "name": "Academic Mock Test 11",
+   "module": "Academic",
+   "file": "/assets/mocks/academic-11.678305cfa345.bin"
+  },
+  {
    "id": "general-2",
    "n": 2,
    "name": "General Training Mock Test 2",
@@ -61,6 +103,48 @@
    "name": "General Training Mock Test 5",
    "module": "General Training",
    "file": "/assets/mocks/general-5.dd62ea5bd598.bin"
+  },
+  {
+   "id": "general-6",
+   "n": 6,
+   "name": "General Training Mock Test 6",
+   "module": "General Training",
+   "file": "/assets/mocks/general-6.5b23b50ab41e.bin"
+  },
+  {
+   "id": "general-7",
+   "n": 7,
+   "name": "General Training Mock Test 7",
+   "module": "General Training",
+   "file": "/assets/mocks/general-7.6436e2058d41.bin"
+  },
+  {
+   "id": "general-8",
+   "n": 8,
+   "name": "General Training Mock Test 8",
+   "module": "General Training",
+   "file": "/assets/mocks/general-8.32f0bac6427b.bin"
+  },
+  {
+   "id": "general-9",
+   "n": 9,
+   "name": "General Training Mock Test 9",
+   "module": "General Training",
+   "file": "/assets/mocks/general-9.990b4adeddaf.bin"
+  },
+  {
+   "id": "general-10",
+   "n": 10,
+   "name": "General Training Mock Test 10",
+   "module": "General Training",
+   "file": "/assets/mocks/general-10.eab95bac7325.bin"
+  },
+  {
+   "id": "general-11",
+   "n": 11,
+   "name": "General Training Mock Test 11",
+   "module": "General Training",
+   "file": "/assets/mocks/general-11.d230ed1f954b.bin"
   }
  ]
 }
