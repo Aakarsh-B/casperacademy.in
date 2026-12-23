@@ -84,6 +84,7 @@
       if (isPart1(s)) s.questions.forEach(function (q, qi) { steps.push({ kind: 'q', s: s, si: si, qi: qi, q: q }); });
       else steps.push({ kind: s.type, s: s, si: si });
     });
+    test.sections.forEach(function (s) { if (s.type === 'listening') getRecording(s); });
     inProgress = true; i = 0; media.dataset.si = ''; media.hidden = true;
     show(run); render(true);
     if (window.fbq) fbq('trackCustom', 'LevelTestStart', { test: key });
@@ -198,6 +199,16 @@
   });
 
   // ---------- Part 2: listening, all questions on one page ----------
+  // The recording is downloaded in full before it can be played. The host does not answer range requests, so an
+  // <audio> pointed at the file itself may not play on iPhones, and cannot be relied on to resume where it stopped.
+  var repaint = null;
+  function getRecording(s) {
+    if (s.blobUrl || s.fetching) return;
+    s.fetching = true; s.failed = false;
+    fetch(s.audio).then(function (r) { if (!r.ok) throw new Error('network'); return r.blob(); })
+      .then(function (b) { s.blobUrl = URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' })); }, function () { s.failed = true; })
+      .then(function () { s.fetching = false; if (repaint) repaint(); });
+  }
   function stopAudio() {
     if (audio) { audio.pause(); audio.removeAttribute('src'); audio.load(); }
     if (listen && (listen.state === 'playing' || listen.state === 'loading' || listen.state === 'paused')) listen.state = 'done';
@@ -226,8 +237,10 @@
       fill.style.width = pct + '%'; bar.setAttribute('aria-valuenow', Math.round(pct));
       time.textContent = listen.state === 'done' ? 'Finished' : d ? fmtTime(t) + ' / ' + fmtTime(d) : '';
       btn.hidden = !(listen.state === 'idle' || listen.state === 'error' || listen.state === 'paused');
-      btn.innerHTML = PLAY + (listen.state === 'idle' ? 'Play recording' : listen.state === 'paused' ? 'Resume' : 'Try again');
-      player.className = 'lt-player is-' + listen.state;
+      var wait = listen.state === 'idle' && !s.blobUrl; // not downloaded yet
+      btn.disabled = wait && !s.failed;
+      btn.innerHTML = wait && !s.failed ? 'Loading…' : PLAY + (listen.state === 'idle' && !wait ? 'Play recording' : listen.state === 'paused' ? 'Resume' : 'Try again');
+      player.className = 'lt-player is-' + (wait && s.failed ? 'error' : listen.state);
       msg.textContent = {
         idle: 'Read the questions below first. The recording plays once only. You cannot pause, skip or replay it.',
         loading: 'Loading the recording…',
@@ -235,10 +248,11 @@
         paused: 'The recording stopped. Tap Resume to carry on from where it stopped.',
         done: 'The recording has finished. Check your answers, then continue.',
         error: 'The recording could not load. Check your internet connection and try again.'
-      }[listen.state];
+      }[wait && s.failed ? 'error' : listen.state];
       updateBack();
     }
     function start() {
+      if (!s.blobUrl) { getRecording(s); tick(); return; }
       if (!audio) {
         audio = new Audio(); audio.preload = 'auto';
         audio.addEventListener('timeupdate', function () { if (listen.state === 'loading') listen.state = 'playing'; if (audio.currentTime > listen.at) listen.at = audio.currentTime; tick(); });
@@ -249,7 +263,7 @@
         // No seeking: put it back if anything moves it
         audio.addEventListener('seeking', function () { if (Math.abs(audio.currentTime - listen.at) > 1) audio.currentTime = listen.at; });
       }
-      if (!audio.getAttribute('src')) { audio.src = s.audio; }
+      if (!audio.getAttribute('src') || audio.error) { audio.src = s.blobUrl; }
       listen.state = 'loading'; tick();
       var resumeAt = listen.at;
       if (resumeAt > 0) { try { audio.currentTime = resumeAt; } catch (err) {} }
@@ -258,6 +272,8 @@
     }
     function tick() { if (box.isConnected) paint(); }
     btn.addEventListener('click', start);
+    repaint = tick;
+    getRecording(s); // tries again here if the earlier download failed
 
     var list = el('ol', 'lt-listen__qs');
     s.questions.forEach(function (q, qi) {
