@@ -18,21 +18,21 @@
    "n": 3,
    "name": "Academic Mock Test 3",
    "module": "Academic",
-   "file": "/assets/mocks/academic-3.de4a7968dd90.bin"
+   "file": "/assets/mocks/academic-3.dd276dbbffdb.bin"
   },
   {
    "id": "academic-4",
    "n": 4,
    "name": "Academic Mock Test 4",
    "module": "Academic",
-   "file": "/assets/mocks/academic-4.78efe535b1fa.bin"
+   "file": "/assets/mocks/academic-4.931009d9a34e.bin"
   },
   {
    "id": "academic-5",
    "n": 5,
    "name": "Academic Mock Test 5",
    "module": "Academic",
-   "file": "/assets/mocks/academic-5.c626e343b21a.bin"
+   "file": "/assets/mocks/academic-5.2b1e1da26e43.bin"
   },
   {
    "id": "academic-6",
@@ -53,7 +53,7 @@
    "n": 8,
    "name": "Academic Mock Test 8",
    "module": "Academic",
-   "file": "/assets/mocks/academic-8.a418e4727a0b.bin"
+   "file": "/assets/mocks/academic-8.55f2cada1523.bin"
   },
   {
    "id": "academic-9",
@@ -81,21 +81,21 @@
    "n": 3,
    "name": "General Training Mock Test 3",
    "module": "General Training",
-   "file": "/assets/mocks/general-3.03805007151f.bin"
+   "file": "/assets/mocks/general-3.30cf5e5c7d8b.bin"
   },
   {
    "id": "general-4",
    "n": 4,
    "name": "General Training Mock Test 4",
    "module": "General Training",
-   "file": "/assets/mocks/general-4.74e6b0999ee8.bin"
+   "file": "/assets/mocks/general-4.651b71fff42e.bin"
   },
   {
    "id": "general-5",
    "n": 5,
    "name": "General Training Mock Test 5",
    "module": "General Training",
-   "file": "/assets/mocks/general-5.dd62ea5bd598.bin"
+   "file": "/assets/mocks/general-5.fb6c239a24db.bin"
   },
   {
    "id": "general-6",
@@ -116,7 +116,7 @@
    "n": 8,
    "name": "General Training Mock Test 8",
    "module": "General Training",
-   "file": "/assets/mocks/general-8.32f0bac6427b.bin"
+   "file": "/assets/mocks/general-8.74f03e0b75b6.bin"
   },
   {
    "id": "general-9",
